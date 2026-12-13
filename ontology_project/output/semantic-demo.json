@@ -1,0 +1,48 @@
+{
+  "synthetic_fixture": true,
+  "expression": {
+    "status": "incomplete",
+    "analysis": "dependencies_resolved",
+    "ast": {
+      "kind": "binary",
+      "operator": "+",
+      "left": {
+        "kind": "variable",
+        "name": "count"
+      },
+      "right": {
+        "kind": "literal",
+        "lexical": "1"
+      }
+    },
+    "bindings": [
+      {
+        "scope_id": "card",
+        "name": "count",
+        "type": "integer"
+      }
+    ],
+    "unresolved_variables": [],
+    "calls": [],
+    "not_checked": [
+      "result_type",
+      "runtime_values",
+      "function_overloads",
+      "sdk_implicit_variables"
+    ]
+  },
+  "template_chain": {
+    "status": "incomplete",
+    "code": "inheritance_resolved",
+    "chain": [
+      "heading",
+      "base_label",
+      "text"
+    ],
+    "not_checked": [
+      "parameter_substitution",
+      "nested_template_uses",
+      "sdk_equivalence"
+    ]
+  }
+}

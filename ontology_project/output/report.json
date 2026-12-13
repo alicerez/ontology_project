@@ -1,0 +1,21 @@
+{
+  "revision": "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7",
+  "files": 193,
+  "json_nodes": 7837,
+  "triples": 81408,
+  "semantic_schema_nodes": 1376,
+  "components": 17,
+  "resolved_references": 1565,
+  "unresolved_references": [],
+  "structural_json_preservation": true,
+  "full_declarative_semantics": false,
+  "executable_validation": false,
+  "limitations": [
+    "Expressions and built-in functions not formalized",
+    "Template resolution not implemented",
+    "Constraints represented but not executed",
+    "Platform behavior and custom extensions not verified",
+    "No general OWL-DL consistency proof"
+  ],
+  "ttl_sha256": "f6586ec020f3ef44b06c4c761e80ea31d7053eb245800dbf3ee04c065d0f8b50"
+}

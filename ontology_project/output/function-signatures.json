@@ -1,0 +1,3731 @@
+[
+  {
+    "id": "builtin:std:339",
+    "kind": "builtin",
+    "name": "toString",
+    "args": [
+      {
+        "type": "integer"
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/std.ts",
+    "source_line": 339,
+    "callback": "toString"
+  },
+  {
+    "id": "builtin:std:340",
+    "kind": "builtin",
+    "name": "toString",
+    "args": [
+      {
+        "type": "number"
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/std.ts",
+    "source_line": 340,
+    "callback": "toString"
+  },
+  {
+    "id": "builtin:std:341",
+    "kind": "builtin",
+    "name": "toString",
+    "args": [
+      {
+        "type": "boolean"
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/std.ts",
+    "source_line": 341,
+    "callback": "toString"
+  },
+  {
+    "id": "builtin:std:342",
+    "kind": "builtin",
+    "name": "toString",
+    "args": [
+      {
+        "type": "color"
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/std.ts",
+    "source_line": 342,
+    "callback": "toString"
+  },
+  {
+    "id": "builtin:std:343",
+    "kind": "builtin",
+    "name": "toString",
+    "args": [
+      {
+        "type": "url"
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/std.ts",
+    "source_line": 343,
+    "callback": "toString"
+  },
+  {
+    "id": "builtin:std:344",
+    "kind": "builtin",
+    "name": "toString",
+    "args": [
+      {
+        "type": "string"
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/std.ts",
+    "source_line": 344,
+    "callback": "toString"
+  },
+  {
+    "id": "builtin:std:345",
+    "kind": "builtin",
+    "name": "toString",
+    "args": [
+      {
+        "type": "array"
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/std.ts",
+    "source_line": 345,
+    "callback": "toString"
+  },
+  {
+    "id": "builtin:std:346",
+    "kind": "builtin",
+    "name": "toString",
+    "args": [
+      {
+        "type": "dict"
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/std.ts",
+    "source_line": 346,
+    "callback": "toString"
+  },
+  {
+    "id": "builtin:std:348",
+    "kind": "builtin",
+    "name": "toNumber",
+    "args": [
+      {
+        "type": "integer"
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/std.ts",
+    "source_line": 348,
+    "callback": "toNumber"
+  },
+  {
+    "id": "builtin:std:349",
+    "kind": "builtin",
+    "name": "toNumber",
+    "args": [
+      {
+        "type": "string"
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/std.ts",
+    "source_line": 349,
+    "callback": "toNumber"
+  },
+  {
+    "id": "builtin:std:351",
+    "kind": "builtin",
+    "name": "toInteger",
+    "args": [
+      {
+        "type": "number"
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/std.ts",
+    "source_line": 351,
+    "callback": "toIntegerNumber"
+  },
+  {
+    "id": "builtin:std:352",
+    "kind": "builtin",
+    "name": "toInteger",
+    "args": [
+      {
+        "type": "string"
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/std.ts",
+    "source_line": 352,
+    "callback": "toIntegerString"
+  },
+  {
+    "id": "builtin:std:353",
+    "kind": "builtin",
+    "name": "toInteger",
+    "args": [
+      {
+        "type": "boolean"
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/std.ts",
+    "source_line": 353,
+    "callback": "toIntegerBoolean"
+  },
+  {
+    "id": "builtin:std:355",
+    "kind": "builtin",
+    "name": "toBoolean",
+    "args": [
+      {
+        "type": "integer"
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/std.ts",
+    "source_line": 355,
+    "callback": "toBooleanInteger"
+  },
+  {
+    "id": "builtin:std:356",
+    "kind": "builtin",
+    "name": "toBoolean",
+    "args": [
+      {
+        "type": "string"
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/std.ts",
+    "source_line": 356,
+    "callback": "toBooleanString"
+  },
+  {
+    "id": "builtin:std:358",
+    "kind": "builtin",
+    "name": "toColor",
+    "args": [
+      {
+        "type": "string"
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/std.ts",
+    "source_line": 358,
+    "callback": "toColor"
+  },
+  {
+    "id": "builtin:std:360",
+    "kind": "builtin",
+    "name": "toUrl",
+    "args": [
+      {
+        "type": "string"
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/std.ts",
+    "source_line": 360,
+    "callback": "toUrl"
+  },
+  {
+    "id": "builtin:std:362",
+    "kind": "builtin",
+    "name": "encodeUri",
+    "args": [
+      {
+        "type": "string"
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/std.ts",
+    "source_line": 362,
+    "callback": "encodeUri"
+  },
+  {
+    "id": "builtin:std:363",
+    "kind": "builtin",
+    "name": "decodeUri",
+    "args": [
+      {
+        "type": "string"
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/std.ts",
+    "source_line": 363,
+    "callback": "decodeUri"
+  },
+  {
+    "id": "builtin:std:365",
+    "kind": "builtin",
+    "name": "getIntegerValue",
+    "args": [
+      {
+        "type": "string"
+      },
+      {
+        "type": "integer"
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/std.ts",
+    "source_line": 365,
+    "callback": "getValue"
+  },
+  {
+    "id": "builtin:std:366",
+    "kind": "builtin",
+    "name": "getNumberValue",
+    "args": [
+      {
+        "type": "string"
+      },
+      {
+        "type": "number"
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/std.ts",
+    "source_line": 366,
+    "callback": "getValue"
+  },
+  {
+    "id": "builtin:std:367",
+    "kind": "builtin",
+    "name": "getBooleanValue",
+    "args": [
+      {
+        "type": "string"
+      },
+      {
+        "type": "boolean"
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/std.ts",
+    "source_line": 367,
+    "callback": "getValue"
+  },
+  {
+    "id": "builtin:std:368",
+    "kind": "builtin",
+    "name": "getStringValue",
+    "args": [
+      {
+        "type": "string"
+      },
+      {
+        "type": "string"
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/std.ts",
+    "source_line": 368,
+    "callback": "getValue"
+  },
+  {
+    "id": "builtin:std:369",
+    "kind": "builtin",
+    "name": "getColorValue",
+    "args": [
+      {
+        "type": "string"
+      },
+      {
+        "type": "color"
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/std.ts",
+    "source_line": 369,
+    "callback": "getColorValue"
+  },
+  {
+    "id": "builtin:std:370",
+    "kind": "builtin",
+    "name": "getColorValue",
+    "args": [
+      {
+        "type": "string"
+      },
+      {
+        "type": "string"
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/std.ts",
+    "source_line": 370,
+    "callback": "getColorValue"
+  },
+  {
+    "id": "builtin:std:371",
+    "kind": "builtin",
+    "name": "getUrlValue",
+    "args": [
+      {
+        "type": "string"
+      },
+      {
+        "type": "url"
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/std.ts",
+    "source_line": 371,
+    "callback": "getUrlValue"
+  },
+  {
+    "id": "builtin:std:372",
+    "kind": "builtin",
+    "name": "getUrlValue",
+    "args": [
+      {
+        "type": "string"
+      },
+      {
+        "type": "string"
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/std.ts",
+    "source_line": 372,
+    "callback": "getUrlValue"
+  },
+  {
+    "id": "builtin:std:383",
+    "kind": "builtin",
+    "name": "decimalFormat",
+    "args": [
+      {
+        "type": "integer"
+      },
+      {
+        "type": "string"
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/std.ts",
+    "source_line": 383,
+    "callback": "decimalFormat"
+  },
+  {
+    "id": "builtin:std:384",
+    "kind": "builtin",
+    "name": "decimalFormat",
+    "args": [
+      {
+        "type": "number"
+      },
+      {
+        "type": "string"
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/std.ts",
+    "source_line": 384,
+    "callback": "decimalFormat"
+  },
+  {
+    "id": "builtin:std:385",
+    "kind": "builtin",
+    "name": "decimalFormat",
+    "args": [
+      {
+        "type": "integer"
+      },
+      {
+        "type": "string"
+      },
+      {
+        "type": "string"
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/std.ts",
+    "source_line": 385,
+    "callback": "decimalFormat"
+  },
+  {
+    "id": "builtin:std:386",
+    "kind": "builtin",
+    "name": "decimalFormat",
+    "args": [
+      {
+        "type": "number"
+      },
+      {
+        "type": "string"
+      },
+      {
+        "type": "string"
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/std.ts",
+    "source_line": 386,
+    "callback": "decimalFormat"
+  },
+  {
+    "id": "builtin:datetime:213",
+    "kind": "builtin",
+    "name": "parseUnixTime",
+    "args": [
+      {
+        "type": "integer"
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/datetime.ts",
+    "source_line": 213,
+    "callback": "parseUnixTime"
+  },
+  {
+    "id": "builtin:datetime:214",
+    "kind": "builtin",
+    "name": "parseUnixTimeAsLocal",
+    "args": [
+      {
+        "type": "integer"
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/datetime.ts",
+    "source_line": 214,
+    "callback": "parseUnixTimeAsLocal"
+  },
+  {
+    "id": "builtin:datetime:215",
+    "kind": "builtin",
+    "name": "nowLocal",
+    "args": [],
+    "return_type": null,
+    "source_file": "expressions/funcs/datetime.ts",
+    "source_line": 215,
+    "callback": "nowLocal"
+  },
+  {
+    "id": "builtin:datetime:216",
+    "kind": "builtin",
+    "name": "addMillis",
+    "args": [
+      {
+        "type": "datetime"
+      },
+      {
+        "type": "integer"
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/datetime.ts",
+    "source_line": 216,
+    "callback": "addMillis"
+  },
+  {
+    "id": "builtin:datetime:218",
+    "kind": "builtin",
+    "name": "setYear",
+    "args": [
+      {
+        "type": "datetime"
+      },
+      {
+        "type": "integer"
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/datetime.ts",
+    "source_line": 218,
+    "callback": "setYear"
+  },
+  {
+    "id": "builtin:datetime:219",
+    "kind": "builtin",
+    "name": "setMonth",
+    "args": [
+      {
+        "type": "datetime"
+      },
+      {
+        "type": "integer"
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/datetime.ts",
+    "source_line": 219,
+    "callback": "setMonth"
+  },
+  {
+    "id": "builtin:datetime:220",
+    "kind": "builtin",
+    "name": "setDay",
+    "args": [
+      {
+        "type": "datetime"
+      },
+      {
+        "type": "integer"
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/datetime.ts",
+    "source_line": 220,
+    "callback": "setDay"
+  },
+  {
+    "id": "builtin:datetime:221",
+    "kind": "builtin",
+    "name": "setHours",
+    "args": [
+      {
+        "type": "datetime"
+      },
+      {
+        "type": "integer"
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/datetime.ts",
+    "source_line": 221,
+    "callback": "setHours"
+  },
+  {
+    "id": "builtin:datetime:222",
+    "kind": "builtin",
+    "name": "setMinutes",
+    "args": [
+      {
+        "type": "datetime"
+      },
+      {
+        "type": "integer"
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/datetime.ts",
+    "source_line": 222,
+    "callback": "setMinutes"
+  },
+  {
+    "id": "builtin:datetime:223",
+    "kind": "builtin",
+    "name": "setSeconds",
+    "args": [
+      {
+        "type": "datetime"
+      },
+      {
+        "type": "integer"
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/datetime.ts",
+    "source_line": 223,
+    "callback": "setSeconds"
+  },
+  {
+    "id": "builtin:datetime:224",
+    "kind": "builtin",
+    "name": "setMillis",
+    "args": [
+      {
+        "type": "datetime"
+      },
+      {
+        "type": "integer"
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/datetime.ts",
+    "source_line": 224,
+    "callback": "setMillis"
+  },
+  {
+    "id": "builtin:datetime:226",
+    "kind": "builtin",
+    "name": "getYear",
+    "args": [
+      {
+        "type": "datetime"
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/datetime.ts",
+    "source_line": 226,
+    "callback": "getYear"
+  },
+  {
+    "id": "builtin:datetime:227",
+    "kind": "builtin",
+    "name": "getMonth",
+    "args": [
+      {
+        "type": "datetime"
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/datetime.ts",
+    "source_line": 227,
+    "callback": "getMonth"
+  },
+  {
+    "id": "builtin:datetime:228",
+    "kind": "builtin",
+    "name": "getDay",
+    "args": [
+      {
+        "type": "datetime"
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/datetime.ts",
+    "source_line": 228,
+    "callback": "getDay"
+  },
+  {
+    "id": "builtin:datetime:229",
+    "kind": "builtin",
+    "name": "getDayOfWeek",
+    "args": [
+      {
+        "type": "datetime"
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/datetime.ts",
+    "source_line": 229,
+    "callback": "getDayOfWeek"
+  },
+  {
+    "id": "builtin:datetime:230",
+    "kind": "builtin",
+    "name": "getHours",
+    "args": [
+      {
+        "type": "datetime"
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/datetime.ts",
+    "source_line": 230,
+    "callback": "getHours"
+  },
+  {
+    "id": "builtin:datetime:231",
+    "kind": "builtin",
+    "name": "getMinutes",
+    "args": [
+      {
+        "type": "datetime"
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/datetime.ts",
+    "source_line": 231,
+    "callback": "getMinutes"
+  },
+  {
+    "id": "builtin:datetime:232",
+    "kind": "builtin",
+    "name": "getSeconds",
+    "args": [
+      {
+        "type": "datetime"
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/datetime.ts",
+    "source_line": 232,
+    "callback": "getSeconds"
+  },
+  {
+    "id": "builtin:datetime:233",
+    "kind": "builtin",
+    "name": "getMillis",
+    "args": [
+      {
+        "type": "datetime"
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/datetime.ts",
+    "source_line": 233,
+    "callback": "getMillis"
+  },
+  {
+    "id": "builtin:datetime:235",
+    "kind": "builtin",
+    "name": "formatDateAsLocal",
+    "args": [
+      {
+        "type": "datetime"
+      },
+      {
+        "type": "string"
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/datetime.ts",
+    "source_line": 235,
+    "callback": "formatAsLocal"
+  },
+  {
+    "id": "builtin:datetime:236",
+    "kind": "builtin",
+    "name": "formatDateAsUTC",
+    "args": [
+      {
+        "type": "datetime"
+      },
+      {
+        "type": "string"
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/datetime.ts",
+    "source_line": 236,
+    "callback": "formatAsUTC"
+  },
+  {
+    "id": "builtin:datetime:237",
+    "kind": "builtin",
+    "name": "formatDateAsLocalWithLocale",
+    "args": [
+      {
+        "type": "datetime"
+      },
+      {
+        "type": "string"
+      },
+      {
+        "type": "string"
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/datetime.ts",
+    "source_line": 237,
+    "callback": "formatAsLocal"
+  },
+  {
+    "id": "builtin:datetime:238",
+    "kind": "builtin",
+    "name": "formatDateAsUTCWithLocale",
+    "args": [
+      {
+        "type": "datetime"
+      },
+      {
+        "type": "string"
+      },
+      {
+        "type": "string"
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/datetime.ts",
+    "source_line": 238,
+    "callback": "formatAsUTC"
+  },
+  {
+    "id": "builtin:datetime:240",
+    "kind": "builtin",
+    "name": "getTimestamp",
+    "args": [
+      {
+        "type": "datetime"
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/datetime.ts",
+    "source_line": 240,
+    "callback": "getTimestamp"
+  },
+  {
+    "id": "builtin:interval:68",
+    "kind": "builtin",
+    "name": "getIntervalSeconds",
+    "args": [
+      {
+        "type": "integer"
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/interval.ts",
+    "source_line": 68,
+    "callback": "getIntervalSeconds"
+  },
+  {
+    "id": "builtin:interval:69",
+    "kind": "builtin",
+    "name": "getIntervalTotalSeconds",
+    "args": [
+      {
+        "type": "integer"
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/interval.ts",
+    "source_line": 69,
+    "callback": "getIntervalTotalSeconds"
+  },
+  {
+    "id": "builtin:interval:70",
+    "kind": "builtin",
+    "name": "getIntervalMinutes",
+    "args": [
+      {
+        "type": "integer"
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/interval.ts",
+    "source_line": 70,
+    "callback": "getIntervalMinutes"
+  },
+  {
+    "id": "builtin:interval:71",
+    "kind": "builtin",
+    "name": "getIntervalTotalMinutes",
+    "args": [
+      {
+        "type": "integer"
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/interval.ts",
+    "source_line": 71,
+    "callback": "getIntervalTotalMinutes"
+  },
+  {
+    "id": "builtin:interval:72",
+    "kind": "builtin",
+    "name": "getIntervalHours",
+    "args": [
+      {
+        "type": "integer"
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/interval.ts",
+    "source_line": 72,
+    "callback": "getIntervalHours"
+  },
+  {
+    "id": "builtin:interval:73",
+    "kind": "builtin",
+    "name": "getIntervalTotalHours",
+    "args": [
+      {
+        "type": "integer"
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/interval.ts",
+    "source_line": 73,
+    "callback": "getIntervalTotalHours"
+  },
+  {
+    "id": "builtin:interval:74",
+    "kind": "builtin",
+    "name": "getIntervalTotalDays",
+    "args": [
+      {
+        "type": "integer"
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/interval.ts",
+    "source_line": 74,
+    "callback": "getIntervalTotalDays"
+  },
+  {
+    "id": "builtin:interval:75",
+    "kind": "builtin",
+    "name": "getIntervalTotalWeeks",
+    "args": [
+      {
+        "type": "integer"
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/interval.ts",
+    "source_line": 75,
+    "callback": "getIntervalTotalWeeks"
+  },
+  {
+    "id": "builtin:strings:183",
+    "kind": "builtin",
+    "name": "len",
+    "args": [
+      {
+        "type": "string"
+      }
+    ],
+    "return_type": "integer",
+    "source_file": "expressions/funcs/strings.ts",
+    "source_line": 183,
+    "callback": "len"
+  },
+  {
+    "id": "builtin:strings:184",
+    "kind": "builtin",
+    "name": "contains",
+    "args": [
+      {
+        "type": "string"
+      },
+      {
+        "type": "string"
+      }
+    ],
+    "return_type": "boolean",
+    "source_file": "expressions/funcs/strings.ts",
+    "source_line": 184,
+    "callback": "contains"
+  },
+  {
+    "id": "builtin:strings:185",
+    "kind": "builtin",
+    "name": "substring",
+    "args": [
+      {
+        "type": "string"
+      },
+      {
+        "type": "integer"
+      },
+      {
+        "type": "integer"
+      }
+    ],
+    "return_type": "string",
+    "source_file": "expressions/funcs/strings.ts",
+    "source_line": 185,
+    "callback": "substring"
+  },
+  {
+    "id": "builtin:strings:186",
+    "kind": "builtin",
+    "name": "replaceAll",
+    "args": [
+      {
+        "type": "string"
+      },
+      {
+        "type": "string"
+      },
+      {
+        "type": "string"
+      }
+    ],
+    "return_type": "string",
+    "source_file": "expressions/funcs/strings.ts",
+    "source_line": 186,
+    "callback": "replaceAll"
+  },
+  {
+    "id": "builtin:strings:187",
+    "kind": "builtin",
+    "name": "index",
+    "args": [
+      {
+        "type": "string"
+      },
+      {
+        "type": "string"
+      }
+    ],
+    "return_type": "integer",
+    "source_file": "expressions/funcs/strings.ts",
+    "source_line": 187,
+    "callback": "index"
+  },
+  {
+    "id": "builtin:strings:188",
+    "kind": "builtin",
+    "name": "lastIndex",
+    "args": [
+      {
+        "type": "string"
+      },
+      {
+        "type": "string"
+      }
+    ],
+    "return_type": "integer",
+    "source_file": "expressions/funcs/strings.ts",
+    "source_line": 188,
+    "callback": "lastIndex"
+  },
+  {
+    "id": "builtin:strings:189",
+    "kind": "builtin",
+    "name": "trim",
+    "args": [
+      {
+        "type": "string"
+      }
+    ],
+    "return_type": "string",
+    "source_file": "expressions/funcs/strings.ts",
+    "source_line": 189,
+    "callback": "trim"
+  },
+  {
+    "id": "builtin:strings:190",
+    "kind": "builtin",
+    "name": "trimLeft",
+    "args": [
+      {
+        "type": "string"
+      }
+    ],
+    "return_type": "string",
+    "source_file": "expressions/funcs/strings.ts",
+    "source_line": 190,
+    "callback": "trimLeft"
+  },
+  {
+    "id": "builtin:strings:191",
+    "kind": "builtin",
+    "name": "trimRight",
+    "args": [
+      {
+        "type": "string"
+      }
+    ],
+    "return_type": "string",
+    "source_file": "expressions/funcs/strings.ts",
+    "source_line": 191,
+    "callback": "trimRight"
+  },
+  {
+    "id": "builtin:strings:192",
+    "kind": "builtin",
+    "name": "toUpperCase",
+    "args": [
+      {
+        "type": "string"
+      }
+    ],
+    "return_type": "string",
+    "source_file": "expressions/funcs/strings.ts",
+    "source_line": 192,
+    "callback": "toUpperCase"
+  },
+  {
+    "id": "builtin:strings:193",
+    "kind": "builtin",
+    "name": "toLowerCase",
+    "args": [
+      {
+        "type": "string"
+      }
+    ],
+    "return_type": "string",
+    "source_file": "expressions/funcs/strings.ts",
+    "source_line": 193,
+    "callback": "toLowerCase"
+  },
+  {
+    "id": "builtin:strings:194",
+    "kind": "builtin",
+    "name": "padStart",
+    "args": [
+      {
+        "type": "string"
+      },
+      {
+        "type": "integer"
+      },
+      {
+        "type": "string"
+      }
+    ],
+    "return_type": "string",
+    "source_file": "expressions/funcs/strings.ts",
+    "source_line": 194,
+    "callback": "padStart"
+  },
+  {
+    "id": "builtin:strings:195",
+    "kind": "builtin",
+    "name": "padStart",
+    "args": [
+      {
+        "type": "integer"
+      },
+      {
+        "type": "integer"
+      },
+      {
+        "type": "string"
+      }
+    ],
+    "return_type": "string",
+    "source_file": "expressions/funcs/strings.ts",
+    "source_line": 195,
+    "callback": "padStart"
+  },
+  {
+    "id": "builtin:strings:196",
+    "kind": "builtin",
+    "name": "padEnd",
+    "args": [
+      {
+        "type": "string"
+      },
+      {
+        "type": "integer"
+      },
+      {
+        "type": "string"
+      }
+    ],
+    "return_type": "string",
+    "source_file": "expressions/funcs/strings.ts",
+    "source_line": 196,
+    "callback": "padEnd"
+  },
+  {
+    "id": "builtin:strings:197",
+    "kind": "builtin",
+    "name": "padEnd",
+    "args": [
+      {
+        "type": "integer"
+      },
+      {
+        "type": "integer"
+      },
+      {
+        "type": "string"
+      }
+    ],
+    "return_type": "string",
+    "source_file": "expressions/funcs/strings.ts",
+    "source_line": 197,
+    "callback": "padEnd"
+  },
+  {
+    "id": "builtin:strings:198",
+    "kind": "builtin",
+    "name": "testRegex",
+    "args": [
+      {
+        "type": "string"
+      },
+      {
+        "type": "string"
+      }
+    ],
+    "return_type": "boolean",
+    "source_file": "expressions/funcs/strings.ts",
+    "source_line": 198,
+    "callback": "testRegex"
+  },
+  {
+    "id": "builtin:strings:199",
+    "kind": "builtin",
+    "name": "encodeRegex",
+    "args": [
+      {
+        "type": "string"
+      }
+    ],
+    "return_type": "string",
+    "source_file": "expressions/funcs/strings.ts",
+    "source_line": 199,
+    "callback": "encodeRegex"
+  },
+  {
+    "id": "builtin:math:326",
+    "kind": "builtin",
+    "name": "div",
+    "args": [
+      {
+        "type": "integer"
+      },
+      {
+        "type": "integer"
+      }
+    ],
+    "return_type": "integer",
+    "source_file": "expressions/funcs/math.ts",
+    "source_line": 326,
+    "callback": "divInteger"
+  },
+  {
+    "id": "builtin:math:327",
+    "kind": "builtin",
+    "name": "div",
+    "args": [
+      {
+        "type": "number"
+      },
+      {
+        "type": "number"
+      }
+    ],
+    "return_type": "number",
+    "source_file": "expressions/funcs/math.ts",
+    "source_line": 327,
+    "callback": "divNumber"
+  },
+  {
+    "id": "builtin:math:329",
+    "kind": "builtin",
+    "name": "mod",
+    "args": [
+      {
+        "type": "integer"
+      },
+      {
+        "type": "integer"
+      }
+    ],
+    "return_type": "integer",
+    "source_file": "expressions/funcs/math.ts",
+    "source_line": 329,
+    "callback": "modInteger"
+  },
+  {
+    "id": "builtin:math:330",
+    "kind": "builtin",
+    "name": "mod",
+    "args": [
+      {
+        "type": "number"
+      },
+      {
+        "type": "number"
+      }
+    ],
+    "return_type": "number",
+    "source_file": "expressions/funcs/math.ts",
+    "source_line": 330,
+    "callback": "modNumber"
+  },
+  {
+    "id": "builtin:math:332",
+    "kind": "builtin",
+    "name": "mul",
+    "args": [
+      {
+        "type": "integer",
+        "isVararg": true
+      }
+    ],
+    "return_type": "integer",
+    "source_file": "expressions/funcs/math.ts",
+    "source_line": 332,
+    "callback": "mulInteger"
+  },
+  {
+    "id": "builtin:math:336",
+    "kind": "builtin",
+    "name": "mul",
+    "args": [
+      {
+        "type": "number",
+        "isVararg": true
+      }
+    ],
+    "return_type": "number",
+    "source_file": "expressions/funcs/math.ts",
+    "source_line": 336,
+    "callback": "mulNumber"
+  },
+  {
+    "id": "builtin:math:341",
+    "kind": "builtin",
+    "name": "sub",
+    "args": [
+      {
+        "type": "integer",
+        "isVararg": true
+      }
+    ],
+    "return_type": "integer",
+    "source_file": "expressions/funcs/math.ts",
+    "source_line": 341,
+    "callback": "subInteger"
+  },
+  {
+    "id": "builtin:math:345",
+    "kind": "builtin",
+    "name": "sub",
+    "args": [
+      {
+        "type": "number",
+        "isVararg": true
+      }
+    ],
+    "return_type": "number",
+    "source_file": "expressions/funcs/math.ts",
+    "source_line": 345,
+    "callback": "subNumber"
+  },
+  {
+    "id": "builtin:math:350",
+    "kind": "builtin",
+    "name": "sum",
+    "args": [
+      {
+        "type": "integer",
+        "isVararg": true
+      }
+    ],
+    "return_type": "integer",
+    "source_file": "expressions/funcs/math.ts",
+    "source_line": 350,
+    "callback": "sumInteger"
+  },
+  {
+    "id": "builtin:math:354",
+    "kind": "builtin",
+    "name": "sum",
+    "args": [
+      {
+        "type": "number",
+        "isVararg": true
+      }
+    ],
+    "return_type": "number",
+    "source_file": "expressions/funcs/math.ts",
+    "source_line": 354,
+    "callback": "sumNumber"
+  },
+  {
+    "id": "builtin:math:359",
+    "kind": "builtin",
+    "name": "abs",
+    "args": [
+      {
+        "type": "integer"
+      }
+    ],
+    "return_type": "integer",
+    "source_file": "expressions/funcs/math.ts",
+    "source_line": 359,
+    "callback": "absInteger"
+  },
+  {
+    "id": "builtin:math:360",
+    "kind": "builtin",
+    "name": "abs",
+    "args": [
+      {
+        "type": "number"
+      }
+    ],
+    "return_type": "number",
+    "source_file": "expressions/funcs/math.ts",
+    "source_line": 360,
+    "callback": "absNumber"
+  },
+  {
+    "id": "builtin:math:362",
+    "kind": "builtin",
+    "name": "max",
+    "args": [
+      {
+        "type": "integer",
+        "isVararg": true
+      }
+    ],
+    "return_type": "integer",
+    "source_file": "expressions/funcs/math.ts",
+    "source_line": 362,
+    "callback": "maxInt"
+  },
+  {
+    "id": "builtin:math:366",
+    "kind": "builtin",
+    "name": "max",
+    "args": [
+      {
+        "type": "number",
+        "isVararg": true
+      }
+    ],
+    "return_type": "number",
+    "source_file": "expressions/funcs/math.ts",
+    "source_line": 366,
+    "callback": "maxNum"
+  },
+  {
+    "id": "builtin:math:371",
+    "kind": "builtin",
+    "name": "min",
+    "args": [
+      {
+        "type": "integer",
+        "isVararg": true
+      }
+    ],
+    "return_type": "integer",
+    "source_file": "expressions/funcs/math.ts",
+    "source_line": 371,
+    "callback": "minInt"
+  },
+  {
+    "id": "builtin:math:375",
+    "kind": "builtin",
+    "name": "min",
+    "args": [
+      {
+        "type": "number",
+        "isVararg": true
+      }
+    ],
+    "return_type": "number",
+    "source_file": "expressions/funcs/math.ts",
+    "source_line": 375,
+    "callback": "minNum"
+  },
+  {
+    "id": "builtin:math:380",
+    "kind": "builtin",
+    "name": "maxNumber",
+    "args": [],
+    "return_type": "number",
+    "source_file": "expressions/funcs/math.ts",
+    "source_line": 380,
+    "callback": "maxNumber"
+  },
+  {
+    "id": "builtin:math:381",
+    "kind": "builtin",
+    "name": "minNumber",
+    "args": [],
+    "return_type": "number",
+    "source_file": "expressions/funcs/math.ts",
+    "source_line": 381,
+    "callback": "minNumber"
+  },
+  {
+    "id": "builtin:math:383",
+    "kind": "builtin",
+    "name": "maxInteger",
+    "args": [],
+    "return_type": "integer",
+    "source_file": "expressions/funcs/math.ts",
+    "source_line": 383,
+    "callback": "maxInteger"
+  },
+  {
+    "id": "builtin:math:384",
+    "kind": "builtin",
+    "name": "minInteger",
+    "args": [],
+    "return_type": "integer",
+    "source_file": "expressions/funcs/math.ts",
+    "source_line": 384,
+    "callback": "minInteger"
+  },
+  {
+    "id": "builtin:math:386",
+    "kind": "builtin",
+    "name": "round",
+    "args": [
+      {
+        "type": "number"
+      }
+    ],
+    "return_type": "number",
+    "source_file": "expressions/funcs/math.ts",
+    "source_line": 386,
+    "callback": "round"
+  },
+  {
+    "id": "builtin:math:387",
+    "kind": "builtin",
+    "name": "floor",
+    "args": [
+      {
+        "type": "number"
+      }
+    ],
+    "return_type": "number",
+    "source_file": "expressions/funcs/math.ts",
+    "source_line": 387,
+    "callback": "floor"
+  },
+  {
+    "id": "builtin:math:388",
+    "kind": "builtin",
+    "name": "ceil",
+    "args": [
+      {
+        "type": "number"
+      }
+    ],
+    "return_type": "number",
+    "source_file": "expressions/funcs/math.ts",
+    "source_line": 388,
+    "callback": "ceil"
+  },
+  {
+    "id": "builtin:math:390",
+    "kind": "builtin",
+    "name": "signum",
+    "args": [
+      {
+        "type": "integer"
+      }
+    ],
+    "return_type": "integer",
+    "source_file": "expressions/funcs/math.ts",
+    "source_line": 390,
+    "callback": "signumInteger"
+  },
+  {
+    "id": "builtin:math:391",
+    "kind": "builtin",
+    "name": "signum",
+    "args": [
+      {
+        "type": "number"
+      }
+    ],
+    "return_type": "number",
+    "source_file": "expressions/funcs/math.ts",
+    "source_line": 391,
+    "callback": "signumNumber"
+  },
+  {
+    "id": "builtin:math:393",
+    "kind": "builtin",
+    "name": "copySign",
+    "args": [
+      {
+        "type": "integer"
+      },
+      {
+        "type": "integer"
+      }
+    ],
+    "return_type": "integer",
+    "source_file": "expressions/funcs/math.ts",
+    "source_line": 393,
+    "callback": "copySignInteger"
+  },
+  {
+    "id": "builtin:math:394",
+    "kind": "builtin",
+    "name": "copySign",
+    "args": [
+      {
+        "type": "number"
+      },
+      {
+        "type": "number"
+      }
+    ],
+    "return_type": "number",
+    "source_file": "expressions/funcs/math.ts",
+    "source_line": 394,
+    "callback": "copySignNumber"
+  },
+  {
+    "id": "builtin:colors:118",
+    "kind": "builtin",
+    "name": "getColorAlpha",
+    "args": [
+      {
+        "type": "string"
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/colors.ts",
+    "source_line": 118,
+    "callback": "getColorAlpha"
+  },
+  {
+    "id": "builtin:colors:119",
+    "kind": "builtin",
+    "name": "getColorAlpha",
+    "args": [
+      {
+        "type": "color"
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/colors.ts",
+    "source_line": 119,
+    "callback": "getColorAlpha"
+  },
+  {
+    "id": "builtin:colors:120",
+    "kind": "builtin",
+    "name": "getColorRed",
+    "args": [
+      {
+        "type": "string"
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/colors.ts",
+    "source_line": 120,
+    "callback": "getColorRed"
+  },
+  {
+    "id": "builtin:colors:121",
+    "kind": "builtin",
+    "name": "getColorRed",
+    "args": [
+      {
+        "type": "color"
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/colors.ts",
+    "source_line": 121,
+    "callback": "getColorRed"
+  },
+  {
+    "id": "builtin:colors:122",
+    "kind": "builtin",
+    "name": "getColorGreen",
+    "args": [
+      {
+        "type": "string"
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/colors.ts",
+    "source_line": 122,
+    "callback": "getColorGreen"
+  },
+  {
+    "id": "builtin:colors:123",
+    "kind": "builtin",
+    "name": "getColorGreen",
+    "args": [
+      {
+        "type": "color"
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/colors.ts",
+    "source_line": 123,
+    "callback": "getColorGreen"
+  },
+  {
+    "id": "builtin:colors:124",
+    "kind": "builtin",
+    "name": "getColorBlue",
+    "args": [
+      {
+        "type": "string"
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/colors.ts",
+    "source_line": 124,
+    "callback": "getColorBlue"
+  },
+  {
+    "id": "builtin:colors:125",
+    "kind": "builtin",
+    "name": "getColorBlue",
+    "args": [
+      {
+        "type": "color"
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/colors.ts",
+    "source_line": 125,
+    "callback": "getColorBlue"
+  },
+  {
+    "id": "builtin:colors:127",
+    "kind": "builtin",
+    "name": "setColorAlpha",
+    "args": [
+      {
+        "type": "string"
+      },
+      {
+        "type": "number"
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/colors.ts",
+    "source_line": 127,
+    "callback": "setColorAlpha"
+  },
+  {
+    "id": "builtin:colors:128",
+    "kind": "builtin",
+    "name": "setColorAlpha",
+    "args": [
+      {
+        "type": "color"
+      },
+      {
+        "type": "number"
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/colors.ts",
+    "source_line": 128,
+    "callback": "setColorAlpha"
+  },
+  {
+    "id": "builtin:colors:129",
+    "kind": "builtin",
+    "name": "setColorRed",
+    "args": [
+      {
+        "type": "string"
+      },
+      {
+        "type": "number"
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/colors.ts",
+    "source_line": 129,
+    "callback": "setColorRed"
+  },
+  {
+    "id": "builtin:colors:130",
+    "kind": "builtin",
+    "name": "setColorRed",
+    "args": [
+      {
+        "type": "color"
+      },
+      {
+        "type": "number"
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/colors.ts",
+    "source_line": 130,
+    "callback": "setColorRed"
+  },
+  {
+    "id": "builtin:colors:131",
+    "kind": "builtin",
+    "name": "setColorGreen",
+    "args": [
+      {
+        "type": "string"
+      },
+      {
+        "type": "number"
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/colors.ts",
+    "source_line": 131,
+    "callback": "setColorGreen"
+  },
+  {
+    "id": "builtin:colors:132",
+    "kind": "builtin",
+    "name": "setColorGreen",
+    "args": [
+      {
+        "type": "color"
+      },
+      {
+        "type": "number"
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/colors.ts",
+    "source_line": 132,
+    "callback": "setColorGreen"
+  },
+  {
+    "id": "builtin:colors:133",
+    "kind": "builtin",
+    "name": "setColorBlue",
+    "args": [
+      {
+        "type": "string"
+      },
+      {
+        "type": "number"
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/colors.ts",
+    "source_line": 133,
+    "callback": "setColorBlue"
+  },
+  {
+    "id": "builtin:colors:134",
+    "kind": "builtin",
+    "name": "setColorBlue",
+    "args": [
+      {
+        "type": "color"
+      },
+      {
+        "type": "number"
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/colors.ts",
+    "source_line": 134,
+    "callback": "setColorBlue"
+  },
+  {
+    "id": "builtin:colors:136",
+    "kind": "builtin",
+    "name": "rgb",
+    "args": [
+      {
+        "type": "number"
+      },
+      {
+        "type": "number"
+      },
+      {
+        "type": "number"
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/colors.ts",
+    "source_line": 136,
+    "callback": "rgb"
+  },
+  {
+    "id": "builtin:colors:137",
+    "kind": "builtin",
+    "name": "argb",
+    "args": [
+      {
+        "type": "number"
+      },
+      {
+        "type": "number"
+      },
+      {
+        "type": "number"
+      },
+      {
+        "type": "number"
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/colors.ts",
+    "source_line": 137,
+    "callback": "argb"
+  },
+  {
+    "id": "builtin:colors:139",
+    "kind": "builtin",
+    "name": "alphaBlend",
+    "args": [
+      {
+        "type": "color"
+      },
+      {
+        "type": "color"
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/colors.ts",
+    "source_line": 139,
+    "callback": "alphaBlend"
+  },
+  {
+    "id": "builtin:dict:141",
+    "kind": "builtin",
+    "name": "getDictString",
+    "args": [
+      {
+        "type": "dict"
+      },
+      {
+        "type": "string",
+        "isVararg": true
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/dict.ts",
+    "source_line": 141,
+    "callback": "getDictString"
+  },
+  {
+    "id": "builtin:dict:142",
+    "kind": "builtin",
+    "name": "getStringFromDict",
+    "args": [
+      {
+        "type": "dict"
+      },
+      {
+        "type": "string",
+        "isVararg": true
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/dict.ts",
+    "source_line": 142,
+    "callback": "getDictString"
+  },
+  {
+    "id": "builtin:dict:144",
+    "kind": "builtin",
+    "name": "getDictNumber",
+    "args": [
+      {
+        "type": "dict"
+      },
+      {
+        "type": "string",
+        "isVararg": true
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/dict.ts",
+    "source_line": 144,
+    "callback": "getDictNumber"
+  },
+  {
+    "id": "builtin:dict:145",
+    "kind": "builtin",
+    "name": "getNumberFromDict",
+    "args": [
+      {
+        "type": "dict"
+      },
+      {
+        "type": "string",
+        "isVararg": true
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/dict.ts",
+    "source_line": 145,
+    "callback": "getDictNumber"
+  },
+  {
+    "id": "builtin:dict:147",
+    "kind": "builtin",
+    "name": "getDictInteger",
+    "args": [
+      {
+        "type": "dict"
+      },
+      {
+        "type": "string",
+        "isVararg": true
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/dict.ts",
+    "source_line": 147,
+    "callback": "getDictInteger"
+  },
+  {
+    "id": "builtin:dict:148",
+    "kind": "builtin",
+    "name": "getIntegerFromDict",
+    "args": [
+      {
+        "type": "dict"
+      },
+      {
+        "type": "string",
+        "isVararg": true
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/dict.ts",
+    "source_line": 148,
+    "callback": "getDictInteger"
+  },
+  {
+    "id": "builtin:dict:150",
+    "kind": "builtin",
+    "name": "getDictBoolean",
+    "args": [
+      {
+        "type": "dict"
+      },
+      {
+        "type": "string",
+        "isVararg": true
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/dict.ts",
+    "source_line": 150,
+    "callback": "getDictBoolean"
+  },
+  {
+    "id": "builtin:dict:151",
+    "kind": "builtin",
+    "name": "getBooleanFromDict",
+    "args": [
+      {
+        "type": "dict"
+      },
+      {
+        "type": "string",
+        "isVararg": true
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/dict.ts",
+    "source_line": 151,
+    "callback": "getDictBoolean"
+  },
+  {
+    "id": "builtin:dict:153",
+    "kind": "builtin",
+    "name": "getDictColor",
+    "args": [
+      {
+        "type": "dict"
+      },
+      {
+        "type": "string",
+        "isVararg": true
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/dict.ts",
+    "source_line": 153,
+    "callback": "getDictColor"
+  },
+  {
+    "id": "builtin:dict:154",
+    "kind": "builtin",
+    "name": "getColorFromDict",
+    "args": [
+      {
+        "type": "dict"
+      },
+      {
+        "type": "string",
+        "isVararg": true
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/dict.ts",
+    "source_line": 154,
+    "callback": "getDictColor"
+  },
+  {
+    "id": "builtin:dict:156",
+    "kind": "builtin",
+    "name": "getDictUrl",
+    "args": [
+      {
+        "type": "dict"
+      },
+      {
+        "type": "string",
+        "isVararg": true
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/dict.ts",
+    "source_line": 156,
+    "callback": "getDictUrl"
+  },
+  {
+    "id": "builtin:dict:157",
+    "kind": "builtin",
+    "name": "getUrlFromDict",
+    "args": [
+      {
+        "type": "dict"
+      },
+      {
+        "type": "string",
+        "isVararg": true
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/dict.ts",
+    "source_line": 157,
+    "callback": "getDictUrl"
+  },
+  {
+    "id": "builtin:dict:159",
+    "kind": "builtin",
+    "name": "getDictOptString",
+    "args": [
+      {
+        "type": "string"
+      },
+      {
+        "type": "dict"
+      },
+      {
+        "type": "string",
+        "isVararg": true
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/dict.ts",
+    "source_line": 159,
+    "callback": "getDictOptString"
+  },
+  {
+    "id": "builtin:dict:160",
+    "kind": "builtin",
+    "name": "getOptStringFromDict",
+    "args": [
+      {
+        "type": "string"
+      },
+      {
+        "type": "dict"
+      },
+      {
+        "type": "string",
+        "isVararg": true
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/dict.ts",
+    "source_line": 160,
+    "callback": "getDictOptString"
+  },
+  {
+    "id": "builtin:dict:162",
+    "kind": "builtin",
+    "name": "getDictOptNumber",
+    "args": [
+      {
+        "type": "number"
+      },
+      {
+        "type": "dict"
+      },
+      {
+        "type": "string",
+        "isVararg": true
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/dict.ts",
+    "source_line": 162,
+    "callback": "getDictOptNumber"
+  },
+  {
+    "id": "builtin:dict:163",
+    "kind": "builtin",
+    "name": "getOptNumberFromDict",
+    "args": [
+      {
+        "type": "number"
+      },
+      {
+        "type": "dict"
+      },
+      {
+        "type": "string",
+        "isVararg": true
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/dict.ts",
+    "source_line": 163,
+    "callback": "getDictOptNumber"
+  },
+  {
+    "id": "builtin:dict:165",
+    "kind": "builtin",
+    "name": "getDictOptInteger",
+    "args": [
+      {
+        "type": "integer"
+      },
+      {
+        "type": "dict"
+      },
+      {
+        "type": "string",
+        "isVararg": true
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/dict.ts",
+    "source_line": 165,
+    "callback": "getDictOptInteger"
+  },
+  {
+    "id": "builtin:dict:166",
+    "kind": "builtin",
+    "name": "getOptIntegerFromDict",
+    "args": [
+      {
+        "type": "integer"
+      },
+      {
+        "type": "dict"
+      },
+      {
+        "type": "string",
+        "isVararg": true
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/dict.ts",
+    "source_line": 166,
+    "callback": "getDictOptInteger"
+  },
+  {
+    "id": "builtin:dict:168",
+    "kind": "builtin",
+    "name": "getDictOptBoolean",
+    "args": [
+      {
+        "type": "boolean"
+      },
+      {
+        "type": "dict"
+      },
+      {
+        "type": "string",
+        "isVararg": true
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/dict.ts",
+    "source_line": 168,
+    "callback": "getDictOptBoolean"
+  },
+  {
+    "id": "builtin:dict:169",
+    "kind": "builtin",
+    "name": "getOptBooleanFromDict",
+    "args": [
+      {
+        "type": "boolean"
+      },
+      {
+        "type": "dict"
+      },
+      {
+        "type": "string",
+        "isVararg": true
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/dict.ts",
+    "source_line": 169,
+    "callback": "getDictOptBoolean"
+  },
+  {
+    "id": "builtin:dict:171",
+    "kind": "builtin",
+    "name": "getDictOptColor",
+    "args": [
+      {
+        "type": "color"
+      },
+      {
+        "type": "dict"
+      },
+      {
+        "type": "string",
+        "isVararg": true
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/dict.ts",
+    "source_line": 171,
+    "callback": "getDictOptColor"
+  },
+  {
+    "id": "builtin:dict:172",
+    "kind": "builtin",
+    "name": "getOptColorFromDict",
+    "args": [
+      {
+        "type": "color"
+      },
+      {
+        "type": "dict"
+      },
+      {
+        "type": "string",
+        "isVararg": true
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/dict.ts",
+    "source_line": 172,
+    "callback": "getDictOptColor"
+  },
+  {
+    "id": "builtin:dict:174",
+    "kind": "builtin",
+    "name": "getDictOptColor",
+    "args": [
+      {
+        "type": "string"
+      },
+      {
+        "type": "dict"
+      },
+      {
+        "type": "string",
+        "isVararg": true
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/dict.ts",
+    "source_line": 174,
+    "callback": "getDictOptColor"
+  },
+  {
+    "id": "builtin:dict:175",
+    "kind": "builtin",
+    "name": "getOptColorFromDict",
+    "args": [
+      {
+        "type": "string"
+      },
+      {
+        "type": "dict"
+      },
+      {
+        "type": "string",
+        "isVararg": true
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/dict.ts",
+    "source_line": 175,
+    "callback": "getDictOptColor"
+  },
+  {
+    "id": "builtin:dict:177",
+    "kind": "builtin",
+    "name": "getDictOptUrl",
+    "args": [
+      {
+        "type": "string"
+      },
+      {
+        "type": "dict"
+      },
+      {
+        "type": "string",
+        "isVararg": true
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/dict.ts",
+    "source_line": 177,
+    "callback": "getDictOptUrl"
+  },
+  {
+    "id": "builtin:dict:178",
+    "kind": "builtin",
+    "name": "getOptUrlFromDict",
+    "args": [
+      {
+        "type": "string"
+      },
+      {
+        "type": "dict"
+      },
+      {
+        "type": "string",
+        "isVararg": true
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/dict.ts",
+    "source_line": 178,
+    "callback": "getDictOptUrl"
+  },
+  {
+    "id": "builtin:dict:180",
+    "kind": "builtin",
+    "name": "getDictOptUrl",
+    "args": [
+      {
+        "type": "url"
+      },
+      {
+        "type": "dict"
+      },
+      {
+        "type": "string",
+        "isVararg": true
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/dict.ts",
+    "source_line": 180,
+    "callback": "getDictOptUrl"
+  },
+  {
+    "id": "builtin:dict:181",
+    "kind": "builtin",
+    "name": "getOptUrlFromDict",
+    "args": [
+      {
+        "type": "url"
+      },
+      {
+        "type": "dict"
+      },
+      {
+        "type": "string",
+        "isVararg": true
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/dict.ts",
+    "source_line": 181,
+    "callback": "getDictOptUrl"
+  },
+  {
+    "id": "builtin:dict:183",
+    "kind": "builtin",
+    "name": "getDictFromDict",
+    "args": [
+      {
+        "type": "dict"
+      },
+      {
+        "type": "string",
+        "isVararg": true
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/dict.ts",
+    "source_line": 183,
+    "callback": "getDictDict"
+  },
+  {
+    "id": "builtin:dict:185",
+    "kind": "builtin",
+    "name": "getArrayFromDict",
+    "args": [
+      {
+        "type": "dict"
+      },
+      {
+        "type": "string",
+        "isVararg": true
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/dict.ts",
+    "source_line": 185,
+    "callback": "getDictArray"
+  },
+  {
+    "id": "builtin:dict:187",
+    "kind": "builtin",
+    "name": "getOptArrayFromDict",
+    "args": [
+      {
+        "type": "dict"
+      },
+      {
+        "type": "string",
+        "isVararg": true
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/dict.ts",
+    "source_line": 187,
+    "callback": "getDictOptArray"
+  },
+  {
+    "id": "builtin:dict:189",
+    "kind": "builtin",
+    "name": "getOptDictFromDict",
+    "args": [
+      {
+        "type": "dict"
+      },
+      {
+        "type": "string",
+        "isVararg": true
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/dict.ts",
+    "source_line": 189,
+    "callback": "getDictOptDict"
+  },
+  {
+    "id": "builtin:dict:191",
+    "kind": "builtin",
+    "name": "len",
+    "args": [
+      {
+        "type": "dict"
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/dict.ts",
+    "source_line": 191,
+    "callback": "len"
+  },
+  {
+    "id": "builtin:dict:192",
+    "kind": "builtin",
+    "name": "getDictKeys",
+    "args": [
+      {
+        "type": "dict"
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/dict.ts",
+    "source_line": 192,
+    "callback": "getDictKeys"
+  },
+  {
+    "id": "builtin:dict:193",
+    "kind": "builtin",
+    "name": "getDictValues",
+    "args": [
+      {
+        "type": "dict"
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/dict.ts",
+    "source_line": 193,
+    "callback": "getDictValues"
+  },
+  {
+    "id": "builtin:array:238",
+    "kind": "builtin",
+    "name": "getArrayString",
+    "args": [
+      {
+        "type": "array"
+      },
+      {
+        "type": "integer"
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/array.ts",
+    "source_line": 238,
+    "callback": "getArrayString"
+  },
+  {
+    "id": "builtin:array:242",
+    "kind": "builtin",
+    "name": "getStringFromArray",
+    "args": [
+      {
+        "type": "array"
+      },
+      {
+        "type": "integer"
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/array.ts",
+    "source_line": 242,
+    "callback": "getArrayString"
+  },
+  {
+    "id": "builtin:array:247",
+    "kind": "builtin",
+    "name": "getArrayNumber",
+    "args": [
+      {
+        "type": "array"
+      },
+      {
+        "type": "integer"
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/array.ts",
+    "source_line": 247,
+    "callback": "getArrayNumber"
+  },
+  {
+    "id": "builtin:array:251",
+    "kind": "builtin",
+    "name": "getNumberFromArray",
+    "args": [
+      {
+        "type": "array"
+      },
+      {
+        "type": "integer"
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/array.ts",
+    "source_line": 251,
+    "callback": "getArrayNumber"
+  },
+  {
+    "id": "builtin:array:256",
+    "kind": "builtin",
+    "name": "getArrayInteger",
+    "args": [
+      {
+        "type": "array"
+      },
+      {
+        "type": "integer"
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/array.ts",
+    "source_line": 256,
+    "callback": "getArrayInteger"
+  },
+  {
+    "id": "builtin:array:260",
+    "kind": "builtin",
+    "name": "getIntegerFromArray",
+    "args": [
+      {
+        "type": "array"
+      },
+      {
+        "type": "integer"
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/array.ts",
+    "source_line": 260,
+    "callback": "getArrayInteger"
+  },
+  {
+    "id": "builtin:array:265",
+    "kind": "builtin",
+    "name": "getArrayBoolean",
+    "args": [
+      {
+        "type": "array"
+      },
+      {
+        "type": "integer"
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/array.ts",
+    "source_line": 265,
+    "callback": "getArrayBoolean"
+  },
+  {
+    "id": "builtin:array:269",
+    "kind": "builtin",
+    "name": "getBooleanFromArray",
+    "args": [
+      {
+        "type": "array"
+      },
+      {
+        "type": "integer"
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/array.ts",
+    "source_line": 269,
+    "callback": "getArrayBoolean"
+  },
+  {
+    "id": "builtin:array:274",
+    "kind": "builtin",
+    "name": "getArrayColor",
+    "args": [
+      {
+        "type": "array"
+      },
+      {
+        "type": "integer"
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/array.ts",
+    "source_line": 274,
+    "callback": "getArrayColor"
+  },
+  {
+    "id": "builtin:array:278",
+    "kind": "builtin",
+    "name": "getColorFromArray",
+    "args": [
+      {
+        "type": "array"
+      },
+      {
+        "type": "integer"
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/array.ts",
+    "source_line": 278,
+    "callback": "getArrayColor"
+  },
+  {
+    "id": "builtin:array:283",
+    "kind": "builtin",
+    "name": "getArrayUrl",
+    "args": [
+      {
+        "type": "array"
+      },
+      {
+        "type": "integer"
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/array.ts",
+    "source_line": 283,
+    "callback": "getArrayUrl"
+  },
+  {
+    "id": "builtin:array:287",
+    "kind": "builtin",
+    "name": "getUrlFromArray",
+    "args": [
+      {
+        "type": "array"
+      },
+      {
+        "type": "integer"
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/array.ts",
+    "source_line": 287,
+    "callback": "getArrayUrl"
+  },
+  {
+    "id": "builtin:array:292",
+    "kind": "builtin",
+    "name": "getArrayFromArray",
+    "args": [
+      {
+        "type": "array"
+      },
+      {
+        "type": "integer"
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/array.ts",
+    "source_line": 292,
+    "callback": "getArrayArray"
+  },
+  {
+    "id": "builtin:array:297",
+    "kind": "builtin",
+    "name": "getDictFromArray",
+    "args": [
+      {
+        "type": "array"
+      },
+      {
+        "type": "integer"
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/array.ts",
+    "source_line": 297,
+    "callback": "getArrayDict"
+  },
+  {
+    "id": "builtin:array:302",
+    "kind": "builtin",
+    "name": "getArrayOptString",
+    "args": [
+      {
+        "type": "array"
+      },
+      {
+        "type": "integer"
+      },
+      {
+        "type": "string"
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/array.ts",
+    "source_line": 302,
+    "callback": "getArrayOptString"
+  },
+  {
+    "id": "builtin:array:307",
+    "kind": "builtin",
+    "name": "getOptStringFromArray",
+    "args": [
+      {
+        "type": "array"
+      },
+      {
+        "type": "integer"
+      },
+      {
+        "type": "string"
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/array.ts",
+    "source_line": 307,
+    "callback": "getArrayOptString"
+  },
+  {
+    "id": "builtin:array:313",
+    "kind": "builtin",
+    "name": "getArrayOptNumber",
+    "args": [
+      {
+        "type": "array"
+      },
+      {
+        "type": "integer"
+      },
+      {
+        "type": "number"
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/array.ts",
+    "source_line": 313,
+    "callback": "getArrayOptNumber"
+  },
+  {
+    "id": "builtin:array:318",
+    "kind": "builtin",
+    "name": "getOptNumberFromArray",
+    "args": [
+      {
+        "type": "array"
+      },
+      {
+        "type": "integer"
+      },
+      {
+        "type": "number"
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/array.ts",
+    "source_line": 318,
+    "callback": "getArrayOptNumber"
+  },
+  {
+    "id": "builtin:array:324",
+    "kind": "builtin",
+    "name": "getArrayOptInteger",
+    "args": [
+      {
+        "type": "array"
+      },
+      {
+        "type": "integer"
+      },
+      {
+        "type": "integer"
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/array.ts",
+    "source_line": 324,
+    "callback": "getArrayOptInteger"
+  },
+  {
+    "id": "builtin:array:329",
+    "kind": "builtin",
+    "name": "getOptIntegerFromArray",
+    "args": [
+      {
+        "type": "array"
+      },
+      {
+        "type": "integer"
+      },
+      {
+        "type": "integer"
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/array.ts",
+    "source_line": 329,
+    "callback": "getArrayOptInteger"
+  },
+  {
+    "id": "builtin:array:335",
+    "kind": "builtin",
+    "name": "getArrayOptBoolean",
+    "args": [
+      {
+        "type": "array"
+      },
+      {
+        "type": "integer"
+      },
+      {
+        "type": "boolean"
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/array.ts",
+    "source_line": 335,
+    "callback": "getArrayOptBoolean"
+  },
+  {
+    "id": "builtin:array:340",
+    "kind": "builtin",
+    "name": "getOptBooleanFromArray",
+    "args": [
+      {
+        "type": "array"
+      },
+      {
+        "type": "integer"
+      },
+      {
+        "type": "boolean"
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/array.ts",
+    "source_line": 340,
+    "callback": "getArrayOptBoolean"
+  },
+  {
+    "id": "builtin:array:346",
+    "kind": "builtin",
+    "name": "getArrayOptColor",
+    "args": [
+      {
+        "type": "array"
+      },
+      {
+        "type": "integer"
+      },
+      {
+        "type": "color"
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/array.ts",
+    "source_line": 346,
+    "callback": "getArrayOptColor"
+  },
+  {
+    "id": "builtin:array:351",
+    "kind": "builtin",
+    "name": "getOptColorFromArray",
+    "args": [
+      {
+        "type": "array"
+      },
+      {
+        "type": "integer"
+      },
+      {
+        "type": "color"
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/array.ts",
+    "source_line": 351,
+    "callback": "getArrayOptColor"
+  },
+  {
+    "id": "builtin:array:356",
+    "kind": "builtin",
+    "name": "getArrayOptColor",
+    "args": [
+      {
+        "type": "array"
+      },
+      {
+        "type": "integer"
+      },
+      {
+        "type": "string"
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/array.ts",
+    "source_line": 356,
+    "callback": "getArrayOptColor"
+  },
+  {
+    "id": "builtin:array:361",
+    "kind": "builtin",
+    "name": "getOptColorFromArray",
+    "args": [
+      {
+        "type": "array"
+      },
+      {
+        "type": "integer"
+      },
+      {
+        "type": "string"
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/array.ts",
+    "source_line": 361,
+    "callback": "getArrayOptColor"
+  },
+  {
+    "id": "builtin:array:367",
+    "kind": "builtin",
+    "name": "getArrayOptUrl",
+    "args": [
+      {
+        "type": "array"
+      },
+      {
+        "type": "integer"
+      },
+      {
+        "type": "url"
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/array.ts",
+    "source_line": 367,
+    "callback": "getArrayOptUrl"
+  },
+  {
+    "id": "builtin:array:372",
+    "kind": "builtin",
+    "name": "getOptUrlFromArray",
+    "args": [
+      {
+        "type": "array"
+      },
+      {
+        "type": "integer"
+      },
+      {
+        "type": "url"
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/array.ts",
+    "source_line": 372,
+    "callback": "getArrayOptUrl"
+  },
+  {
+    "id": "builtin:array:377",
+    "kind": "builtin",
+    "name": "getArrayOptUrl",
+    "args": [
+      {
+        "type": "array"
+      },
+      {
+        "type": "integer"
+      },
+      {
+        "type": "string"
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/array.ts",
+    "source_line": 377,
+    "callback": "getArrayOptUrl"
+  },
+  {
+    "id": "builtin:array:382",
+    "kind": "builtin",
+    "name": "getOptUrlFromArray",
+    "args": [
+      {
+        "type": "array"
+      },
+      {
+        "type": "integer"
+      },
+      {
+        "type": "string"
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/array.ts",
+    "source_line": 382,
+    "callback": "getArrayOptUrl"
+  },
+  {
+    "id": "builtin:array:388",
+    "kind": "builtin",
+    "name": "getOptArrayFromArray",
+    "args": [
+      {
+        "type": "array"
+      },
+      {
+        "type": "integer"
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/array.ts",
+    "source_line": 388,
+    "callback": "getArrayOptArray"
+  },
+  {
+    "id": "builtin:array:393",
+    "kind": "builtin",
+    "name": "getOptDictFromArray",
+    "args": [
+      {
+        "type": "array"
+      },
+      {
+        "type": "integer"
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/array.ts",
+    "source_line": 393,
+    "callback": "getArrayOptDict"
+  },
+  {
+    "id": "builtin:array:398",
+    "kind": "builtin",
+    "name": "len",
+    "args": [
+      {
+        "type": "array"
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/array.ts",
+    "source_line": 398,
+    "callback": "len"
+  },
+  {
+    "id": "builtin:stored:67",
+    "kind": "builtin",
+    "name": "getStoredIntegerValue",
+    "args": [
+      {
+        "type": "string"
+      },
+      {
+        "type": "integer"
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/stored.ts",
+    "source_line": 67,
+    "callback": "getStored"
+  },
+  {
+    "id": "builtin:stored:68",
+    "kind": "builtin",
+    "name": "getStoredIntegerValue",
+    "args": [
+      {
+        "type": "string"
+      },
+      {
+        "type": "string"
+      },
+      {
+        "type": "integer"
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/stored.ts",
+    "source_line": 68,
+    "callback": "getStored"
+  },
+  {
+    "id": "builtin:stored:69",
+    "kind": "builtin",
+    "name": "getStoredNumberValue",
+    "args": [
+      {
+        "type": "string"
+      },
+      {
+        "type": "number"
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/stored.ts",
+    "source_line": 69,
+    "callback": "getStored"
+  },
+  {
+    "id": "builtin:stored:70",
+    "kind": "builtin",
+    "name": "getStoredNumberValue",
+    "args": [
+      {
+        "type": "string"
+      },
+      {
+        "type": "string"
+      },
+      {
+        "type": "number"
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/stored.ts",
+    "source_line": 70,
+    "callback": "getStored"
+  },
+  {
+    "id": "builtin:stored:71",
+    "kind": "builtin",
+    "name": "getStoredStringValue",
+    "args": [
+      {
+        "type": "string"
+      },
+      {
+        "type": "string"
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/stored.ts",
+    "source_line": 71,
+    "callback": "getStored"
+  },
+  {
+    "id": "builtin:stored:72",
+    "kind": "builtin",
+    "name": "getStoredStringValue",
+    "args": [
+      {
+        "type": "string"
+      },
+      {
+        "type": "string"
+      },
+      {
+        "type": "string"
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/stored.ts",
+    "source_line": 72,
+    "callback": "getStored"
+  },
+  {
+    "id": "builtin:stored:73",
+    "kind": "builtin",
+    "name": "getStoredUrlValue",
+    "args": [
+      {
+        "type": "string"
+      },
+      {
+        "type": "url"
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/stored.ts",
+    "source_line": 73,
+    "callback": "getStored"
+  },
+  {
+    "id": "builtin:stored:74",
+    "kind": "builtin",
+    "name": "getStoredUrlValue",
+    "args": [
+      {
+        "type": "string"
+      },
+      {
+        "type": "string"
+      },
+      {
+        "type": "url"
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/stored.ts",
+    "source_line": 74,
+    "callback": "getStored"
+  },
+  {
+    "id": "builtin:stored:75",
+    "kind": "builtin",
+    "name": "getStoredUrlValue",
+    "args": [
+      {
+        "type": "string"
+      },
+      {
+        "type": "string"
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/stored.ts",
+    "source_line": 75,
+    "callback": "getStored"
+  },
+  {
+    "id": "builtin:stored:76",
+    "kind": "builtin",
+    "name": "getStoredUrlValue",
+    "args": [
+      {
+        "type": "string"
+      },
+      {
+        "type": "string"
+      },
+      {
+        "type": "string"
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/stored.ts",
+    "source_line": 76,
+    "callback": "getStored"
+  },
+  {
+    "id": "builtin:stored:77",
+    "kind": "builtin",
+    "name": "getStoredColorValue",
+    "args": [
+      {
+        "type": "string"
+      },
+      {
+        "type": "color"
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/stored.ts",
+    "source_line": 77,
+    "callback": "getStored"
+  },
+  {
+    "id": "builtin:stored:78",
+    "kind": "builtin",
+    "name": "getStoredColorValue",
+    "args": [
+      {
+        "type": "string"
+      },
+      {
+        "type": "string"
+      },
+      {
+        "type": "color"
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/stored.ts",
+    "source_line": 78,
+    "callback": "getStored"
+  },
+  {
+    "id": "builtin:stored:79",
+    "kind": "builtin",
+    "name": "getStoredColorValue",
+    "args": [
+      {
+        "type": "string"
+      },
+      {
+        "type": "string"
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/stored.ts",
+    "source_line": 79,
+    "callback": "getStored"
+  },
+  {
+    "id": "builtin:stored:80",
+    "kind": "builtin",
+    "name": "getStoredColorValue",
+    "args": [
+      {
+        "type": "string"
+      },
+      {
+        "type": "string"
+      },
+      {
+        "type": "string"
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/stored.ts",
+    "source_line": 80,
+    "callback": "getStored"
+  },
+  {
+    "id": "builtin:stored:81",
+    "kind": "builtin",
+    "name": "getStoredBooleanValue",
+    "args": [
+      {
+        "type": "string"
+      },
+      {
+        "type": "boolean"
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/stored.ts",
+    "source_line": 81,
+    "callback": "getStored"
+  },
+  {
+    "id": "builtin:stored:82",
+    "kind": "builtin",
+    "name": "getStoredBooleanValue",
+    "args": [
+      {
+        "type": "string"
+      },
+      {
+        "type": "string"
+      },
+      {
+        "type": "boolean"
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/stored.ts",
+    "source_line": 82,
+    "callback": "getStored"
+  },
+  {
+    "id": "builtin:stored:83",
+    "kind": "builtin",
+    "name": "getStoredArrayValue",
+    "args": [
+      {
+        "type": "string"
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/stored.ts",
+    "source_line": 83,
+    "callback": "getStored"
+  },
+  {
+    "id": "builtin:stored:84",
+    "kind": "builtin",
+    "name": "getStoredArrayValue",
+    "args": [
+      {
+        "type": "string"
+      },
+      {
+        "type": "string"
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/stored.ts",
+    "source_line": 84,
+    "callback": "getStored"
+  },
+  {
+    "id": "builtin:stored:85",
+    "kind": "builtin",
+    "name": "getStoredDictValue",
+    "args": [
+      {
+        "type": "string"
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/stored.ts",
+    "source_line": 85,
+    "callback": "getStored"
+  },
+  {
+    "id": "builtin:stored:86",
+    "kind": "builtin",
+    "name": "getStoredDictValue",
+    "args": [
+      {
+        "type": "string"
+      },
+      {
+        "type": "string"
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/stored.ts",
+    "source_line": 86,
+    "callback": "getStored"
+  },
+  {
+    "id": "builtin:trigonometry:97",
+    "kind": "builtin",
+    "name": "pi",
+    "args": [],
+    "return_type": null,
+    "source_file": "expressions/funcs/trigonometry.ts",
+    "source_line": 97,
+    "callback": "pi"
+  },
+  {
+    "id": "builtin:trigonometry:98",
+    "kind": "builtin",
+    "name": "toRadians",
+    "args": [
+      {
+        "type": "number"
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/trigonometry.ts",
+    "source_line": 98,
+    "callback": "toRadians"
+  },
+  {
+    "id": "builtin:trigonometry:99",
+    "kind": "builtin",
+    "name": "toDegrees",
+    "args": [
+      {
+        "type": "number"
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/trigonometry.ts",
+    "source_line": 99,
+    "callback": "toDegrees"
+  },
+  {
+    "id": "builtin:trigonometry:100",
+    "kind": "builtin",
+    "name": "sin",
+    "args": [
+      {
+        "type": "number"
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/trigonometry.ts",
+    "source_line": 100,
+    "callback": "sin"
+  },
+  {
+    "id": "builtin:trigonometry:101",
+    "kind": "builtin",
+    "name": "cos",
+    "args": [
+      {
+        "type": "number"
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/trigonometry.ts",
+    "source_line": 101,
+    "callback": "cos"
+  },
+  {
+    "id": "builtin:trigonometry:102",
+    "kind": "builtin",
+    "name": "tan",
+    "args": [
+      {
+        "type": "number"
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/trigonometry.ts",
+    "source_line": 102,
+    "callback": "tan"
+  },
+  {
+    "id": "builtin:trigonometry:103",
+    "kind": "builtin",
+    "name": "cot",
+    "args": [
+      {
+        "type": "number"
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/trigonometry.ts",
+    "source_line": 103,
+    "callback": "cot"
+  },
+  {
+    "id": "builtin:trigonometry:104",
+    "kind": "builtin",
+    "name": "atan",
+    "args": [
+      {
+        "type": "number"
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/trigonometry.ts",
+    "source_line": 104,
+    "callback": "atan"
+  },
+  {
+    "id": "builtin:trigonometry:105",
+    "kind": "builtin",
+    "name": "atan2",
+    "args": [
+      {
+        "type": "number"
+      },
+      {
+        "type": "number"
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/trigonometry.ts",
+    "source_line": 105,
+    "callback": "atan2"
+  },
+  {
+    "id": "builtin:trigonometry:106",
+    "kind": "builtin",
+    "name": "asin",
+    "args": [
+      {
+        "type": "number"
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/trigonometry.ts",
+    "source_line": 106,
+    "callback": "asin"
+  },
+  {
+    "id": "builtin:trigonometry:107",
+    "kind": "builtin",
+    "name": "acos",
+    "args": [
+      {
+        "type": "number"
+      }
+    ],
+    "return_type": null,
+    "source_file": "expressions/funcs/trigonometry.ts",
+    "source_line": 107,
+    "callback": "acos"
+  }
+]

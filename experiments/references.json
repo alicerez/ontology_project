@@ -1,0 +1,34 @@
+[
+  {
+    "authors": "Cilibrasi R.; Vitányi P.",
+    "title": "Clustering by Compression",
+    "year": 2005,
+    "doi": "10.1109/TIT.2005.844059",
+    "primary_text": "https://arxiv.org/html/cs/0312044v2",
+    "use": "NCD definition and normal-compressor assumptions"
+  },
+  {
+    "authors": "Terwijn S. A.; Torenvliet L.; Vitányi P. M. B.",
+    "title": "Nonapproximablity of the Normalized Information Distance",
+    "year": 2009,
+    "primary_text": "https://arxiv.org/abs/0910.4353",
+    "use": "Distinguishing computable NCD from theoretical NID"
+  },
+  {
+    "authors": "Reimers N.; Gurevych I.",
+    "title": "Sentence-BERT: Sentence Embeddings using Siamese BERT-Networks",
+    "year": 2019,
+    "doi": "10.18653/v1/D19-1410",
+    "primary_text": "https://aclanthology.org/D19-1410/",
+    "use": "Semantic embedding and cosine-similarity baseline"
+  },
+  {
+    "authors": "Järvelin K.; Kekäläinen J.",
+    "title": "Cumulated Gain-Based Evaluation of IR Techniques",
+    "year": 2002,
+    "doi": "10.1145/582415.582418",
+    "primary_text": "https://doi.org/10.1145/582415.582418",
+    "author_institution_record": "https://researchportal.tuni.fi/en/publications/cumulated-gain-based-evaluation-of-ir-techniques/",
+    "use": "Graded cumulative-gain evaluation; exact gain/discount conventions for this project are specified separately in EVALUATION-METHOD.md"
+  }
+]

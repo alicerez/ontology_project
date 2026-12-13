@@ -1,0 +1,24 @@
+{
+  "type": "object",
+  "$description": "translations.json#/div_extension",
+  "properties": {
+    "id": {
+      "$ref": "common.json#/id",
+      "$description": "translations.json#/div_extension_id"
+    },
+    "is_enabled": {
+      "$ref": "common.json#/boolean_int",
+      "default_value": "true",
+      "$description": "translations.json#/div_extension_is_enabled"
+    },
+    "params": {
+      "type": "object",
+      "additionalProperties": true,
+      "supports_expressions": false,
+      "$description": "translations.json#/div_extension_params"
+    }
+  },
+  "required": [
+    "id"
+  ]
+}

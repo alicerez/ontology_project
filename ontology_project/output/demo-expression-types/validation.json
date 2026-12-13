@@ -1,0 +1,217 @@
+{
+  "revision": "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7",
+  "document_kind": "component",
+  "requested_levels": [
+    "structure",
+    "semantics"
+  ],
+  "executed_levels": [
+    "structure",
+    "variable_bindings",
+    "expression_types"
+  ],
+  "variable_analysis": {
+    "context_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+    "profile": "web-static-bindings-v1",
+    "errors": [],
+    "skipped": [],
+    "scopes": [
+      {
+        "scope_id": "global",
+        "owner_pointer": null,
+        "parent_id": null,
+        "declarations": []
+      },
+      {
+        "scope_id": "local:",
+        "owner_pointer": "",
+        "parent_id": "global",
+        "declarations": [
+          {
+            "name": "caption",
+            "type": "string",
+            "value_type": null,
+            "pointer": "/variables/0",
+            "scope_id": "local:"
+          },
+          {
+            "name": "opacity",
+            "type": "number",
+            "value_type": null,
+            "pointer": "/variables/1",
+            "scope_id": "local:"
+          }
+        ]
+      }
+    ],
+    "bindings": []
+  },
+  "expression_analysis": {
+    "profile": "web-static-expression-types-v1",
+    "revision": "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7",
+    "context_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+    "expressions": [
+      {
+        "instance_pointer": "/alpha",
+        "source": "@{opacity / 2}",
+        "schema_locations": [
+          {
+            "file": "div-base.json",
+            "pointer": "/properties/alpha"
+          }
+        ],
+        "expected_schema_types": [
+          "number"
+        ],
+        "scope_id": "local:",
+        "dependencies": [
+          {
+            "name": "opacity",
+            "status": "resolved",
+            "declaration": {
+              "name": "opacity",
+              "type": "number",
+              "value_type": null,
+              "pointer": "/variables/1",
+              "scope_id": "local:"
+            }
+          }
+        ],
+        "calls": [],
+        "inferred_type": "number",
+        "type_status": "inferred",
+        "schema_type_relation": "compatible",
+        "not_checked": [
+          "runtime_values",
+          "value_constraints",
+          "sdk_equivalence"
+        ],
+        "ast": {
+          "kind": "binary",
+          "operator": "/",
+          "left": {
+            "kind": "variable",
+            "name": "opacity"
+          },
+          "right": {
+            "kind": "literal",
+            "lexical": "2"
+          }
+        },
+        "function_names": [],
+        "conflicts": [],
+        "unknown": []
+      },
+      {
+        "instance_pointer": "/text",
+        "source": "@{caption + '!'}",
+        "schema_locations": [
+          {
+            "file": "div-text.json",
+            "pointer": "/allOf/3/properties/text"
+          }
+        ],
+        "expected_schema_types": [
+          "string"
+        ],
+        "scope_id": "local:",
+        "dependencies": [
+          {
+            "name": "caption",
+            "status": "resolved",
+            "declaration": {
+              "name": "caption",
+              "type": "string",
+              "value_type": null,
+              "pointer": "/variables/0",
+              "scope_id": "local:"
+            }
+          }
+        ],
+        "calls": [],
+        "inferred_type": "string",
+        "type_status": "inferred",
+        "schema_type_relation": "compatible",
+        "not_checked": [
+          "runtime_values",
+          "value_constraints",
+          "sdk_equivalence"
+        ],
+        "ast": {
+          "kind": "binary",
+          "operator": "+",
+          "left": {
+            "kind": "variable",
+            "name": "caption"
+          },
+          "right": {
+            "kind": "literal",
+            "lexical": "'!'"
+          }
+        },
+        "function_names": [],
+        "conflicts": [],
+        "unknown": []
+      }
+    ],
+    "excluded_fields": [],
+    "errors": [],
+    "skipped": [
+      {
+        "code": "EXPRESSION_RUNTIME_NOT_CHECKED",
+        "instance_pointer": "/alpha",
+        "schema_file": "",
+        "schema_pointer": "",
+        "message": "Тип выведен условно; значения и ограничения не вычислены"
+      },
+      {
+        "code": "EXPRESSION_RUNTIME_NOT_CHECKED",
+        "instance_pointer": "/text",
+        "schema_file": "",
+        "schema_pointer": "",
+        "message": "Тип выведен условно; значения и ограничения не вычислены"
+      }
+    ]
+  },
+  "input_sha256": "0b91c5f1b88f8149181ccbb0ac51ec21f8e11bbbd8c7be212db4b32d964e8535",
+  "status": "incomplete",
+  "complete": false,
+  "errors": [],
+  "skipped": [
+    {
+      "code": "EXPRESSION_NOT_EVALUATED",
+      "instance_pointer": "/alpha",
+      "schema_file": "div-base.json",
+      "schema_pointer": "/properties/alpha",
+      "message": "Значение выражения и его тип не вычислены"
+    },
+    {
+      "code": "EXPRESSION_NOT_EVALUATED",
+      "instance_pointer": "/text",
+      "schema_file": "div-text.json",
+      "schema_pointer": "/allOf/3/properties/text",
+      "message": "Значение выражения и его тип не вычислены"
+    },
+    {
+      "code": "EXPRESSION_RUNTIME_NOT_CHECKED",
+      "instance_pointer": "/alpha",
+      "schema_file": "",
+      "schema_pointer": "",
+      "message": "Тип выведен условно; значения и ограничения не вычислены"
+    },
+    {
+      "code": "EXPRESSION_RUNTIME_NOT_CHECKED",
+      "instance_pointer": "/text",
+      "schema_file": "",
+      "schema_pointer": "",
+      "message": "Тип выведен условно; значения и ограничения не вычислены"
+    },
+    {
+      "code": "SEMANTIC_CHECKS_PENDING",
+      "instance_pointer": "",
+      "schema_file": "",
+      "schema_pointer": "",
+      "message": "Проверены привязки input/select и поднабор типов выражений; значения, функции, прочие привязки, платформы и SDK не проверены"
+    }
+  ]
+}

@@ -1,0 +1,699 @@
+{
+  "dataset_id": "warehouse-scenarios-v2",
+  "version": 2,
+  "client_date": "2026-11-28",
+  "domain": "Мобильное приложение для выбора и выполнения смен на складских объектах",
+  "role": "development scenarios with author-reviewed interpretations",
+  "independent_test_set": false,
+  "provenance": {
+    "scenario_author": "assistant",
+    "plausibility_reviewer": "project author",
+    "plausibility_review_statement": "Отлично, сценарии правдоподобны",
+    "review_scope": "Initial plausibility review retained; subsequent selected author decisions are in author_review and per-scenario author_decisions.",
+    "paired_control_review": "S19-present option А approved in the returned form; presence-only scope."
+  },
+  "source_revision": "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7",
+  "catalog_sha256": "e5b743902e10abdcd0be7689b16a49261b54ce0d67615c405aa3284573c83231",
+  "statistics": {
+    "primary_scenarios": 20,
+    "unique_primary_queries": 19,
+    "paired_controls": 1,
+    "components": 17
+  },
+  "analysis_policy": "S03, S19 and S19-present share one query group. Do not treat contextual variants as independent text queries. Unencoded conditions and empty requirements do not establish full applicability.",
+  "components": [
+    {
+      "component": "container",
+      "definition_iri": "https://example.org/divkit-schema/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/div-container.json#",
+      "description": "Контейнер. Содержит в себе другие элементы и отвечает за их расположение. Позволяет располагать элементы по вертикали, горизонтали и с наложением в определенном порядке, имитируя третье измерение.",
+      "source_file": "design/sources/divkit/schema/div-container.json"
+    },
+    {
+      "component": "custom",
+      "definition_iri": "https://example.org/divkit-schema/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/div-custom.json#",
+      "description": "Кастомный элемент. Делегируется хост-приложению для создания нативных элементов в зависимости от платформы.",
+      "source_file": "design/sources/divkit/schema/div-custom.json"
+    },
+    {
+      "component": "gallery",
+      "definition_iri": "https://example.org/divkit-schema/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/div-gallery.json#",
+      "description": "Галерея. Содержит горизонтальный или вертикальный набор карточек, которые можно скроллить.",
+      "source_file": "design/sources/divkit/schema/div-gallery.json"
+    },
+    {
+      "component": "gif",
+      "definition_iri": "https://example.org/divkit-schema/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/div-gif-image.json#",
+      "description": "Анимированное gif-изображение.",
+      "source_file": "design/sources/divkit/schema/div-gif-image.json"
+    },
+    {
+      "component": "grid",
+      "definition_iri": "https://example.org/divkit-schema/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/div-grid.json#",
+      "description": "Сетка с возможностью объединения ячеек по вертикали и горизонтали.",
+      "source_file": "design/sources/divkit/schema/div-grid.json"
+    },
+    {
+      "component": "image",
+      "definition_iri": "https://example.org/divkit-schema/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/div-image.json#",
+      "description": "Изображение.",
+      "source_file": "design/sources/divkit/schema/div-image.json"
+    },
+    {
+      "component": "indicator",
+      "definition_iri": "https://example.org/divkit-schema/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/div-indicator.json#",
+      "description": "Индикатор прогресса для [пейджера](div-pager.md).",
+      "source_file": "design/sources/divkit/schema/div-indicator.json"
+    },
+    {
+      "component": "input",
+      "definition_iri": "https://example.org/divkit-schema/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/div-input.json#",
+      "description": "Элемент для ввода текста.",
+      "source_file": "design/sources/divkit/schema/div-input.json"
+    },
+    {
+      "component": "pager",
+      "definition_iri": "https://example.org/divkit-schema/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/div-pager.json#",
+      "description": "Пейджер. Содержит горизонтальный набор карточек, которые можно скроллить постранично. Показывает основную страницу и начало следующей.",
+      "source_file": "design/sources/divkit/schema/div-pager.json"
+    },
+    {
+      "component": "select",
+      "definition_iri": "https://example.org/divkit-schema/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/div-select.json#",
+      "description": "Список вариантов, из которых можно выбрать одно значение.",
+      "source_file": "design/sources/divkit/schema/div-select.json"
+    },
+    {
+      "component": "separator",
+      "definition_iri": "https://example.org/divkit-schema/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/div-separator.json#",
+      "description": "Разделительная линия между элементами.",
+      "source_file": "design/sources/divkit/schema/div-separator.json"
+    },
+    {
+      "component": "slider",
+      "definition_iri": "https://example.org/divkit-schema/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/div-slider.json#",
+      "description": "Слайдер для выбора значения в диапазоне.",
+      "source_file": "design/sources/divkit/schema/div-slider.json"
+    },
+    {
+      "component": "state",
+      "definition_iri": "https://example.org/divkit-schema/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/div-state.json#",
+      "description": "Содержит наборы состояний для визуальных элементов и переключается между ними.",
+      "source_file": "design/sources/divkit/schema/div-state.json"
+    },
+    {
+      "component": "switch",
+      "definition_iri": "https://example.org/divkit-schema/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/div-switch.json#",
+      "description": "Переключатель с двумя состояниями, который позволяет пользователю использовать булевую переменную. Элемент имеет разный вид в зависимости от платформы. На iOS размер переключателя фиксированный.",
+      "source_file": "design/sources/divkit/schema/div-switch.json"
+    },
+    {
+      "component": "tabs",
+      "definition_iri": "https://example.org/divkit-schema/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/div-tabs.json#",
+      "description": "Табы. Высота первого таба определяется его содержимым, а высота остальных [зависит от платформы](../../location#tabs).",
+      "source_file": "design/sources/divkit/schema/div-tabs.json"
+    },
+    {
+      "component": "text",
+      "definition_iri": "https://example.org/divkit-schema/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/div-text.json#",
+      "description": "Текст.",
+      "source_file": "design/sources/divkit/schema/div-text.json"
+    },
+    {
+      "component": "video",
+      "definition_iri": "https://example.org/divkit-schema/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/div-video.json#",
+      "description": "Видеоролик.",
+      "source_file": "design/sources/divkit/schema/div-video.json"
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "S01",
+      "kind": "success",
+      "query": "Показать адрес склада и время начала выбранной смены",
+      "conditions": "Данные уже получены; требуется только текстовое отображение.",
+      "query_group": "S01",
+      "requirements": [],
+      "context": {
+        "variables": []
+      },
+      "requirements_projection": "partial; natural-language conditions remain authoritative",
+      "historical_hypothesis_v1": {
+        "candidate_components": [
+          "text"
+        ],
+        "note": "Текстовое отображение.",
+        "author_confirmed": false
+      },
+      "author_interpretation": "Поле ввода с отключённым редактированием не рассматривается как целевой ответ для информационного текста.",
+      "author_decisions": [
+        "S01"
+      ],
+      "current_expectations_file": "warehouse-judgments-reviewed-v2.json"
+    },
+    {
+      "id": "S02",
+      "kind": "success",
+      "query": "Показать фотографию входа на склад, чтобы исполнитель нашёл нужную проходную",
+      "conditions": "Адрес изображения известен; загрузка фотографии пользователем не нужна.",
+      "query_group": "S02",
+      "requirements": [],
+      "context": {
+        "variables": []
+      },
+      "requirements_projection": "partial; natural-language conditions remain authoritative",
+      "historical_hypothesis_v1": {
+        "candidate_components": [
+          "image"
+        ],
+        "note": "Отображение готового изображения.",
+        "author_confirmed": false
+      },
+      "author_interpretation": "GIF-компонент не рассматривается как целевой ответ для фотографии; конкретный формат исходного файла не добавляется к условиям.",
+      "author_decisions": [
+        "S02"
+      ],
+      "current_expectations_file": "warehouse-judgments-reviewed-v2.json"
+    },
+    {
+      "id": "S03",
+      "kind": "success",
+      "query": "Дать исполнителю написать причину отмены записи на смену",
+      "conditions": "Нужен свободный ввод текста.",
+      "query_group": "cancellation-comment",
+      "requirements": [
+        {
+          "requirement_id": "req-capability-v1",
+          "kind": "capability",
+          "expected": "https://example.org/divkit-capability#text-input"
+        }
+      ],
+      "context": {
+        "variables": []
+      },
+      "requirements_projection": "partial; natural-language conditions remain authoritative",
+      "historical_hypothesis_v1": {
+        "candidate_components": [
+          "input"
+        ],
+        "note": "Ввод текста подтверждён текущим профилем.",
+        "author_confirmed": false
+      },
+      "current_expectations_file": "warehouse-judgments-reviewed-v2.json"
+    },
+    {
+      "id": "S04",
+      "kind": "success",
+      "query": "Предложить выбрать один склад из списка доступных объектов",
+      "conditions": "Можно выбрать ровно одно значение.",
+      "query_group": "S04",
+      "requirements": [
+        {
+          "requirement_id": "req-capability-v1",
+          "kind": "capability",
+          "expected": "https://example.org/divkit-capability#single-selection"
+        }
+      ],
+      "context": {
+        "variables": []
+      },
+      "requirements_projection": "partial; natural-language conditions remain authoritative",
+      "historical_hypothesis_v1": {
+        "candidate_components": [
+          "select"
+        ],
+        "note": "Одиночный выбор подтверждён текущим профилем.",
+        "author_confirmed": false
+      },
+      "current_expectations_file": "warehouse-judgments-reviewed-v2.json"
+    },
+    {
+      "id": "S05",
+      "kind": "success",
+      "query": "Дать возможность включить или выключить напоминания о предстоящих сменах",
+      "conditions": "Два состояния; сохранение настройки и доставка уведомлений выполняются приложением. Требуется именно переключатель двух состояний.",
+      "query_group": "S05",
+      "requirements": [],
+      "context": {
+        "variables": []
+      },
+      "requirements_projection": "partial; natural-language conditions remain authoritative",
+      "historical_hypothesis_v1": {
+        "candidate_components": [
+          "switch"
+        ],
+        "note": "Только элемент управления булевой настройкой.",
+        "author_confirmed": false
+      },
+      "author_interpretation": "Нужен именно переключатель двух состояний; список вариантов не является целевым решением.",
+      "author_decisions": [
+        "S05"
+      ],
+      "previous_conditions_v1": "Два состояния; сохранение настройки и доставка уведомлений выполняются приложением.",
+      "current_expectations_file": "warehouse-judgments-reviewed-v2.json"
+    },
+    {
+      "id": "S06",
+      "kind": "success",
+      "query": "Показать предложения смен в горизонтальной ленте, которую можно свободно прокручивать",
+      "conditions": "Нужен компонент коллекции; содержимое карточек задано отдельно.",
+      "query_group": "S06",
+      "requirements": [],
+      "context": {
+        "variables": []
+      },
+      "requirements_projection": "partial; natural-language conditions remain authoritative",
+      "historical_hypothesis_v1": {
+        "candidate_components": [
+          "gallery"
+        ],
+        "note": "Свободная прокрутка коллекции.",
+        "author_confirmed": false
+      },
+      "current_expectations_file": "warehouse-judgments-reviewed-v2.json"
+    },
+    {
+      "id": "S07",
+      "kind": "success",
+      "query": "Показывать шаги инструкции перед первым выходом, перелистывая их по одному",
+      "conditions": "Горизонтальное постраничное перелистывание. Обязательно не более одной страницы за один жест.",
+      "query_group": "S07",
+      "requirements": [],
+      "context": {
+        "variables": []
+      },
+      "requirements_projection": "partial; natural-language conditions remain authoritative",
+      "historical_hypothesis_v1": {
+        "candidate_components": [
+          "pager"
+        ],
+        "note": "Постраничное перелистывание.",
+        "author_confirmed": false
+      },
+      "author_interpretation": "Обязательно не более одной страницы за один жест. tabs и state допускаются как частично релевантные решения с дополнительной настройкой.",
+      "author_decisions": [
+        "S07.1",
+        "S07.2"
+      ],
+      "previous_conditions_v1": "Горизонтальное постраничное перелистывание.",
+      "current_expectations_file": "warehouse-judgments-reviewed-v2.json"
+    },
+    {
+      "id": "S08",
+      "kind": "success",
+      "query": "Разместить название склада, адрес и время смены друг под другом",
+      "conditions": "Вложенные элементы уже определены; требуется управление расположением. Требуется обычная вертикальная раскладка, а не прокручиваемая коллекция.",
+      "query_group": "S08",
+      "requirements": [],
+      "context": {
+        "variables": []
+      },
+      "requirements_projection": "partial; natural-language conditions remain authoritative",
+      "historical_hypothesis_v1": {
+        "candidate_components": [
+          "container"
+        ],
+        "note": "Вертикальное расположение вложенных элементов.",
+        "author_confirmed": false
+      },
+      "author_interpretation": "Нужна обычная вертикальная раскладка; прокручиваемая коллекция не является целевым решением.",
+      "author_decisions": [
+        "S08"
+      ],
+      "previous_conditions_v1": "Вложенные элементы уже определены; требуется управление расположением.",
+      "current_expectations_file": "warehouse-judgments-reviewed-v2.json"
+    },
+    {
+      "id": "S09",
+      "kind": "success",
+      "query": "Разместить карточки доступных видов работ в два столбца",
+      "conditions": "Требуется сеточное расположение существующих карточек. Количество столбцов должно задаваться явно; расчёт ширины для переноса строк не является целевым способом.",
+      "query_group": "S09",
+      "requirements": [],
+      "context": {
+        "variables": []
+      },
+      "requirements_projection": "partial; natural-language conditions remain authoritative",
+      "historical_hypothesis_v1": {
+        "candidate_components": [
+          "grid"
+        ],
+        "note": "Сеточное расположение; точные свойства проверяются по схеме.",
+        "author_confirmed": false
+      },
+      "author_interpretation": "Нужно явное задание числа столбцов; перенос элементов с расчётом их ширины не является целевым решением.",
+      "author_decisions": [
+        "S09"
+      ],
+      "previous_conditions_v1": "Требуется сеточное расположение существующих карточек.",
+      "current_expectations_file": "warehouse-judgments-reviewed-v2.json"
+    },
+    {
+      "id": "S10",
+      "kind": "success",
+      "query": "Разделить записи на предстоящие и завершённые смены с переключением между разделами",
+      "conditions": "Каждый раздел содержит свою коллекцию; нужен элемент организации разделов. Принимается только готовый интерфейс вкладок.",
+      "query_group": "S10",
+      "requirements": [],
+      "context": {
+        "variables": []
+      },
+      "requirements_projection": "partial; natural-language conditions remain authoritative",
+      "historical_hypothesis_v1": {
+        "candidate_components": [
+          "tabs"
+        ],
+        "note": "Разделение содержимого по вкладкам.",
+        "author_confirmed": false
+      },
+      "author_interpretation": "Принимается только готовый интерфейс вкладок.",
+      "author_decisions": [
+        "S10"
+      ],
+      "previous_conditions_v1": "Каждый раздел содержит свою коллекцию; нужен элемент организации разделов.",
+      "current_expectations_file": "warehouse-judgments-reviewed-v2.json"
+    },
+    {
+      "id": "S11",
+      "kind": "success",
+      "query": "Показать учебный видеоролик о порядке выполнения операции",
+      "conditions": "Видеоматериал уже доступен; съёмка видео не требуется.",
+      "query_group": "S11",
+      "requirements": [],
+      "context": {
+        "variables": []
+      },
+      "requirements_projection": "partial; natural-language conditions remain authoritative",
+      "historical_hypothesis_v1": {
+        "candidate_components": [
+          "video"
+        ],
+        "note": "Отображение готового видеоматериала.",
+        "author_confirmed": false
+      },
+      "current_expectations_file": "warehouse-judgments-reviewed-v2.json"
+    },
+    {
+      "id": "S12",
+      "kind": "success",
+      "query": "Показать, на каком шаге находится пользователь при перелистывании инструкции",
+      "conditions": "Инструкция уже реализована через пейджер. Требуется визуальный индикатор страниц, а не текстовая надпись с номером шага.",
+      "query_group": "S12",
+      "requirements": [],
+      "context": {
+        "variables": []
+      },
+      "requirements_projection": "partial; natural-language conditions remain authoritative",
+      "historical_hypothesis_v1": {
+        "candidate_components": [
+          "indicator"
+        ],
+        "note": "Индикатор прогресса пейджера.",
+        "author_confirmed": false
+      },
+      "author_interpretation": "Нужен визуальный индикатор страниц; текстовая надпись не является целевым решением.",
+      "author_decisions": [
+        "S12"
+      ],
+      "previous_conditions_v1": "Инструкция уже реализована через пейджер.",
+      "current_expectations_file": "warehouse-judgments-reviewed-v2.json"
+    },
+    {
+      "id": "S13",
+      "kind": "boundary",
+      "query": "Показать смены карточками, которые можно листать вбок",
+      "conditions": "Не уточнено, нужна свободная прокрутка или переход по страницам.",
+      "query_group": "S13",
+      "requirements": [],
+      "context": {
+        "variables": []
+      },
+      "requirements_projection": "partial; natural-language conditions remain authoritative",
+      "historical_hypothesis_v1": {
+        "candidate_components": [
+          "gallery",
+          "pager"
+        ],
+        "note": "Допускаются несколько релевантных вариантов.",
+        "author_confirmed": false
+      },
+      "author_interpretation": "Вкладки со свайпом допустимы как частично релевантная альтернатива карточной ленте.",
+      "author_decisions": [
+        "S13"
+      ],
+      "current_expectations_file": "warehouse-judgments-reviewed-v2.json"
+    },
+    {
+      "id": "S14",
+      "kind": "boundary",
+      "query": "Дать исполнителю выбрать максимальное расстояние до склада от 1 до 30 километров",
+      "conditions": "Выбирается одно число; поиск складов по расстоянию выполняется отдельно. Требуется именно ползунок.",
+      "query_group": "S14",
+      "requirements": [],
+      "context": {
+        "variables": []
+      },
+      "requirements_projection": "partial; natural-language conditions remain authoritative",
+      "historical_hypothesis_v1": {
+        "candidate_components": [
+          "slider"
+        ],
+        "note": "Кандидат по назначению; проверка границ диапазона профилем применимости не реализована.",
+        "author_confirmed": false
+      },
+      "author_interpretation": "Нужен именно ползунок; список значений и числовое поле не являются целевыми решениями.",
+      "author_decisions": [
+        "S14"
+      ],
+      "previous_conditions_v1": "Выбирается одно число; поиск складов по расстоянию выполняется отдельно.",
+      "current_expectations_file": "warehouse-judgments-reviewed-v2.json"
+    },
+    {
+      "id": "S15",
+      "kind": "boundary",
+      "query": "Показывать загрузку, список найденных смен или сообщение, что смен нет",
+      "conditions": "Несколько состояний экрана; каждое содержит свои элементы.",
+      "query_group": "S15",
+      "requirements": [],
+      "context": {
+        "variables": []
+      },
+      "requirements_projection": "partial; natural-language conditions remain authoritative",
+      "historical_hypothesis_v1": {
+        "candidate_components": [
+          "state"
+        ],
+        "note": "Переключение состояний; содержимое экрана требует композиции.",
+        "author_confirmed": false
+      },
+      "current_expectations_file": "warehouse-judgments-reviewed-v2.json"
+    },
+    {
+      "id": "S16",
+      "kind": "boundary",
+      "query": "Считать камерой штрихкод пропуска при входе на объект",
+      "conditions": "Требуется нативная функция и взаимодействие с камерой. Нужен готовый компонент сканирования; точка расширения без реализации не подходит.",
+      "query_group": "S16",
+      "requirements": [],
+      "context": {
+        "variables": []
+      },
+      "requirements_projection": "partial; natural-language conditions remain authoritative",
+      "historical_hypothesis_v1": {
+        "candidate_components": [
+          "custom"
+        ],
+        "note": "Условный кандидат только при наличии реализации в хост-приложении; наличие реализации неизвестно.",
+        "author_confirmed": false
+      },
+      "author_interpretation": "Ищется готовый компонент сканирования, а не точка подключения внешней реализации.",
+      "author_decisions": [
+        "S16"
+      ],
+      "previous_conditions_v1": "Требуется нативная функция и взаимодействие с камерой.",
+      "current_expectations_file": "warehouse-judgments-reviewed-v2.json"
+    },
+    {
+      "id": "S17",
+      "kind": "boundary",
+      "query": "Дать выбрать один склад из списка на Android и iOS",
+      "conditions": "Требуется поддержка обеих платформ.",
+      "query_group": "S17",
+      "requirements": [
+        {
+          "requirement_id": "req-capability-v1",
+          "kind": "capability",
+          "expected": "https://example.org/divkit-capability#single-selection"
+        },
+        {
+          "requirement_id": "req-platform-v1",
+          "kind": "platform",
+          "expected": "android"
+        },
+        {
+          "requirement_id": "req-platform-v1",
+          "kind": "platform",
+          "expected": "ios"
+        }
+      ],
+      "context": {
+        "variables": []
+      },
+      "requirements_projection": "partial; natural-language conditions remain authoritative",
+      "historical_hypothesis_v1": {
+        "candidate_components": [
+          "select"
+        ],
+        "note": "Кандидат релевантен; платформенная применимость не подтверждена текущим профилем.",
+        "author_confirmed": false
+      },
+      "author_interpretation": "Функциональное соответствие оценивается отдельно от неподтверждённой платформенной применимости.",
+      "author_decisions": [
+        "S17"
+      ],
+      "current_expectations_file": "warehouse-judgments-reviewed-v2.json"
+    },
+    {
+      "id": "S18",
+      "kind": "negative",
+      "query": "Дать исполнителю отметить несколько складов для поиска подходящих смен",
+      "conditions": "Множественный выбор обязателен; ищется отдельный готовый компонент.",
+      "query_group": "S18",
+      "requirements": [
+        {
+          "requirement_id": "req-capability-v1",
+          "kind": "capability",
+          "expected": "https://example.org/divkit-capability#multiple-selection"
+        }
+      ],
+      "context": {
+        "variables": []
+      },
+      "requirements_projection": "partial; natural-language conditions remain authoritative",
+      "historical_hypothesis_v1": {
+        "candidate_components": [],
+        "note": "select несовместим; неопределённость остальных не доказывает отсутствия решения.",
+        "author_confirmed": false
+      },
+      "author_interpretation": "Требуется один готовый компонент множественного выбора. select, switch и custom не считаются релевантными ответами.",
+      "author_decisions": [
+        "S18.1",
+        "S18.2"
+      ],
+      "current_expectations_file": "warehouse-judgments-reviewed-v2.json"
+    },
+    {
+      "id": "S19",
+      "kind": "negative",
+      "query": "Дать исполнителю написать причину отмены записи на смену",
+      "conditions": "Требуется внешняя глобальная переменная cancellation_reason, но контекст переменных пуст.",
+      "query_group": "cancellation-comment",
+      "requirements": [
+        {
+          "requirement_id": "req-capability-v1",
+          "kind": "capability",
+          "expected": "https://example.org/divkit-capability#text-input"
+        },
+        {
+          "requirement_id": "req-variable-presence-v1",
+          "kind": "variable",
+          "expected": "cancellation_reason"
+        }
+      ],
+      "context": {
+        "variables": []
+      },
+      "requirements_projection": "partial; natural-language conditions remain authoritative",
+      "historical_hypothesis_v1": {
+        "candidate_components": [
+          "input"
+        ],
+        "note": "Текстовая релевантность сохраняется; требование наличия переменной не выполнено.",
+        "author_confirmed": false
+      },
+      "author_interpretation": "Внешняя глобальная cancellation_reason обязательна и отсутствует. Создавать её при оценке нельзя.",
+      "author_decisions": [
+        "S19"
+      ],
+      "current_expectations_file": "warehouse-judgments-reviewed-v2.json"
+    },
+    {
+      "id": "S20",
+      "kind": "negative",
+      "query": "Перевести заработанные за смену деньги на банковский счёт исполнителя",
+      "conditions": "Требуется сама финансовая операция, а не её отображение или элемент управления.",
+      "query_group": "S20",
+      "requirements": [],
+      "context": {
+        "variables": []
+      },
+      "requirements_projection": "partial; natural-language conditions remain authoritative",
+      "historical_hypothesis_v1": {
+        "candidate_components": [],
+        "note": "Гипотеза отсутствия самостоятельного UI-компонента; требует авторской оценки, валидатор не доказывает её автоматически.",
+        "author_confirmed": false
+      },
+      "author_interpretation": "Запрос остаётся за пределами каталога UI-компонентов: нужна сама финансовая операция, не интерфейс её запуска.",
+      "author_decisions": [
+        "S20"
+      ],
+      "current_expectations_file": "warehouse-judgments-reviewed-v2.json"
+    }
+  ],
+  "paired_controls": [
+    {
+      "id": "S19-present",
+      "kind": "paired_control",
+      "query": "Дать исполнителю написать причину отмены записи на смену",
+      "conditions": "Требуется внешняя глобальная переменная cancellation_reason; она объявлена. Достаточно проверки наличия переменной; корректность привязки экземпляра отдельно не оценивается.",
+      "query_group": "cancellation-comment",
+      "requirements": [
+        {
+          "requirement_id": "req-capability-v1",
+          "kind": "capability",
+          "expected": "https://example.org/divkit-capability#text-input"
+        },
+        {
+          "requirement_id": "req-variable-presence-v1",
+          "kind": "variable",
+          "expected": "cancellation_reason"
+        }
+      ],
+      "context": {
+        "variables": [
+          {
+            "name": "cancellation_reason",
+            "type": "string",
+            "scope": "global"
+          }
+        ]
+      },
+      "requirements_projection": "partial; natural-language conditions remain authoritative",
+      "historical_hypothesis_v1": {
+        "candidate_components": [
+          "input"
+        ],
+        "note": "Проверяется только наличие глобальной переменной, не привязка экземпляра.",
+        "author_confirmed": false
+      },
+      "author_interpretation": "Проверяется наличие внешней глобальной переменной; проверка привязки конкретного поля не входит в условие.",
+      "author_decisions": [
+        "S19-present"
+      ],
+      "previous_conditions_v1": "Требуется внешняя глобальная переменная cancellation_reason; она объявлена.",
+      "current_expectations_file": "warehouse-judgments-reviewed-v2.json"
+    }
+  ],
+  "parent_dataset_id": "warehouse-scenarios-v1",
+  "parent_dataset_sha256": "e723963a8914feb1ce3954cfaaa890b3ee739c8f728f02e7d7b50eaaa5462128",
+  "author_review": {
+    "author": "Алиса Резник",
+    "author_review_date": "28.11.2026",
+    "import_client_date": "2026-11-29",
+    "source_snapshot": "AUTHOR-REVIEW-FILLED-2026-11-28.md",
+    "source_sha256": "0067a32688ce96eec1731e3bfe3eed0fdc1e9ce30505b30705a0a0d8ec8dbb15",
+    "decision_count": 18,
+    "scope": "Only selected decisions are author-reviewed. Other pair labels remain inherited assistant assessments.",
+    "annotation_origin": "assistant-prepared, selectively author-reviewed; not independent expert annotation"
+  },
+  "requirements_projection_note": "Formal service requirements remain unchanged. Newly clarified gesture, layout and control-type conditions are natural-language constraints not yet encoded by the service."
+}

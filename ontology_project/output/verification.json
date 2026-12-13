@@ -1,0 +1,8 @@
+{
+  "mapping_version": "0.2.0",
+  "tests_passed": 18,
+  "source_sha256_verified": 193,
+  "required_property_query_rows": 30,
+  "full_owl_consistency": "not_checked",
+  "sdk_execution": "not_checked"
+}

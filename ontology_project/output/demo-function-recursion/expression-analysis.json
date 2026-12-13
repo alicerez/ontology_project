@@ -1,0 +1,268 @@
+{
+  "profile": "web-static-expression-types-v1",
+  "revision": "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7",
+  "context_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+  "expressions": [
+    {
+      "instance_pointer": "/alpha",
+      "source": "@{normalize(1)}",
+      "schema_locations": [
+        {
+          "file": "div-base.json",
+          "pointer": "/properties/alpha"
+        }
+      ],
+      "expected_schema_types": [
+        "number"
+      ],
+      "scope_id": "local:",
+      "dependencies": [],
+      "calls": [
+        {
+          "name": "normalize",
+          "ast_pointer": "",
+          "argument_count": 1,
+          "argument_types": [
+            "integer"
+          ],
+          "conditional": false,
+          "resolution": {
+            "status": "resolved",
+            "definition_id": "/functions/0",
+            "kind": "custom",
+            "conversions": 1,
+            "argument_types": [
+              "integer"
+            ],
+            "parameter_types": [
+              "number"
+            ],
+            "return_type": null,
+            "body_status": "undetermined",
+            "body_reason": "body_type_not_fully_known",
+            "reason": "custom_function_body_unverified"
+          }
+        }
+      ],
+      "inferred_type": null,
+      "type_status": "undetermined",
+      "schema_type_relation": "undetermined",
+      "not_checked": [
+        "runtime_values",
+        "value_constraints",
+        "sdk_equivalence"
+      ],
+      "ast": {
+        "kind": "call",
+        "name": "normalize",
+        "arguments": [
+          {
+            "kind": "literal",
+            "lexical": "1"
+          }
+        ]
+      },
+      "function_names": [
+        "normalize"
+      ],
+      "conflicts": [],
+      "unknown": [
+        {
+          "code": "FUNCTION_OVERLOAD_NOT_CHECKED",
+          "ast_pointer": "",
+          "conditional": false
+        }
+      ]
+    },
+    {
+      "instance_pointer": "/text",
+      "source": "@{toUpperCase(label)}",
+      "schema_locations": [
+        {
+          "file": "div-text.json",
+          "pointer": "/allOf/3/properties/text"
+        }
+      ],
+      "expected_schema_types": [
+        "string"
+      ],
+      "scope_id": "local:",
+      "dependencies": [
+        {
+          "name": "label",
+          "status": "resolved",
+          "declaration": {
+            "name": "label",
+            "type": "string",
+            "value_type": null,
+            "pointer": "/variables/0",
+            "scope_id": "local:"
+          }
+        }
+      ],
+      "calls": [
+        {
+          "name": "toUpperCase",
+          "ast_pointer": "",
+          "argument_count": 1,
+          "argument_types": [
+            "string"
+          ],
+          "conditional": false,
+          "resolution": {
+            "status": "resolved",
+            "definition_id": "builtin:strings:192",
+            "kind": "builtin",
+            "conversions": 0,
+            "argument_types": [
+              "string"
+            ],
+            "parameter_types": [
+              "string"
+            ],
+            "return_type": "string"
+          }
+        }
+      ],
+      "inferred_type": "string",
+      "type_status": "inferred",
+      "schema_type_relation": "compatible",
+      "not_checked": [
+        "runtime_values",
+        "value_constraints",
+        "sdk_equivalence"
+      ],
+      "ast": {
+        "kind": "call",
+        "name": "toUpperCase",
+        "arguments": [
+          {
+            "kind": "variable",
+            "name": "label"
+          }
+        ]
+      },
+      "function_names": [
+        "toUpperCase"
+      ],
+      "conflicts": [],
+      "unknown": []
+    }
+  ],
+  "excluded_fields": [
+    {
+      "instance_pointer": "/functions/0/body",
+      "reason": "literal_schema_field"
+    }
+  ],
+  "functions": {
+    "profile": "web-static-functions-v1",
+    "revision": "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7",
+    "context_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+    "definitions": [
+      {
+        "id": "/functions/0",
+        "kind": "custom",
+        "scope_id": "local:",
+        "pointer": "/functions/0",
+        "name": "normalize",
+        "signature_issues": [],
+        "args": [
+          {
+            "type": "number",
+            "name": "x"
+          }
+        ],
+        "return_type": "number",
+        "body": "@{normalize(x)}",
+        "body_analysis": {
+          "status": "undetermined",
+          "scope_id": "local:",
+          "inferred_type": null,
+          "declared_return_type": "number",
+          "dependencies": [
+            {
+              "name": "x",
+              "argument_pointer": "/functions/0/arguments/0",
+              "status": "resolved_argument"
+            }
+          ],
+          "calls": [
+            {
+              "name": "normalize",
+              "ast_pointer": "",
+              "argument_count": 1,
+              "argument_types": [
+                "number"
+              ],
+              "conditional": false,
+              "resolution": {
+                "status": "resolved",
+                "definition_id": "/functions/0",
+                "kind": "custom",
+                "conversions": 0,
+                "argument_types": [
+                  "number"
+                ],
+                "parameter_types": [
+                  "number"
+                ],
+                "return_type": null,
+                "body_status": "undetermined",
+                "body_reason": "recursive_function_dependency",
+                "reason": "custom_function_body_unverified"
+              }
+            }
+          ],
+          "ast": {
+            "kind": "call",
+            "name": "normalize",
+            "arguments": [
+              {
+                "kind": "variable",
+                "name": "x"
+              }
+            ]
+          },
+          "conflicts": [],
+          "unknown": [
+            {
+              "code": "FUNCTION_OVERLOAD_NOT_CHECKED",
+              "ast_pointer": "",
+              "conditional": false
+            }
+          ],
+          "reason": "body_type_not_fully_known"
+        }
+      }
+    ],
+    "body_analysis_context": "definition scope; call results use caller function environment",
+    "builtin_signatures": 225,
+    "builtin_return_types_modeled": 44,
+    "full_function_semantics": false
+  },
+  "errors": [],
+  "skipped": [
+    {
+      "code": "EXPRESSION_RUNTIME_NOT_CHECKED",
+      "instance_pointer": "/alpha",
+      "schema_file": "",
+      "schema_pointer": "",
+      "message": "Тип или область выражения не определены полностью"
+    },
+    {
+      "code": "EXPRESSION_RUNTIME_NOT_CHECKED",
+      "instance_pointer": "/text",
+      "schema_file": "",
+      "schema_pointer": "",
+      "message": "Тип выведен условно; значения и ограничения не вычислены"
+    },
+    {
+      "code": "FUNCTION_DEFINITION_NOT_FULLY_CHECKED",
+      "instance_pointer": "/functions/0/body",
+      "schema_file": "div-function.json",
+      "schema_pointer": "/properties/body",
+      "message": "Определение функции требует дополнительной проверки; диагностика тела хранится отдельно"
+    }
+  ]
+}

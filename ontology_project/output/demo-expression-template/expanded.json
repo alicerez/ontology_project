@@ -1,0 +1,27 @@
+{
+  "card": {
+    "log_id": "expression_template",
+    "variables": [
+      {
+        "name": "caption",
+        "type": "string",
+        "value": "Комментарий"
+      },
+      {
+        "name": "opacity",
+        "type": "number",
+        "value": 1
+      }
+    ],
+    "states": [
+      {
+        "state_id": 0,
+        "div": {
+          "type": "text",
+          "text": "@{caption + '!'}",
+          "alpha": "@{opacity / 2}"
+        }
+      }
+    ]
+  }
+}

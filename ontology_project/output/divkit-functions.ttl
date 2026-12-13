@@ -1,0 +1,1870 @@
+@prefix fn: <https://example.org/divkit-function-analysis#> .
+@prefix ns1: <https://example.org/divkit-semantics#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://example.org/divkit-function-analysis> a owl:Ontology ;
+    owl:versionInfo "0.8.0" .
+
+fn:FunctionAnalysis a owl:Class ;
+    rdfs:subClassOf ns1:FunctionDefinition .
+
+fn:bodyStatus a owl:DatatypeProperty .
+
+fn:conversionCount a owl:DatatypeProperty .
+
+fn:fromRegistration a owl:ObjectProperty .
+
+fn:hasArgumentReference a owl:ObjectProperty .
+
+fn:returnType a owl:DatatypeProperty .
+
+fn:signatureJson a owl:DatatypeProperty .
+
+fn:sourceDefinition a owl:ObjectProperty .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Aarray%3A238> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Farray.ts/238> ;
+    fn:signatureJson "[{\"type\":\"array\"},{\"type\":\"integer\"}]" ;
+    ns1:name "getArrayString" ;
+    ns1:sourceLine 238 ;
+    ns1:sourcePath "expressions/funcs/array.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Aarray%3A242> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Farray.ts/242> ;
+    fn:signatureJson "[{\"type\":\"array\"},{\"type\":\"integer\"}]" ;
+    ns1:name "getStringFromArray" ;
+    ns1:sourceLine 242 ;
+    ns1:sourcePath "expressions/funcs/array.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Aarray%3A247> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Farray.ts/247> ;
+    fn:signatureJson "[{\"type\":\"array\"},{\"type\":\"integer\"}]" ;
+    ns1:name "getArrayNumber" ;
+    ns1:sourceLine 247 ;
+    ns1:sourcePath "expressions/funcs/array.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Aarray%3A251> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Farray.ts/251> ;
+    fn:signatureJson "[{\"type\":\"array\"},{\"type\":\"integer\"}]" ;
+    ns1:name "getNumberFromArray" ;
+    ns1:sourceLine 251 ;
+    ns1:sourcePath "expressions/funcs/array.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Aarray%3A256> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Farray.ts/256> ;
+    fn:signatureJson "[{\"type\":\"array\"},{\"type\":\"integer\"}]" ;
+    ns1:name "getArrayInteger" ;
+    ns1:sourceLine 256 ;
+    ns1:sourcePath "expressions/funcs/array.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Aarray%3A260> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Farray.ts/260> ;
+    fn:signatureJson "[{\"type\":\"array\"},{\"type\":\"integer\"}]" ;
+    ns1:name "getIntegerFromArray" ;
+    ns1:sourceLine 260 ;
+    ns1:sourcePath "expressions/funcs/array.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Aarray%3A265> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Farray.ts/265> ;
+    fn:signatureJson "[{\"type\":\"array\"},{\"type\":\"integer\"}]" ;
+    ns1:name "getArrayBoolean" ;
+    ns1:sourceLine 265 ;
+    ns1:sourcePath "expressions/funcs/array.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Aarray%3A269> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Farray.ts/269> ;
+    fn:signatureJson "[{\"type\":\"array\"},{\"type\":\"integer\"}]" ;
+    ns1:name "getBooleanFromArray" ;
+    ns1:sourceLine 269 ;
+    ns1:sourcePath "expressions/funcs/array.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Aarray%3A274> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Farray.ts/274> ;
+    fn:signatureJson "[{\"type\":\"array\"},{\"type\":\"integer\"}]" ;
+    ns1:name "getArrayColor" ;
+    ns1:sourceLine 274 ;
+    ns1:sourcePath "expressions/funcs/array.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Aarray%3A278> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Farray.ts/278> ;
+    fn:signatureJson "[{\"type\":\"array\"},{\"type\":\"integer\"}]" ;
+    ns1:name "getColorFromArray" ;
+    ns1:sourceLine 278 ;
+    ns1:sourcePath "expressions/funcs/array.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Aarray%3A283> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Farray.ts/283> ;
+    fn:signatureJson "[{\"type\":\"array\"},{\"type\":\"integer\"}]" ;
+    ns1:name "getArrayUrl" ;
+    ns1:sourceLine 283 ;
+    ns1:sourcePath "expressions/funcs/array.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Aarray%3A287> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Farray.ts/287> ;
+    fn:signatureJson "[{\"type\":\"array\"},{\"type\":\"integer\"}]" ;
+    ns1:name "getUrlFromArray" ;
+    ns1:sourceLine 287 ;
+    ns1:sourcePath "expressions/funcs/array.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Aarray%3A292> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Farray.ts/292> ;
+    fn:signatureJson "[{\"type\":\"array\"},{\"type\":\"integer\"}]" ;
+    ns1:name "getArrayFromArray" ;
+    ns1:sourceLine 292 ;
+    ns1:sourcePath "expressions/funcs/array.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Aarray%3A297> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Farray.ts/297> ;
+    fn:signatureJson "[{\"type\":\"array\"},{\"type\":\"integer\"}]" ;
+    ns1:name "getDictFromArray" ;
+    ns1:sourceLine 297 ;
+    ns1:sourcePath "expressions/funcs/array.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Aarray%3A302> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Farray.ts/302> ;
+    fn:signatureJson "[{\"type\":\"array\"},{\"type\":\"integer\"},{\"type\":\"string\"}]" ;
+    ns1:name "getArrayOptString" ;
+    ns1:sourceLine 302 ;
+    ns1:sourcePath "expressions/funcs/array.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Aarray%3A307> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Farray.ts/307> ;
+    fn:signatureJson "[{\"type\":\"array\"},{\"type\":\"integer\"},{\"type\":\"string\"}]" ;
+    ns1:name "getOptStringFromArray" ;
+    ns1:sourceLine 307 ;
+    ns1:sourcePath "expressions/funcs/array.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Aarray%3A313> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Farray.ts/313> ;
+    fn:signatureJson "[{\"type\":\"array\"},{\"type\":\"integer\"},{\"type\":\"number\"}]" ;
+    ns1:name "getArrayOptNumber" ;
+    ns1:sourceLine 313 ;
+    ns1:sourcePath "expressions/funcs/array.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Aarray%3A318> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Farray.ts/318> ;
+    fn:signatureJson "[{\"type\":\"array\"},{\"type\":\"integer\"},{\"type\":\"number\"}]" ;
+    ns1:name "getOptNumberFromArray" ;
+    ns1:sourceLine 318 ;
+    ns1:sourcePath "expressions/funcs/array.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Aarray%3A324> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Farray.ts/324> ;
+    fn:signatureJson "[{\"type\":\"array\"},{\"type\":\"integer\"},{\"type\":\"integer\"}]" ;
+    ns1:name "getArrayOptInteger" ;
+    ns1:sourceLine 324 ;
+    ns1:sourcePath "expressions/funcs/array.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Aarray%3A329> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Farray.ts/329> ;
+    fn:signatureJson "[{\"type\":\"array\"},{\"type\":\"integer\"},{\"type\":\"integer\"}]" ;
+    ns1:name "getOptIntegerFromArray" ;
+    ns1:sourceLine 329 ;
+    ns1:sourcePath "expressions/funcs/array.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Aarray%3A335> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Farray.ts/335> ;
+    fn:signatureJson "[{\"type\":\"array\"},{\"type\":\"integer\"},{\"type\":\"boolean\"}]" ;
+    ns1:name "getArrayOptBoolean" ;
+    ns1:sourceLine 335 ;
+    ns1:sourcePath "expressions/funcs/array.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Aarray%3A340> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Farray.ts/340> ;
+    fn:signatureJson "[{\"type\":\"array\"},{\"type\":\"integer\"},{\"type\":\"boolean\"}]" ;
+    ns1:name "getOptBooleanFromArray" ;
+    ns1:sourceLine 340 ;
+    ns1:sourcePath "expressions/funcs/array.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Aarray%3A346> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Farray.ts/346> ;
+    fn:signatureJson "[{\"type\":\"array\"},{\"type\":\"integer\"},{\"type\":\"color\"}]" ;
+    ns1:name "getArrayOptColor" ;
+    ns1:sourceLine 346 ;
+    ns1:sourcePath "expressions/funcs/array.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Aarray%3A351> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Farray.ts/351> ;
+    fn:signatureJson "[{\"type\":\"array\"},{\"type\":\"integer\"},{\"type\":\"color\"}]" ;
+    ns1:name "getOptColorFromArray" ;
+    ns1:sourceLine 351 ;
+    ns1:sourcePath "expressions/funcs/array.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Aarray%3A356> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Farray.ts/356> ;
+    fn:signatureJson "[{\"type\":\"array\"},{\"type\":\"integer\"},{\"type\":\"string\"}]" ;
+    ns1:name "getArrayOptColor" ;
+    ns1:sourceLine 356 ;
+    ns1:sourcePath "expressions/funcs/array.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Aarray%3A361> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Farray.ts/361> ;
+    fn:signatureJson "[{\"type\":\"array\"},{\"type\":\"integer\"},{\"type\":\"string\"}]" ;
+    ns1:name "getOptColorFromArray" ;
+    ns1:sourceLine 361 ;
+    ns1:sourcePath "expressions/funcs/array.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Aarray%3A367> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Farray.ts/367> ;
+    fn:signatureJson "[{\"type\":\"array\"},{\"type\":\"integer\"},{\"type\":\"url\"}]" ;
+    ns1:name "getArrayOptUrl" ;
+    ns1:sourceLine 367 ;
+    ns1:sourcePath "expressions/funcs/array.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Aarray%3A372> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Farray.ts/372> ;
+    fn:signatureJson "[{\"type\":\"array\"},{\"type\":\"integer\"},{\"type\":\"url\"}]" ;
+    ns1:name "getOptUrlFromArray" ;
+    ns1:sourceLine 372 ;
+    ns1:sourcePath "expressions/funcs/array.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Aarray%3A377> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Farray.ts/377> ;
+    fn:signatureJson "[{\"type\":\"array\"},{\"type\":\"integer\"},{\"type\":\"string\"}]" ;
+    ns1:name "getArrayOptUrl" ;
+    ns1:sourceLine 377 ;
+    ns1:sourcePath "expressions/funcs/array.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Aarray%3A382> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Farray.ts/382> ;
+    fn:signatureJson "[{\"type\":\"array\"},{\"type\":\"integer\"},{\"type\":\"string\"}]" ;
+    ns1:name "getOptUrlFromArray" ;
+    ns1:sourceLine 382 ;
+    ns1:sourcePath "expressions/funcs/array.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Aarray%3A388> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Farray.ts/388> ;
+    fn:signatureJson "[{\"type\":\"array\"},{\"type\":\"integer\"}]" ;
+    ns1:name "getOptArrayFromArray" ;
+    ns1:sourceLine 388 ;
+    ns1:sourcePath "expressions/funcs/array.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Aarray%3A393> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Farray.ts/393> ;
+    fn:signatureJson "[{\"type\":\"array\"},{\"type\":\"integer\"}]" ;
+    ns1:name "getOptDictFromArray" ;
+    ns1:sourceLine 393 ;
+    ns1:sourcePath "expressions/funcs/array.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Aarray%3A398> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Farray.ts/398> ;
+    fn:signatureJson "[{\"type\":\"array\"}]" ;
+    ns1:name "len" ;
+    ns1:sourceLine 398 ;
+    ns1:sourcePath "expressions/funcs/array.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Acolors%3A118> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fcolors.ts/118> ;
+    fn:signatureJson "[{\"type\":\"string\"}]" ;
+    ns1:name "getColorAlpha" ;
+    ns1:sourceLine 118 ;
+    ns1:sourcePath "expressions/funcs/colors.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Acolors%3A119> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fcolors.ts/119> ;
+    fn:signatureJson "[{\"type\":\"color\"}]" ;
+    ns1:name "getColorAlpha" ;
+    ns1:sourceLine 119 ;
+    ns1:sourcePath "expressions/funcs/colors.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Acolors%3A120> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fcolors.ts/120> ;
+    fn:signatureJson "[{\"type\":\"string\"}]" ;
+    ns1:name "getColorRed" ;
+    ns1:sourceLine 120 ;
+    ns1:sourcePath "expressions/funcs/colors.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Acolors%3A121> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fcolors.ts/121> ;
+    fn:signatureJson "[{\"type\":\"color\"}]" ;
+    ns1:name "getColorRed" ;
+    ns1:sourceLine 121 ;
+    ns1:sourcePath "expressions/funcs/colors.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Acolors%3A122> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fcolors.ts/122> ;
+    fn:signatureJson "[{\"type\":\"string\"}]" ;
+    ns1:name "getColorGreen" ;
+    ns1:sourceLine 122 ;
+    ns1:sourcePath "expressions/funcs/colors.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Acolors%3A123> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fcolors.ts/123> ;
+    fn:signatureJson "[{\"type\":\"color\"}]" ;
+    ns1:name "getColorGreen" ;
+    ns1:sourceLine 123 ;
+    ns1:sourcePath "expressions/funcs/colors.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Acolors%3A124> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fcolors.ts/124> ;
+    fn:signatureJson "[{\"type\":\"string\"}]" ;
+    ns1:name "getColorBlue" ;
+    ns1:sourceLine 124 ;
+    ns1:sourcePath "expressions/funcs/colors.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Acolors%3A125> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fcolors.ts/125> ;
+    fn:signatureJson "[{\"type\":\"color\"}]" ;
+    ns1:name "getColorBlue" ;
+    ns1:sourceLine 125 ;
+    ns1:sourcePath "expressions/funcs/colors.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Acolors%3A127> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fcolors.ts/127> ;
+    fn:signatureJson "[{\"type\":\"string\"},{\"type\":\"number\"}]" ;
+    ns1:name "setColorAlpha" ;
+    ns1:sourceLine 127 ;
+    ns1:sourcePath "expressions/funcs/colors.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Acolors%3A128> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fcolors.ts/128> ;
+    fn:signatureJson "[{\"type\":\"color\"},{\"type\":\"number\"}]" ;
+    ns1:name "setColorAlpha" ;
+    ns1:sourceLine 128 ;
+    ns1:sourcePath "expressions/funcs/colors.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Acolors%3A129> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fcolors.ts/129> ;
+    fn:signatureJson "[{\"type\":\"string\"},{\"type\":\"number\"}]" ;
+    ns1:name "setColorRed" ;
+    ns1:sourceLine 129 ;
+    ns1:sourcePath "expressions/funcs/colors.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Acolors%3A130> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fcolors.ts/130> ;
+    fn:signatureJson "[{\"type\":\"color\"},{\"type\":\"number\"}]" ;
+    ns1:name "setColorRed" ;
+    ns1:sourceLine 130 ;
+    ns1:sourcePath "expressions/funcs/colors.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Acolors%3A131> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fcolors.ts/131> ;
+    fn:signatureJson "[{\"type\":\"string\"},{\"type\":\"number\"}]" ;
+    ns1:name "setColorGreen" ;
+    ns1:sourceLine 131 ;
+    ns1:sourcePath "expressions/funcs/colors.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Acolors%3A132> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fcolors.ts/132> ;
+    fn:signatureJson "[{\"type\":\"color\"},{\"type\":\"number\"}]" ;
+    ns1:name "setColorGreen" ;
+    ns1:sourceLine 132 ;
+    ns1:sourcePath "expressions/funcs/colors.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Acolors%3A133> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fcolors.ts/133> ;
+    fn:signatureJson "[{\"type\":\"string\"},{\"type\":\"number\"}]" ;
+    ns1:name "setColorBlue" ;
+    ns1:sourceLine 133 ;
+    ns1:sourcePath "expressions/funcs/colors.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Acolors%3A134> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fcolors.ts/134> ;
+    fn:signatureJson "[{\"type\":\"color\"},{\"type\":\"number\"}]" ;
+    ns1:name "setColorBlue" ;
+    ns1:sourceLine 134 ;
+    ns1:sourcePath "expressions/funcs/colors.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Acolors%3A136> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fcolors.ts/136> ;
+    fn:signatureJson "[{\"type\":\"number\"},{\"type\":\"number\"},{\"type\":\"number\"}]" ;
+    ns1:name "rgb" ;
+    ns1:sourceLine 136 ;
+    ns1:sourcePath "expressions/funcs/colors.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Acolors%3A137> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fcolors.ts/137> ;
+    fn:signatureJson "[{\"type\":\"number\"},{\"type\":\"number\"},{\"type\":\"number\"},{\"type\":\"number\"}]" ;
+    ns1:name "argb" ;
+    ns1:sourceLine 137 ;
+    ns1:sourcePath "expressions/funcs/colors.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Acolors%3A139> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fcolors.ts/139> ;
+    fn:signatureJson "[{\"type\":\"color\"},{\"type\":\"color\"}]" ;
+    ns1:name "alphaBlend" ;
+    ns1:sourceLine 139 ;
+    ns1:sourcePath "expressions/funcs/colors.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Adatetime%3A213> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fdatetime.ts/213> ;
+    fn:signatureJson "[{\"type\":\"integer\"}]" ;
+    ns1:name "parseUnixTime" ;
+    ns1:sourceLine 213 ;
+    ns1:sourcePath "expressions/funcs/datetime.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Adatetime%3A214> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fdatetime.ts/214> ;
+    fn:signatureJson "[{\"type\":\"integer\"}]" ;
+    ns1:name "parseUnixTimeAsLocal" ;
+    ns1:sourceLine 214 ;
+    ns1:sourcePath "expressions/funcs/datetime.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Adatetime%3A215> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fdatetime.ts/215> ;
+    fn:signatureJson "[]" ;
+    ns1:name "nowLocal" ;
+    ns1:sourceLine 215 ;
+    ns1:sourcePath "expressions/funcs/datetime.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Adatetime%3A216> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fdatetime.ts/216> ;
+    fn:signatureJson "[{\"type\":\"datetime\"},{\"type\":\"integer\"}]" ;
+    ns1:name "addMillis" ;
+    ns1:sourceLine 216 ;
+    ns1:sourcePath "expressions/funcs/datetime.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Adatetime%3A218> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fdatetime.ts/218> ;
+    fn:signatureJson "[{\"type\":\"datetime\"},{\"type\":\"integer\"}]" ;
+    ns1:name "setYear" ;
+    ns1:sourceLine 218 ;
+    ns1:sourcePath "expressions/funcs/datetime.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Adatetime%3A219> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fdatetime.ts/219> ;
+    fn:signatureJson "[{\"type\":\"datetime\"},{\"type\":\"integer\"}]" ;
+    ns1:name "setMonth" ;
+    ns1:sourceLine 219 ;
+    ns1:sourcePath "expressions/funcs/datetime.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Adatetime%3A220> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fdatetime.ts/220> ;
+    fn:signatureJson "[{\"type\":\"datetime\"},{\"type\":\"integer\"}]" ;
+    ns1:name "setDay" ;
+    ns1:sourceLine 220 ;
+    ns1:sourcePath "expressions/funcs/datetime.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Adatetime%3A221> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fdatetime.ts/221> ;
+    fn:signatureJson "[{\"type\":\"datetime\"},{\"type\":\"integer\"}]" ;
+    ns1:name "setHours" ;
+    ns1:sourceLine 221 ;
+    ns1:sourcePath "expressions/funcs/datetime.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Adatetime%3A222> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fdatetime.ts/222> ;
+    fn:signatureJson "[{\"type\":\"datetime\"},{\"type\":\"integer\"}]" ;
+    ns1:name "setMinutes" ;
+    ns1:sourceLine 222 ;
+    ns1:sourcePath "expressions/funcs/datetime.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Adatetime%3A223> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fdatetime.ts/223> ;
+    fn:signatureJson "[{\"type\":\"datetime\"},{\"type\":\"integer\"}]" ;
+    ns1:name "setSeconds" ;
+    ns1:sourceLine 223 ;
+    ns1:sourcePath "expressions/funcs/datetime.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Adatetime%3A224> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fdatetime.ts/224> ;
+    fn:signatureJson "[{\"type\":\"datetime\"},{\"type\":\"integer\"}]" ;
+    ns1:name "setMillis" ;
+    ns1:sourceLine 224 ;
+    ns1:sourcePath "expressions/funcs/datetime.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Adatetime%3A226> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fdatetime.ts/226> ;
+    fn:signatureJson "[{\"type\":\"datetime\"}]" ;
+    ns1:name "getYear" ;
+    ns1:sourceLine 226 ;
+    ns1:sourcePath "expressions/funcs/datetime.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Adatetime%3A227> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fdatetime.ts/227> ;
+    fn:signatureJson "[{\"type\":\"datetime\"}]" ;
+    ns1:name "getMonth" ;
+    ns1:sourceLine 227 ;
+    ns1:sourcePath "expressions/funcs/datetime.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Adatetime%3A228> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fdatetime.ts/228> ;
+    fn:signatureJson "[{\"type\":\"datetime\"}]" ;
+    ns1:name "getDay" ;
+    ns1:sourceLine 228 ;
+    ns1:sourcePath "expressions/funcs/datetime.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Adatetime%3A229> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fdatetime.ts/229> ;
+    fn:signatureJson "[{\"type\":\"datetime\"}]" ;
+    ns1:name "getDayOfWeek" ;
+    ns1:sourceLine 229 ;
+    ns1:sourcePath "expressions/funcs/datetime.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Adatetime%3A230> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fdatetime.ts/230> ;
+    fn:signatureJson "[{\"type\":\"datetime\"}]" ;
+    ns1:name "getHours" ;
+    ns1:sourceLine 230 ;
+    ns1:sourcePath "expressions/funcs/datetime.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Adatetime%3A231> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fdatetime.ts/231> ;
+    fn:signatureJson "[{\"type\":\"datetime\"}]" ;
+    ns1:name "getMinutes" ;
+    ns1:sourceLine 231 ;
+    ns1:sourcePath "expressions/funcs/datetime.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Adatetime%3A232> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fdatetime.ts/232> ;
+    fn:signatureJson "[{\"type\":\"datetime\"}]" ;
+    ns1:name "getSeconds" ;
+    ns1:sourceLine 232 ;
+    ns1:sourcePath "expressions/funcs/datetime.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Adatetime%3A233> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fdatetime.ts/233> ;
+    fn:signatureJson "[{\"type\":\"datetime\"}]" ;
+    ns1:name "getMillis" ;
+    ns1:sourceLine 233 ;
+    ns1:sourcePath "expressions/funcs/datetime.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Adatetime%3A235> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fdatetime.ts/235> ;
+    fn:signatureJson "[{\"type\":\"datetime\"},{\"type\":\"string\"}]" ;
+    ns1:name "formatDateAsLocal" ;
+    ns1:sourceLine 235 ;
+    ns1:sourcePath "expressions/funcs/datetime.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Adatetime%3A236> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fdatetime.ts/236> ;
+    fn:signatureJson "[{\"type\":\"datetime\"},{\"type\":\"string\"}]" ;
+    ns1:name "formatDateAsUTC" ;
+    ns1:sourceLine 236 ;
+    ns1:sourcePath "expressions/funcs/datetime.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Adatetime%3A237> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fdatetime.ts/237> ;
+    fn:signatureJson "[{\"type\":\"datetime\"},{\"type\":\"string\"},{\"type\":\"string\"}]" ;
+    ns1:name "formatDateAsLocalWithLocale" ;
+    ns1:sourceLine 237 ;
+    ns1:sourcePath "expressions/funcs/datetime.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Adatetime%3A238> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fdatetime.ts/238> ;
+    fn:signatureJson "[{\"type\":\"datetime\"},{\"type\":\"string\"},{\"type\":\"string\"}]" ;
+    ns1:name "formatDateAsUTCWithLocale" ;
+    ns1:sourceLine 238 ;
+    ns1:sourcePath "expressions/funcs/datetime.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Adatetime%3A240> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fdatetime.ts/240> ;
+    fn:signatureJson "[{\"type\":\"datetime\"}]" ;
+    ns1:name "getTimestamp" ;
+    ns1:sourceLine 240 ;
+    ns1:sourcePath "expressions/funcs/datetime.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Adict%3A141> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fdict.ts/141> ;
+    fn:signatureJson "[{\"type\":\"dict\"},{\"isVararg\":true,\"type\":\"string\"}]" ;
+    ns1:name "getDictString" ;
+    ns1:sourceLine 141 ;
+    ns1:sourcePath "expressions/funcs/dict.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Adict%3A142> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fdict.ts/142> ;
+    fn:signatureJson "[{\"type\":\"dict\"},{\"isVararg\":true,\"type\":\"string\"}]" ;
+    ns1:name "getStringFromDict" ;
+    ns1:sourceLine 142 ;
+    ns1:sourcePath "expressions/funcs/dict.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Adict%3A144> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fdict.ts/144> ;
+    fn:signatureJson "[{\"type\":\"dict\"},{\"isVararg\":true,\"type\":\"string\"}]" ;
+    ns1:name "getDictNumber" ;
+    ns1:sourceLine 144 ;
+    ns1:sourcePath "expressions/funcs/dict.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Adict%3A145> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fdict.ts/145> ;
+    fn:signatureJson "[{\"type\":\"dict\"},{\"isVararg\":true,\"type\":\"string\"}]" ;
+    ns1:name "getNumberFromDict" ;
+    ns1:sourceLine 145 ;
+    ns1:sourcePath "expressions/funcs/dict.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Adict%3A147> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fdict.ts/147> ;
+    fn:signatureJson "[{\"type\":\"dict\"},{\"isVararg\":true,\"type\":\"string\"}]" ;
+    ns1:name "getDictInteger" ;
+    ns1:sourceLine 147 ;
+    ns1:sourcePath "expressions/funcs/dict.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Adict%3A148> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fdict.ts/148> ;
+    fn:signatureJson "[{\"type\":\"dict\"},{\"isVararg\":true,\"type\":\"string\"}]" ;
+    ns1:name "getIntegerFromDict" ;
+    ns1:sourceLine 148 ;
+    ns1:sourcePath "expressions/funcs/dict.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Adict%3A150> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fdict.ts/150> ;
+    fn:signatureJson "[{\"type\":\"dict\"},{\"isVararg\":true,\"type\":\"string\"}]" ;
+    ns1:name "getDictBoolean" ;
+    ns1:sourceLine 150 ;
+    ns1:sourcePath "expressions/funcs/dict.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Adict%3A151> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fdict.ts/151> ;
+    fn:signatureJson "[{\"type\":\"dict\"},{\"isVararg\":true,\"type\":\"string\"}]" ;
+    ns1:name "getBooleanFromDict" ;
+    ns1:sourceLine 151 ;
+    ns1:sourcePath "expressions/funcs/dict.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Adict%3A153> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fdict.ts/153> ;
+    fn:signatureJson "[{\"type\":\"dict\"},{\"isVararg\":true,\"type\":\"string\"}]" ;
+    ns1:name "getDictColor" ;
+    ns1:sourceLine 153 ;
+    ns1:sourcePath "expressions/funcs/dict.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Adict%3A154> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fdict.ts/154> ;
+    fn:signatureJson "[{\"type\":\"dict\"},{\"isVararg\":true,\"type\":\"string\"}]" ;
+    ns1:name "getColorFromDict" ;
+    ns1:sourceLine 154 ;
+    ns1:sourcePath "expressions/funcs/dict.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Adict%3A156> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fdict.ts/156> ;
+    fn:signatureJson "[{\"type\":\"dict\"},{\"isVararg\":true,\"type\":\"string\"}]" ;
+    ns1:name "getDictUrl" ;
+    ns1:sourceLine 156 ;
+    ns1:sourcePath "expressions/funcs/dict.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Adict%3A157> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fdict.ts/157> ;
+    fn:signatureJson "[{\"type\":\"dict\"},{\"isVararg\":true,\"type\":\"string\"}]" ;
+    ns1:name "getUrlFromDict" ;
+    ns1:sourceLine 157 ;
+    ns1:sourcePath "expressions/funcs/dict.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Adict%3A159> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fdict.ts/159> ;
+    fn:signatureJson "[{\"type\":\"string\"},{\"type\":\"dict\"},{\"isVararg\":true,\"type\":\"string\"}]" ;
+    ns1:name "getDictOptString" ;
+    ns1:sourceLine 159 ;
+    ns1:sourcePath "expressions/funcs/dict.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Adict%3A160> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fdict.ts/160> ;
+    fn:signatureJson "[{\"type\":\"string\"},{\"type\":\"dict\"},{\"isVararg\":true,\"type\":\"string\"}]" ;
+    ns1:name "getOptStringFromDict" ;
+    ns1:sourceLine 160 ;
+    ns1:sourcePath "expressions/funcs/dict.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Adict%3A162> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fdict.ts/162> ;
+    fn:signatureJson "[{\"type\":\"number\"},{\"type\":\"dict\"},{\"isVararg\":true,\"type\":\"string\"}]" ;
+    ns1:name "getDictOptNumber" ;
+    ns1:sourceLine 162 ;
+    ns1:sourcePath "expressions/funcs/dict.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Adict%3A163> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fdict.ts/163> ;
+    fn:signatureJson "[{\"type\":\"number\"},{\"type\":\"dict\"},{\"isVararg\":true,\"type\":\"string\"}]" ;
+    ns1:name "getOptNumberFromDict" ;
+    ns1:sourceLine 163 ;
+    ns1:sourcePath "expressions/funcs/dict.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Adict%3A165> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fdict.ts/165> ;
+    fn:signatureJson "[{\"type\":\"integer\"},{\"type\":\"dict\"},{\"isVararg\":true,\"type\":\"string\"}]" ;
+    ns1:name "getDictOptInteger" ;
+    ns1:sourceLine 165 ;
+    ns1:sourcePath "expressions/funcs/dict.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Adict%3A166> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fdict.ts/166> ;
+    fn:signatureJson "[{\"type\":\"integer\"},{\"type\":\"dict\"},{\"isVararg\":true,\"type\":\"string\"}]" ;
+    ns1:name "getOptIntegerFromDict" ;
+    ns1:sourceLine 166 ;
+    ns1:sourcePath "expressions/funcs/dict.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Adict%3A168> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fdict.ts/168> ;
+    fn:signatureJson "[{\"type\":\"boolean\"},{\"type\":\"dict\"},{\"isVararg\":true,\"type\":\"string\"}]" ;
+    ns1:name "getDictOptBoolean" ;
+    ns1:sourceLine 168 ;
+    ns1:sourcePath "expressions/funcs/dict.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Adict%3A169> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fdict.ts/169> ;
+    fn:signatureJson "[{\"type\":\"boolean\"},{\"type\":\"dict\"},{\"isVararg\":true,\"type\":\"string\"}]" ;
+    ns1:name "getOptBooleanFromDict" ;
+    ns1:sourceLine 169 ;
+    ns1:sourcePath "expressions/funcs/dict.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Adict%3A171> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fdict.ts/171> ;
+    fn:signatureJson "[{\"type\":\"color\"},{\"type\":\"dict\"},{\"isVararg\":true,\"type\":\"string\"}]" ;
+    ns1:name "getDictOptColor" ;
+    ns1:sourceLine 171 ;
+    ns1:sourcePath "expressions/funcs/dict.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Adict%3A172> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fdict.ts/172> ;
+    fn:signatureJson "[{\"type\":\"color\"},{\"type\":\"dict\"},{\"isVararg\":true,\"type\":\"string\"}]" ;
+    ns1:name "getOptColorFromDict" ;
+    ns1:sourceLine 172 ;
+    ns1:sourcePath "expressions/funcs/dict.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Adict%3A174> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fdict.ts/174> ;
+    fn:signatureJson "[{\"type\":\"string\"},{\"type\":\"dict\"},{\"isVararg\":true,\"type\":\"string\"}]" ;
+    ns1:name "getDictOptColor" ;
+    ns1:sourceLine 174 ;
+    ns1:sourcePath "expressions/funcs/dict.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Adict%3A175> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fdict.ts/175> ;
+    fn:signatureJson "[{\"type\":\"string\"},{\"type\":\"dict\"},{\"isVararg\":true,\"type\":\"string\"}]" ;
+    ns1:name "getOptColorFromDict" ;
+    ns1:sourceLine 175 ;
+    ns1:sourcePath "expressions/funcs/dict.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Adict%3A177> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fdict.ts/177> ;
+    fn:signatureJson "[{\"type\":\"string\"},{\"type\":\"dict\"},{\"isVararg\":true,\"type\":\"string\"}]" ;
+    ns1:name "getDictOptUrl" ;
+    ns1:sourceLine 177 ;
+    ns1:sourcePath "expressions/funcs/dict.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Adict%3A178> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fdict.ts/178> ;
+    fn:signatureJson "[{\"type\":\"string\"},{\"type\":\"dict\"},{\"isVararg\":true,\"type\":\"string\"}]" ;
+    ns1:name "getOptUrlFromDict" ;
+    ns1:sourceLine 178 ;
+    ns1:sourcePath "expressions/funcs/dict.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Adict%3A180> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fdict.ts/180> ;
+    fn:signatureJson "[{\"type\":\"url\"},{\"type\":\"dict\"},{\"isVararg\":true,\"type\":\"string\"}]" ;
+    ns1:name "getDictOptUrl" ;
+    ns1:sourceLine 180 ;
+    ns1:sourcePath "expressions/funcs/dict.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Adict%3A181> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fdict.ts/181> ;
+    fn:signatureJson "[{\"type\":\"url\"},{\"type\":\"dict\"},{\"isVararg\":true,\"type\":\"string\"}]" ;
+    ns1:name "getOptUrlFromDict" ;
+    ns1:sourceLine 181 ;
+    ns1:sourcePath "expressions/funcs/dict.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Adict%3A183> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fdict.ts/183> ;
+    fn:signatureJson "[{\"type\":\"dict\"},{\"isVararg\":true,\"type\":\"string\"}]" ;
+    ns1:name "getDictFromDict" ;
+    ns1:sourceLine 183 ;
+    ns1:sourcePath "expressions/funcs/dict.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Adict%3A185> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fdict.ts/185> ;
+    fn:signatureJson "[{\"type\":\"dict\"},{\"isVararg\":true,\"type\":\"string\"}]" ;
+    ns1:name "getArrayFromDict" ;
+    ns1:sourceLine 185 ;
+    ns1:sourcePath "expressions/funcs/dict.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Adict%3A187> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fdict.ts/187> ;
+    fn:signatureJson "[{\"type\":\"dict\"},{\"isVararg\":true,\"type\":\"string\"}]" ;
+    ns1:name "getOptArrayFromDict" ;
+    ns1:sourceLine 187 ;
+    ns1:sourcePath "expressions/funcs/dict.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Adict%3A189> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fdict.ts/189> ;
+    fn:signatureJson "[{\"type\":\"dict\"},{\"isVararg\":true,\"type\":\"string\"}]" ;
+    ns1:name "getOptDictFromDict" ;
+    ns1:sourceLine 189 ;
+    ns1:sourcePath "expressions/funcs/dict.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Adict%3A191> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fdict.ts/191> ;
+    fn:signatureJson "[{\"type\":\"dict\"}]" ;
+    ns1:name "len" ;
+    ns1:sourceLine 191 ;
+    ns1:sourcePath "expressions/funcs/dict.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Adict%3A192> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fdict.ts/192> ;
+    fn:signatureJson "[{\"type\":\"dict\"}]" ;
+    ns1:name "getDictKeys" ;
+    ns1:sourceLine 192 ;
+    ns1:sourcePath "expressions/funcs/dict.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Adict%3A193> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fdict.ts/193> ;
+    fn:signatureJson "[{\"type\":\"dict\"}]" ;
+    ns1:name "getDictValues" ;
+    ns1:sourceLine 193 ;
+    ns1:sourcePath "expressions/funcs/dict.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Ainterval%3A68> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Finterval.ts/68> ;
+    fn:signatureJson "[{\"type\":\"integer\"}]" ;
+    ns1:name "getIntervalSeconds" ;
+    ns1:sourceLine 68 ;
+    ns1:sourcePath "expressions/funcs/interval.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Ainterval%3A69> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Finterval.ts/69> ;
+    fn:signatureJson "[{\"type\":\"integer\"}]" ;
+    ns1:name "getIntervalTotalSeconds" ;
+    ns1:sourceLine 69 ;
+    ns1:sourcePath "expressions/funcs/interval.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Ainterval%3A70> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Finterval.ts/70> ;
+    fn:signatureJson "[{\"type\":\"integer\"}]" ;
+    ns1:name "getIntervalMinutes" ;
+    ns1:sourceLine 70 ;
+    ns1:sourcePath "expressions/funcs/interval.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Ainterval%3A71> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Finterval.ts/71> ;
+    fn:signatureJson "[{\"type\":\"integer\"}]" ;
+    ns1:name "getIntervalTotalMinutes" ;
+    ns1:sourceLine 71 ;
+    ns1:sourcePath "expressions/funcs/interval.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Ainterval%3A72> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Finterval.ts/72> ;
+    fn:signatureJson "[{\"type\":\"integer\"}]" ;
+    ns1:name "getIntervalHours" ;
+    ns1:sourceLine 72 ;
+    ns1:sourcePath "expressions/funcs/interval.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Ainterval%3A73> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Finterval.ts/73> ;
+    fn:signatureJson "[{\"type\":\"integer\"}]" ;
+    ns1:name "getIntervalTotalHours" ;
+    ns1:sourceLine 73 ;
+    ns1:sourcePath "expressions/funcs/interval.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Ainterval%3A74> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Finterval.ts/74> ;
+    fn:signatureJson "[{\"type\":\"integer\"}]" ;
+    ns1:name "getIntervalTotalDays" ;
+    ns1:sourceLine 74 ;
+    ns1:sourcePath "expressions/funcs/interval.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Ainterval%3A75> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Finterval.ts/75> ;
+    fn:signatureJson "[{\"type\":\"integer\"}]" ;
+    ns1:name "getIntervalTotalWeeks" ;
+    ns1:sourceLine 75 ;
+    ns1:sourcePath "expressions/funcs/interval.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Amath%3A326> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fmath.ts/326> ;
+    fn:returnType "integer" ;
+    fn:signatureJson "[{\"type\":\"integer\"},{\"type\":\"integer\"}]" ;
+    ns1:name "div" ;
+    ns1:sourceLine 326 ;
+    ns1:sourcePath "expressions/funcs/math.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Amath%3A327> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fmath.ts/327> ;
+    fn:returnType "number" ;
+    fn:signatureJson "[{\"type\":\"number\"},{\"type\":\"number\"}]" ;
+    ns1:name "div" ;
+    ns1:sourceLine 327 ;
+    ns1:sourcePath "expressions/funcs/math.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Amath%3A329> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fmath.ts/329> ;
+    fn:returnType "integer" ;
+    fn:signatureJson "[{\"type\":\"integer\"},{\"type\":\"integer\"}]" ;
+    ns1:name "mod" ;
+    ns1:sourceLine 329 ;
+    ns1:sourcePath "expressions/funcs/math.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Amath%3A330> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fmath.ts/330> ;
+    fn:returnType "number" ;
+    fn:signatureJson "[{\"type\":\"number\"},{\"type\":\"number\"}]" ;
+    ns1:name "mod" ;
+    ns1:sourceLine 330 ;
+    ns1:sourcePath "expressions/funcs/math.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Amath%3A332> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fmath.ts/332> ;
+    fn:returnType "integer" ;
+    fn:signatureJson "[{\"isVararg\":true,\"type\":\"integer\"}]" ;
+    ns1:name "mul" ;
+    ns1:sourceLine 332 ;
+    ns1:sourcePath "expressions/funcs/math.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Amath%3A336> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fmath.ts/336> ;
+    fn:returnType "number" ;
+    fn:signatureJson "[{\"isVararg\":true,\"type\":\"number\"}]" ;
+    ns1:name "mul" ;
+    ns1:sourceLine 336 ;
+    ns1:sourcePath "expressions/funcs/math.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Amath%3A341> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fmath.ts/341> ;
+    fn:returnType "integer" ;
+    fn:signatureJson "[{\"isVararg\":true,\"type\":\"integer\"}]" ;
+    ns1:name "sub" ;
+    ns1:sourceLine 341 ;
+    ns1:sourcePath "expressions/funcs/math.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Amath%3A345> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fmath.ts/345> ;
+    fn:returnType "number" ;
+    fn:signatureJson "[{\"isVararg\":true,\"type\":\"number\"}]" ;
+    ns1:name "sub" ;
+    ns1:sourceLine 345 ;
+    ns1:sourcePath "expressions/funcs/math.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Amath%3A350> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fmath.ts/350> ;
+    fn:returnType "integer" ;
+    fn:signatureJson "[{\"isVararg\":true,\"type\":\"integer\"}]" ;
+    ns1:name "sum" ;
+    ns1:sourceLine 350 ;
+    ns1:sourcePath "expressions/funcs/math.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Amath%3A354> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fmath.ts/354> ;
+    fn:returnType "number" ;
+    fn:signatureJson "[{\"isVararg\":true,\"type\":\"number\"}]" ;
+    ns1:name "sum" ;
+    ns1:sourceLine 354 ;
+    ns1:sourcePath "expressions/funcs/math.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Amath%3A359> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fmath.ts/359> ;
+    fn:returnType "integer" ;
+    fn:signatureJson "[{\"type\":\"integer\"}]" ;
+    ns1:name "abs" ;
+    ns1:sourceLine 359 ;
+    ns1:sourcePath "expressions/funcs/math.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Amath%3A360> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fmath.ts/360> ;
+    fn:returnType "number" ;
+    fn:signatureJson "[{\"type\":\"number\"}]" ;
+    ns1:name "abs" ;
+    ns1:sourceLine 360 ;
+    ns1:sourcePath "expressions/funcs/math.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Amath%3A362> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fmath.ts/362> ;
+    fn:returnType "integer" ;
+    fn:signatureJson "[{\"isVararg\":true,\"type\":\"integer\"}]" ;
+    ns1:name "max" ;
+    ns1:sourceLine 362 ;
+    ns1:sourcePath "expressions/funcs/math.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Amath%3A366> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fmath.ts/366> ;
+    fn:returnType "number" ;
+    fn:signatureJson "[{\"isVararg\":true,\"type\":\"number\"}]" ;
+    ns1:name "max" ;
+    ns1:sourceLine 366 ;
+    ns1:sourcePath "expressions/funcs/math.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Amath%3A371> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fmath.ts/371> ;
+    fn:returnType "integer" ;
+    fn:signatureJson "[{\"isVararg\":true,\"type\":\"integer\"}]" ;
+    ns1:name "min" ;
+    ns1:sourceLine 371 ;
+    ns1:sourcePath "expressions/funcs/math.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Amath%3A375> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fmath.ts/375> ;
+    fn:returnType "number" ;
+    fn:signatureJson "[{\"isVararg\":true,\"type\":\"number\"}]" ;
+    ns1:name "min" ;
+    ns1:sourceLine 375 ;
+    ns1:sourcePath "expressions/funcs/math.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Amath%3A380> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fmath.ts/380> ;
+    fn:returnType "number" ;
+    fn:signatureJson "[]" ;
+    ns1:name "maxNumber" ;
+    ns1:sourceLine 380 ;
+    ns1:sourcePath "expressions/funcs/math.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Amath%3A381> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fmath.ts/381> ;
+    fn:returnType "number" ;
+    fn:signatureJson "[]" ;
+    ns1:name "minNumber" ;
+    ns1:sourceLine 381 ;
+    ns1:sourcePath "expressions/funcs/math.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Amath%3A383> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fmath.ts/383> ;
+    fn:returnType "integer" ;
+    fn:signatureJson "[]" ;
+    ns1:name "maxInteger" ;
+    ns1:sourceLine 383 ;
+    ns1:sourcePath "expressions/funcs/math.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Amath%3A384> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fmath.ts/384> ;
+    fn:returnType "integer" ;
+    fn:signatureJson "[]" ;
+    ns1:name "minInteger" ;
+    ns1:sourceLine 384 ;
+    ns1:sourcePath "expressions/funcs/math.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Amath%3A386> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fmath.ts/386> ;
+    fn:returnType "number" ;
+    fn:signatureJson "[{\"type\":\"number\"}]" ;
+    ns1:name "round" ;
+    ns1:sourceLine 386 ;
+    ns1:sourcePath "expressions/funcs/math.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Amath%3A387> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fmath.ts/387> ;
+    fn:returnType "number" ;
+    fn:signatureJson "[{\"type\":\"number\"}]" ;
+    ns1:name "floor" ;
+    ns1:sourceLine 387 ;
+    ns1:sourcePath "expressions/funcs/math.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Amath%3A388> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fmath.ts/388> ;
+    fn:returnType "number" ;
+    fn:signatureJson "[{\"type\":\"number\"}]" ;
+    ns1:name "ceil" ;
+    ns1:sourceLine 388 ;
+    ns1:sourcePath "expressions/funcs/math.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Amath%3A390> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fmath.ts/390> ;
+    fn:returnType "integer" ;
+    fn:signatureJson "[{\"type\":\"integer\"}]" ;
+    ns1:name "signum" ;
+    ns1:sourceLine 390 ;
+    ns1:sourcePath "expressions/funcs/math.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Amath%3A391> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fmath.ts/391> ;
+    fn:returnType "number" ;
+    fn:signatureJson "[{\"type\":\"number\"}]" ;
+    ns1:name "signum" ;
+    ns1:sourceLine 391 ;
+    ns1:sourcePath "expressions/funcs/math.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Amath%3A393> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fmath.ts/393> ;
+    fn:returnType "integer" ;
+    fn:signatureJson "[{\"type\":\"integer\"},{\"type\":\"integer\"}]" ;
+    ns1:name "copySign" ;
+    ns1:sourceLine 393 ;
+    ns1:sourcePath "expressions/funcs/math.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Amath%3A394> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fmath.ts/394> ;
+    fn:returnType "number" ;
+    fn:signatureJson "[{\"type\":\"number\"},{\"type\":\"number\"}]" ;
+    ns1:name "copySign" ;
+    ns1:sourceLine 394 ;
+    ns1:sourcePath "expressions/funcs/math.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Astd%3A339> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fstd.ts/339> ;
+    fn:signatureJson "[{\"type\":\"integer\"}]" ;
+    ns1:name "toString" ;
+    ns1:sourceLine 339 ;
+    ns1:sourcePath "expressions/funcs/std.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Astd%3A340> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fstd.ts/340> ;
+    fn:signatureJson "[{\"type\":\"number\"}]" ;
+    ns1:name "toString" ;
+    ns1:sourceLine 340 ;
+    ns1:sourcePath "expressions/funcs/std.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Astd%3A341> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fstd.ts/341> ;
+    fn:signatureJson "[{\"type\":\"boolean\"}]" ;
+    ns1:name "toString" ;
+    ns1:sourceLine 341 ;
+    ns1:sourcePath "expressions/funcs/std.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Astd%3A342> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fstd.ts/342> ;
+    fn:signatureJson "[{\"type\":\"color\"}]" ;
+    ns1:name "toString" ;
+    ns1:sourceLine 342 ;
+    ns1:sourcePath "expressions/funcs/std.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Astd%3A343> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fstd.ts/343> ;
+    fn:signatureJson "[{\"type\":\"url\"}]" ;
+    ns1:name "toString" ;
+    ns1:sourceLine 343 ;
+    ns1:sourcePath "expressions/funcs/std.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Astd%3A344> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fstd.ts/344> ;
+    fn:signatureJson "[{\"type\":\"string\"}]" ;
+    ns1:name "toString" ;
+    ns1:sourceLine 344 ;
+    ns1:sourcePath "expressions/funcs/std.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Astd%3A345> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fstd.ts/345> ;
+    fn:signatureJson "[{\"type\":\"array\"}]" ;
+    ns1:name "toString" ;
+    ns1:sourceLine 345 ;
+    ns1:sourcePath "expressions/funcs/std.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Astd%3A346> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fstd.ts/346> ;
+    fn:signatureJson "[{\"type\":\"dict\"}]" ;
+    ns1:name "toString" ;
+    ns1:sourceLine 346 ;
+    ns1:sourcePath "expressions/funcs/std.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Astd%3A348> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fstd.ts/348> ;
+    fn:signatureJson "[{\"type\":\"integer\"}]" ;
+    ns1:name "toNumber" ;
+    ns1:sourceLine 348 ;
+    ns1:sourcePath "expressions/funcs/std.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Astd%3A349> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fstd.ts/349> ;
+    fn:signatureJson "[{\"type\":\"string\"}]" ;
+    ns1:name "toNumber" ;
+    ns1:sourceLine 349 ;
+    ns1:sourcePath "expressions/funcs/std.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Astd%3A351> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fstd.ts/351> ;
+    fn:signatureJson "[{\"type\":\"number\"}]" ;
+    ns1:name "toInteger" ;
+    ns1:sourceLine 351 ;
+    ns1:sourcePath "expressions/funcs/std.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Astd%3A352> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fstd.ts/352> ;
+    fn:signatureJson "[{\"type\":\"string\"}]" ;
+    ns1:name "toInteger" ;
+    ns1:sourceLine 352 ;
+    ns1:sourcePath "expressions/funcs/std.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Astd%3A353> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fstd.ts/353> ;
+    fn:signatureJson "[{\"type\":\"boolean\"}]" ;
+    ns1:name "toInteger" ;
+    ns1:sourceLine 353 ;
+    ns1:sourcePath "expressions/funcs/std.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Astd%3A355> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fstd.ts/355> ;
+    fn:signatureJson "[{\"type\":\"integer\"}]" ;
+    ns1:name "toBoolean" ;
+    ns1:sourceLine 355 ;
+    ns1:sourcePath "expressions/funcs/std.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Astd%3A356> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fstd.ts/356> ;
+    fn:signatureJson "[{\"type\":\"string\"}]" ;
+    ns1:name "toBoolean" ;
+    ns1:sourceLine 356 ;
+    ns1:sourcePath "expressions/funcs/std.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Astd%3A358> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fstd.ts/358> ;
+    fn:signatureJson "[{\"type\":\"string\"}]" ;
+    ns1:name "toColor" ;
+    ns1:sourceLine 358 ;
+    ns1:sourcePath "expressions/funcs/std.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Astd%3A360> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fstd.ts/360> ;
+    fn:signatureJson "[{\"type\":\"string\"}]" ;
+    ns1:name "toUrl" ;
+    ns1:sourceLine 360 ;
+    ns1:sourcePath "expressions/funcs/std.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Astd%3A362> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fstd.ts/362> ;
+    fn:signatureJson "[{\"type\":\"string\"}]" ;
+    ns1:name "encodeUri" ;
+    ns1:sourceLine 362 ;
+    ns1:sourcePath "expressions/funcs/std.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Astd%3A363> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fstd.ts/363> ;
+    fn:signatureJson "[{\"type\":\"string\"}]" ;
+    ns1:name "decodeUri" ;
+    ns1:sourceLine 363 ;
+    ns1:sourcePath "expressions/funcs/std.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Astd%3A365> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fstd.ts/365> ;
+    fn:signatureJson "[{\"type\":\"string\"},{\"type\":\"integer\"}]" ;
+    ns1:name "getIntegerValue" ;
+    ns1:sourceLine 365 ;
+    ns1:sourcePath "expressions/funcs/std.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Astd%3A366> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fstd.ts/366> ;
+    fn:signatureJson "[{\"type\":\"string\"},{\"type\":\"number\"}]" ;
+    ns1:name "getNumberValue" ;
+    ns1:sourceLine 366 ;
+    ns1:sourcePath "expressions/funcs/std.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Astd%3A367> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fstd.ts/367> ;
+    fn:signatureJson "[{\"type\":\"string\"},{\"type\":\"boolean\"}]" ;
+    ns1:name "getBooleanValue" ;
+    ns1:sourceLine 367 ;
+    ns1:sourcePath "expressions/funcs/std.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Astd%3A368> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fstd.ts/368> ;
+    fn:signatureJson "[{\"type\":\"string\"},{\"type\":\"string\"}]" ;
+    ns1:name "getStringValue" ;
+    ns1:sourceLine 368 ;
+    ns1:sourcePath "expressions/funcs/std.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Astd%3A369> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fstd.ts/369> ;
+    fn:signatureJson "[{\"type\":\"string\"},{\"type\":\"color\"}]" ;
+    ns1:name "getColorValue" ;
+    ns1:sourceLine 369 ;
+    ns1:sourcePath "expressions/funcs/std.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Astd%3A370> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fstd.ts/370> ;
+    fn:signatureJson "[{\"type\":\"string\"},{\"type\":\"string\"}]" ;
+    ns1:name "getColorValue" ;
+    ns1:sourceLine 370 ;
+    ns1:sourcePath "expressions/funcs/std.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Astd%3A371> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fstd.ts/371> ;
+    fn:signatureJson "[{\"type\":\"string\"},{\"type\":\"url\"}]" ;
+    ns1:name "getUrlValue" ;
+    ns1:sourceLine 371 ;
+    ns1:sourcePath "expressions/funcs/std.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Astd%3A372> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fstd.ts/372> ;
+    fn:signatureJson "[{\"type\":\"string\"},{\"type\":\"string\"}]" ;
+    ns1:name "getUrlValue" ;
+    ns1:sourceLine 372 ;
+    ns1:sourcePath "expressions/funcs/std.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Astd%3A383> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fstd.ts/383> ;
+    fn:signatureJson "[{\"type\":\"integer\"},{\"type\":\"string\"}]" ;
+    ns1:name "decimalFormat" ;
+    ns1:sourceLine 383 ;
+    ns1:sourcePath "expressions/funcs/std.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Astd%3A384> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fstd.ts/384> ;
+    fn:signatureJson "[{\"type\":\"number\"},{\"type\":\"string\"}]" ;
+    ns1:name "decimalFormat" ;
+    ns1:sourceLine 384 ;
+    ns1:sourcePath "expressions/funcs/std.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Astd%3A385> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fstd.ts/385> ;
+    fn:signatureJson "[{\"type\":\"integer\"},{\"type\":\"string\"},{\"type\":\"string\"}]" ;
+    ns1:name "decimalFormat" ;
+    ns1:sourceLine 385 ;
+    ns1:sourcePath "expressions/funcs/std.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Astd%3A386> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fstd.ts/386> ;
+    fn:signatureJson "[{\"type\":\"number\"},{\"type\":\"string\"},{\"type\":\"string\"}]" ;
+    ns1:name "decimalFormat" ;
+    ns1:sourceLine 386 ;
+    ns1:sourcePath "expressions/funcs/std.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Astored%3A67> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fstored.ts/67> ;
+    fn:signatureJson "[{\"type\":\"string\"},{\"type\":\"integer\"}]" ;
+    ns1:name "getStoredIntegerValue" ;
+    ns1:sourceLine 67 ;
+    ns1:sourcePath "expressions/funcs/stored.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Astored%3A68> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fstored.ts/68> ;
+    fn:signatureJson "[{\"type\":\"string\"},{\"type\":\"string\"},{\"type\":\"integer\"}]" ;
+    ns1:name "getStoredIntegerValue" ;
+    ns1:sourceLine 68 ;
+    ns1:sourcePath "expressions/funcs/stored.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Astored%3A69> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fstored.ts/69> ;
+    fn:signatureJson "[{\"type\":\"string\"},{\"type\":\"number\"}]" ;
+    ns1:name "getStoredNumberValue" ;
+    ns1:sourceLine 69 ;
+    ns1:sourcePath "expressions/funcs/stored.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Astored%3A70> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fstored.ts/70> ;
+    fn:signatureJson "[{\"type\":\"string\"},{\"type\":\"string\"},{\"type\":\"number\"}]" ;
+    ns1:name "getStoredNumberValue" ;
+    ns1:sourceLine 70 ;
+    ns1:sourcePath "expressions/funcs/stored.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Astored%3A71> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fstored.ts/71> ;
+    fn:signatureJson "[{\"type\":\"string\"},{\"type\":\"string\"}]" ;
+    ns1:name "getStoredStringValue" ;
+    ns1:sourceLine 71 ;
+    ns1:sourcePath "expressions/funcs/stored.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Astored%3A72> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fstored.ts/72> ;
+    fn:signatureJson "[{\"type\":\"string\"},{\"type\":\"string\"},{\"type\":\"string\"}]" ;
+    ns1:name "getStoredStringValue" ;
+    ns1:sourceLine 72 ;
+    ns1:sourcePath "expressions/funcs/stored.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Astored%3A73> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fstored.ts/73> ;
+    fn:signatureJson "[{\"type\":\"string\"},{\"type\":\"url\"}]" ;
+    ns1:name "getStoredUrlValue" ;
+    ns1:sourceLine 73 ;
+    ns1:sourcePath "expressions/funcs/stored.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Astored%3A74> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fstored.ts/74> ;
+    fn:signatureJson "[{\"type\":\"string\"},{\"type\":\"string\"},{\"type\":\"url\"}]" ;
+    ns1:name "getStoredUrlValue" ;
+    ns1:sourceLine 74 ;
+    ns1:sourcePath "expressions/funcs/stored.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Astored%3A75> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fstored.ts/75> ;
+    fn:signatureJson "[{\"type\":\"string\"},{\"type\":\"string\"}]" ;
+    ns1:name "getStoredUrlValue" ;
+    ns1:sourceLine 75 ;
+    ns1:sourcePath "expressions/funcs/stored.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Astored%3A76> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fstored.ts/76> ;
+    fn:signatureJson "[{\"type\":\"string\"},{\"type\":\"string\"},{\"type\":\"string\"}]" ;
+    ns1:name "getStoredUrlValue" ;
+    ns1:sourceLine 76 ;
+    ns1:sourcePath "expressions/funcs/stored.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Astored%3A77> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fstored.ts/77> ;
+    fn:signatureJson "[{\"type\":\"string\"},{\"type\":\"color\"}]" ;
+    ns1:name "getStoredColorValue" ;
+    ns1:sourceLine 77 ;
+    ns1:sourcePath "expressions/funcs/stored.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Astored%3A78> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fstored.ts/78> ;
+    fn:signatureJson "[{\"type\":\"string\"},{\"type\":\"string\"},{\"type\":\"color\"}]" ;
+    ns1:name "getStoredColorValue" ;
+    ns1:sourceLine 78 ;
+    ns1:sourcePath "expressions/funcs/stored.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Astored%3A79> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fstored.ts/79> ;
+    fn:signatureJson "[{\"type\":\"string\"},{\"type\":\"string\"}]" ;
+    ns1:name "getStoredColorValue" ;
+    ns1:sourceLine 79 ;
+    ns1:sourcePath "expressions/funcs/stored.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Astored%3A80> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fstored.ts/80> ;
+    fn:signatureJson "[{\"type\":\"string\"},{\"type\":\"string\"},{\"type\":\"string\"}]" ;
+    ns1:name "getStoredColorValue" ;
+    ns1:sourceLine 80 ;
+    ns1:sourcePath "expressions/funcs/stored.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Astored%3A81> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fstored.ts/81> ;
+    fn:signatureJson "[{\"type\":\"string\"},{\"type\":\"boolean\"}]" ;
+    ns1:name "getStoredBooleanValue" ;
+    ns1:sourceLine 81 ;
+    ns1:sourcePath "expressions/funcs/stored.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Astored%3A82> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fstored.ts/82> ;
+    fn:signatureJson "[{\"type\":\"string\"},{\"type\":\"string\"},{\"type\":\"boolean\"}]" ;
+    ns1:name "getStoredBooleanValue" ;
+    ns1:sourceLine 82 ;
+    ns1:sourcePath "expressions/funcs/stored.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Astored%3A83> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fstored.ts/83> ;
+    fn:signatureJson "[{\"type\":\"string\"}]" ;
+    ns1:name "getStoredArrayValue" ;
+    ns1:sourceLine 83 ;
+    ns1:sourcePath "expressions/funcs/stored.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Astored%3A84> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fstored.ts/84> ;
+    fn:signatureJson "[{\"type\":\"string\"},{\"type\":\"string\"}]" ;
+    ns1:name "getStoredArrayValue" ;
+    ns1:sourceLine 84 ;
+    ns1:sourcePath "expressions/funcs/stored.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Astored%3A85> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fstored.ts/85> ;
+    fn:signatureJson "[{\"type\":\"string\"}]" ;
+    ns1:name "getStoredDictValue" ;
+    ns1:sourceLine 85 ;
+    ns1:sourcePath "expressions/funcs/stored.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Astored%3A86> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fstored.ts/86> ;
+    fn:signatureJson "[{\"type\":\"string\"},{\"type\":\"string\"}]" ;
+    ns1:name "getStoredDictValue" ;
+    ns1:sourceLine 86 ;
+    ns1:sourcePath "expressions/funcs/stored.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Astrings%3A183> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fstrings.ts/183> ;
+    fn:returnType "integer" ;
+    fn:signatureJson "[{\"type\":\"string\"}]" ;
+    ns1:name "len" ;
+    ns1:sourceLine 183 ;
+    ns1:sourcePath "expressions/funcs/strings.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Astrings%3A184> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fstrings.ts/184> ;
+    fn:returnType "boolean" ;
+    fn:signatureJson "[{\"type\":\"string\"},{\"type\":\"string\"}]" ;
+    ns1:name "contains" ;
+    ns1:sourceLine 184 ;
+    ns1:sourcePath "expressions/funcs/strings.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Astrings%3A185> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fstrings.ts/185> ;
+    fn:returnType "string" ;
+    fn:signatureJson "[{\"type\":\"string\"},{\"type\":\"integer\"},{\"type\":\"integer\"}]" ;
+    ns1:name "substring" ;
+    ns1:sourceLine 185 ;
+    ns1:sourcePath "expressions/funcs/strings.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Astrings%3A186> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fstrings.ts/186> ;
+    fn:returnType "string" ;
+    fn:signatureJson "[{\"type\":\"string\"},{\"type\":\"string\"},{\"type\":\"string\"}]" ;
+    ns1:name "replaceAll" ;
+    ns1:sourceLine 186 ;
+    ns1:sourcePath "expressions/funcs/strings.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Astrings%3A187> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fstrings.ts/187> ;
+    fn:returnType "integer" ;
+    fn:signatureJson "[{\"type\":\"string\"},{\"type\":\"string\"}]" ;
+    ns1:name "index" ;
+    ns1:sourceLine 187 ;
+    ns1:sourcePath "expressions/funcs/strings.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Astrings%3A188> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fstrings.ts/188> ;
+    fn:returnType "integer" ;
+    fn:signatureJson "[{\"type\":\"string\"},{\"type\":\"string\"}]" ;
+    ns1:name "lastIndex" ;
+    ns1:sourceLine 188 ;
+    ns1:sourcePath "expressions/funcs/strings.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Astrings%3A189> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fstrings.ts/189> ;
+    fn:returnType "string" ;
+    fn:signatureJson "[{\"type\":\"string\"}]" ;
+    ns1:name "trim" ;
+    ns1:sourceLine 189 ;
+    ns1:sourcePath "expressions/funcs/strings.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Astrings%3A190> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fstrings.ts/190> ;
+    fn:returnType "string" ;
+    fn:signatureJson "[{\"type\":\"string\"}]" ;
+    ns1:name "trimLeft" ;
+    ns1:sourceLine 190 ;
+    ns1:sourcePath "expressions/funcs/strings.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Astrings%3A191> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fstrings.ts/191> ;
+    fn:returnType "string" ;
+    fn:signatureJson "[{\"type\":\"string\"}]" ;
+    ns1:name "trimRight" ;
+    ns1:sourceLine 191 ;
+    ns1:sourcePath "expressions/funcs/strings.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Astrings%3A192> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fstrings.ts/192> ;
+    fn:returnType "string" ;
+    fn:signatureJson "[{\"type\":\"string\"}]" ;
+    ns1:name "toUpperCase" ;
+    ns1:sourceLine 192 ;
+    ns1:sourcePath "expressions/funcs/strings.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Astrings%3A193> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fstrings.ts/193> ;
+    fn:returnType "string" ;
+    fn:signatureJson "[{\"type\":\"string\"}]" ;
+    ns1:name "toLowerCase" ;
+    ns1:sourceLine 193 ;
+    ns1:sourcePath "expressions/funcs/strings.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Astrings%3A194> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fstrings.ts/194> ;
+    fn:returnType "string" ;
+    fn:signatureJson "[{\"type\":\"string\"},{\"type\":\"integer\"},{\"type\":\"string\"}]" ;
+    ns1:name "padStart" ;
+    ns1:sourceLine 194 ;
+    ns1:sourcePath "expressions/funcs/strings.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Astrings%3A195> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fstrings.ts/195> ;
+    fn:returnType "string" ;
+    fn:signatureJson "[{\"type\":\"integer\"},{\"type\":\"integer\"},{\"type\":\"string\"}]" ;
+    ns1:name "padStart" ;
+    ns1:sourceLine 195 ;
+    ns1:sourcePath "expressions/funcs/strings.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Astrings%3A196> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fstrings.ts/196> ;
+    fn:returnType "string" ;
+    fn:signatureJson "[{\"type\":\"string\"},{\"type\":\"integer\"},{\"type\":\"string\"}]" ;
+    ns1:name "padEnd" ;
+    ns1:sourceLine 196 ;
+    ns1:sourcePath "expressions/funcs/strings.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Astrings%3A197> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fstrings.ts/197> ;
+    fn:returnType "string" ;
+    fn:signatureJson "[{\"type\":\"integer\"},{\"type\":\"integer\"},{\"type\":\"string\"}]" ;
+    ns1:name "padEnd" ;
+    ns1:sourceLine 197 ;
+    ns1:sourcePath "expressions/funcs/strings.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Astrings%3A198> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fstrings.ts/198> ;
+    fn:returnType "boolean" ;
+    fn:signatureJson "[{\"type\":\"string\"},{\"type\":\"string\"}]" ;
+    ns1:name "testRegex" ;
+    ns1:sourceLine 198 ;
+    ns1:sourcePath "expressions/funcs/strings.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Astrings%3A199> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fstrings.ts/199> ;
+    fn:returnType "string" ;
+    fn:signatureJson "[{\"type\":\"string\"}]" ;
+    ns1:name "encodeRegex" ;
+    ns1:sourceLine 199 ;
+    ns1:sourcePath "expressions/funcs/strings.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Atrigonometry%3A100> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Ftrigonometry.ts/100> ;
+    fn:signatureJson "[{\"type\":\"number\"}]" ;
+    ns1:name "sin" ;
+    ns1:sourceLine 100 ;
+    ns1:sourcePath "expressions/funcs/trigonometry.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Atrigonometry%3A101> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Ftrigonometry.ts/101> ;
+    fn:signatureJson "[{\"type\":\"number\"}]" ;
+    ns1:name "cos" ;
+    ns1:sourceLine 101 ;
+    ns1:sourcePath "expressions/funcs/trigonometry.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Atrigonometry%3A102> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Ftrigonometry.ts/102> ;
+    fn:signatureJson "[{\"type\":\"number\"}]" ;
+    ns1:name "tan" ;
+    ns1:sourceLine 102 ;
+    ns1:sourcePath "expressions/funcs/trigonometry.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Atrigonometry%3A103> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Ftrigonometry.ts/103> ;
+    fn:signatureJson "[{\"type\":\"number\"}]" ;
+    ns1:name "cot" ;
+    ns1:sourceLine 103 ;
+    ns1:sourcePath "expressions/funcs/trigonometry.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Atrigonometry%3A104> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Ftrigonometry.ts/104> ;
+    fn:signatureJson "[{\"type\":\"number\"}]" ;
+    ns1:name "atan" ;
+    ns1:sourceLine 104 ;
+    ns1:sourcePath "expressions/funcs/trigonometry.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Atrigonometry%3A105> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Ftrigonometry.ts/105> ;
+    fn:signatureJson "[{\"type\":\"number\"},{\"type\":\"number\"}]" ;
+    ns1:name "atan2" ;
+    ns1:sourceLine 105 ;
+    ns1:sourcePath "expressions/funcs/trigonometry.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Atrigonometry%3A106> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Ftrigonometry.ts/106> ;
+    fn:signatureJson "[{\"type\":\"number\"}]" ;
+    ns1:name "asin" ;
+    ns1:sourceLine 106 ;
+    ns1:sourcePath "expressions/funcs/trigonometry.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Atrigonometry%3A107> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Ftrigonometry.ts/107> ;
+    fn:signatureJson "[{\"type\":\"number\"}]" ;
+    ns1:name "acos" ;
+    ns1:sourceLine 107 ;
+    ns1:sourcePath "expressions/funcs/trigonometry.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Atrigonometry%3A97> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Ftrigonometry.ts/97> ;
+    fn:signatureJson "[]" ;
+    ns1:name "pi" ;
+    ns1:sourceLine 97 ;
+    ns1:sourcePath "expressions/funcs/trigonometry.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Atrigonometry%3A98> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Ftrigonometry.ts/98> ;
+    fn:signatureJson "[{\"type\":\"number\"}]" ;
+    ns1:name "toRadians" ;
+    ns1:sourceLine 98 ;
+    ns1:sourcePath "expressions/funcs/trigonometry.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Atrigonometry%3A99> a ns1:FunctionDefinition ;
+    fn:fromRegistration <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Ftrigonometry.ts/99> ;
+    fn:signatureJson "[{\"type\":\"number\"}]" ;
+    ns1:name "toDegrees" ;
+    ns1:sourceLine 99 ;
+    ns1:sourcePath "expressions/funcs/trigonometry.ts" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+

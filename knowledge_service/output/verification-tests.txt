@@ -1,0 +1,36 @@
+test_context_and_levels_participate_in_hash (test_service.ApplicationTests.test_context_and_levels_participate_in_hash) ... ok
+test_document_failure_is_report_not_contract_error (test_service.ApplicationTests.test_document_failure_is_report_not_contract_error) ... ok
+test_historical_report_available_after_source_change (test_service.ApplicationTests.test_historical_report_available_after_source_change) ... ok
+test_package_change_during_validation_does_not_persist (test_service.ApplicationTests.test_package_change_during_validation_does_not_persist) ... ok
+test_repeated_request_has_same_hash_and_distinct_reports (test_service.ApplicationTests.test_repeated_request_has_same_hash_and_distinct_reports) ... ok
+test_report_is_not_overwritten (test_service.ApplicationTests.test_report_is_not_overwritten) ... ok
+test_report_survives_repository_restart (test_service.ApplicationTests.test_report_survives_repository_restart) ... ok
+test_routes (test_service.ApplicationTests.test_routes) ... ok
+test_semantics_stays_incomplete (test_service.ApplicationTests.test_semantics_stays_incomplete) ... ok
+test_structural_failure_survives_unsupported_semantics (test_service.ApplicationTests.test_structural_failure_survives_unsupported_semantics) ... ok
+test_structural_pass (test_service.ApplicationTests.test_structural_pass) ... ok
+test_template_error_points_to_original_field (test_service.ApplicationTests.test_template_error_points_to_original_field) ... ok
+test_timeout_and_crash_do_not_persist_report (test_service.ApplicationTests.test_timeout_and_crash_do_not_persist_report) ... ok
+test_unknown_component_stays_incomplete (test_service.ApplicationTests.test_unknown_component_stays_incomplete) ... ok
+test_unknown_release_and_draft (test_service.ApplicationTests.test_unknown_release_and_draft) ... ok
+test_unsupported_context_scope_is_not_contract_rejection (test_service.ApplicationTests.test_unsupported_context_scope_is_not_contract_rejection) ... ok
+test_write_failure_does_not_return_success (test_service.ApplicationTests.test_write_failure_does_not_return_success) ... ok
+test_contract_violations_are_422 (test_service.ContractTests.test_contract_violations_are_422) ... ok
+test_invalid_json_is_400 (test_service.ContractTests.test_invalid_json_is_400) ... ok
+test_unicode_and_nested_payload_preserved (test_service.ContractTests.test_unicode_and_nested_payload_preserved) ... ok
+test_unsupported_schema_keyword_fails_audit (test_service.ContractTests.test_unsupported_schema_keyword_fails_audit) ... ok
+test_http_invalid_json_and_contract (test_service.HttpTests.test_http_invalid_json_and_contract) ... ok
+test_http_limit_and_transfer_encoding (test_service.HttpTests.test_http_limit_and_transfer_encoding) ... ok
+test_http_post_get_with_real_validator (test_service.HttpTests.test_http_post_get_with_real_validator) ... ok
+test_http_timeout_is_504 (test_service.HttpTests.test_http_timeout_is_504) ... ok
+test_deadline_terminates_worker (test_service.ProcessTests.test_deadline_terminates_worker) ... ok
+test_real_spawned_validator (test_service.ProcessTests.test_real_spawned_validator) ... ok
+test_worker_exit_is_unavailable (test_service.ProcessTests.test_worker_exit_is_unavailable) ... ok
+test_manifest_deterministic (test_service.ReleaseTests.test_manifest_deterministic) ... ok
+test_modified_package_refused (test_service.ReleaseTests.test_modified_package_refused) ... ok
+test_runtime_and_identifier_checked (test_service.ReleaseTests.test_runtime_and_identifier_checked) ... ok
+
+----------------------------------------------------------------------
+Ran 31 tests in 4.167s
+
+OK

@@ -1,0 +1,371 @@
+{
+  "revision": "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7",
+  "document_kind": "envelope",
+  "requested_levels": [
+    "structure",
+    "semantics"
+  ],
+  "executed_levels": [
+    "template_expansion",
+    "structure",
+    "variable_bindings",
+    "expression_types"
+  ],
+  "variable_analysis": {
+    "context_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+    "profile": "web-static-bindings-v1",
+    "errors": [],
+    "skipped": [],
+    "scopes": [
+      {
+        "scope_id": "global",
+        "owner_pointer": null,
+        "parent_id": null,
+        "declarations": []
+      },
+      {
+        "scope_id": "local:/card",
+        "owner_pointer": "/card",
+        "parent_id": "global",
+        "declarations": [
+          {
+            "name": "caption",
+            "type": "string",
+            "value_type": null,
+            "pointer": "/card/variables/0",
+            "scope_id": "local:/card"
+          },
+          {
+            "name": "opacity",
+            "type": "number",
+            "value_type": null,
+            "pointer": "/card/variables/1",
+            "scope_id": "local:/card"
+          }
+        ]
+      },
+      {
+        "scope_id": "local:/card/states/0/div",
+        "owner_pointer": "/card/states/0/div",
+        "parent_id": "local:/card",
+        "declarations": []
+      }
+    ],
+    "bindings": []
+  },
+  "expression_analysis": {
+    "profile": "web-static-expression-types-v1",
+    "revision": "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7",
+    "context_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+    "expressions": [
+      {
+        "instance_pointer": "/card/states/0/div/alpha",
+        "source": "@{opacity / 2}",
+        "schema_locations": [
+          {
+            "file": "div-base.json",
+            "pointer": "/properties/alpha"
+          }
+        ],
+        "expected_schema_types": [
+          "number"
+        ],
+        "scope_id": "local:/card/states/0/div",
+        "dependencies": [
+          {
+            "name": "opacity",
+            "status": "resolved",
+            "declaration": {
+              "name": "opacity",
+              "type": "number",
+              "value_type": null,
+              "pointer": "/card/variables/1",
+              "scope_id": "local:/card"
+            }
+          }
+        ],
+        "calls": [],
+        "inferred_type": "number",
+        "type_status": "inferred",
+        "schema_type_relation": "compatible",
+        "not_checked": [
+          "runtime_values",
+          "value_constraints",
+          "sdk_equivalence"
+        ],
+        "ast": {
+          "kind": "binary",
+          "operator": "/",
+          "left": {
+            "kind": "variable",
+            "name": "opacity"
+          },
+          "right": {
+            "kind": "literal",
+            "lexical": "2"
+          }
+        },
+        "function_names": [],
+        "conflicts": [],
+        "unknown": [],
+        "origin": {
+          "source_pointer": "/templates/label/alpha",
+          "parameter_pointers": []
+        }
+      },
+      {
+        "instance_pointer": "/card/states/0/div/text",
+        "source": "@{caption + '!'}",
+        "schema_locations": [
+          {
+            "file": "div-text.json",
+            "pointer": "/allOf/3/properties/text"
+          }
+        ],
+        "expected_schema_types": [
+          "string"
+        ],
+        "scope_id": "local:/card/states/0/div",
+        "dependencies": [
+          {
+            "name": "caption",
+            "status": "resolved",
+            "declaration": {
+              "name": "caption",
+              "type": "string",
+              "value_type": null,
+              "pointer": "/card/variables/0",
+              "scope_id": "local:/card"
+            }
+          }
+        ],
+        "calls": [],
+        "inferred_type": "string",
+        "type_status": "inferred",
+        "schema_type_relation": "compatible",
+        "not_checked": [
+          "runtime_values",
+          "value_constraints",
+          "sdk_equivalence"
+        ],
+        "ast": {
+          "kind": "binary",
+          "operator": "+",
+          "left": {
+            "kind": "variable",
+            "name": "caption"
+          },
+          "right": {
+            "kind": "literal",
+            "lexical": "'!'"
+          }
+        },
+        "function_names": [],
+        "conflicts": [],
+        "unknown": [],
+        "origin": {
+          "source_pointer": "/templates/label/text",
+          "parameter_pointers": []
+        }
+      }
+    ],
+    "excluded_fields": [],
+    "errors": [],
+    "skipped": [
+      {
+        "code": "EXPRESSION_RUNTIME_NOT_CHECKED",
+        "instance_pointer": "/card/states/0/div/alpha",
+        "schema_file": "",
+        "schema_pointer": "",
+        "message": "Тип выведен условно; значения и ограничения не вычислены",
+        "source_pointer": "/templates/label/alpha",
+        "source_mapping_kind": "exact"
+      },
+      {
+        "code": "EXPRESSION_RUNTIME_NOT_CHECKED",
+        "instance_pointer": "/card/states/0/div/text",
+        "schema_file": "",
+        "schema_pointer": "",
+        "message": "Тип выведен условно; значения и ограничения не вычислены",
+        "source_pointer": "/templates/label/text",
+        "source_mapping_kind": "exact"
+      }
+    ]
+  },
+  "input_sha256": "a9af5c63cd77f5dc616d9111b130ba86d444978ff388366290bcfb97dd0f0004",
+  "status": "incomplete",
+  "complete": false,
+  "errors": [],
+  "skipped": [
+    {
+      "code": "EXPRESSION_NOT_EVALUATED",
+      "instance_pointer": "/card/states/0/div/alpha",
+      "schema_file": "div-base.json",
+      "schema_pointer": "/properties/alpha",
+      "message": "Значение выражения и его тип не вычислены",
+      "source_pointer": "/templates/label/alpha",
+      "source_mapping_kind": "exact"
+    },
+    {
+      "code": "EXPRESSION_NOT_EVALUATED",
+      "instance_pointer": "/card/states/0/div/text",
+      "schema_file": "div-text.json",
+      "schema_pointer": "/allOf/3/properties/text",
+      "message": "Значение выражения и его тип не вычислены",
+      "source_pointer": "/templates/label/text",
+      "source_mapping_kind": "exact"
+    },
+    {
+      "code": "EXPRESSION_RUNTIME_NOT_CHECKED",
+      "instance_pointer": "/card/states/0/div/alpha",
+      "schema_file": "",
+      "schema_pointer": "",
+      "message": "Тип выведен условно; значения и ограничения не вычислены",
+      "source_pointer": "/templates/label/alpha",
+      "source_mapping_kind": "exact"
+    },
+    {
+      "code": "EXPRESSION_RUNTIME_NOT_CHECKED",
+      "instance_pointer": "/card/states/0/div/text",
+      "schema_file": "",
+      "schema_pointer": "",
+      "message": "Тип выведен условно; значения и ограничения не вычислены",
+      "source_pointer": "/templates/label/text",
+      "source_mapping_kind": "exact"
+    },
+    {
+      "code": "SEMANTIC_CHECKS_PENDING",
+      "instance_pointer": "",
+      "schema_file": "",
+      "schema_pointer": "",
+      "message": "Проверены привязки input/select и поднабор типов выражений; значения, функции, прочие привязки, платформы и SDK не проверены",
+      "source_pointer": "",
+      "source_mapping_kind": "exact"
+    }
+  ],
+  "validated_input_sha256": "4e5634751108a1cda0d4b011f3d3ebcf68567d8bd00f6ad327839689406422d9",
+  "diagnostic_document": "expanded",
+  "template_expansion": {
+    "profile": "web-static-component-templates-v1",
+    "revision": "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7",
+    "status": "expanded",
+    "complete": true,
+    "errors": [],
+    "skipped": [],
+    "steps": [
+      {
+        "component_pointer": "/card/states/0/div",
+        "template_name": "label",
+        "template_pointer": "/templates/label",
+        "usage_pointer": "/card/states/0/div"
+      }
+    ],
+    "expanded_document": {
+      "card": {
+        "log_id": "expression_template",
+        "variables": [
+          {
+            "name": "caption",
+            "type": "string",
+            "value": "Комментарий"
+          },
+          {
+            "name": "opacity",
+            "type": "number",
+            "value": 1
+          }
+        ],
+        "states": [
+          {
+            "state_id": 0,
+            "div": {
+              "type": "text",
+              "text": "@{caption + '!'}",
+              "alpha": "@{opacity / 2}"
+            }
+          }
+        ]
+      }
+    },
+    "provenance": {
+      "": {
+        "source_pointer": "",
+        "parameter_pointers": []
+      },
+      "/card": {
+        "source_pointer": "/card",
+        "parameter_pointers": []
+      },
+      "/card/log_id": {
+        "source_pointer": "/card/log_id",
+        "parameter_pointers": []
+      },
+      "/card/variables": {
+        "source_pointer": "/card/variables",
+        "parameter_pointers": []
+      },
+      "/card/variables/0": {
+        "source_pointer": "/card/variables/0",
+        "parameter_pointers": []
+      },
+      "/card/variables/0/name": {
+        "source_pointer": "/card/variables/0/name",
+        "parameter_pointers": []
+      },
+      "/card/variables/0/type": {
+        "source_pointer": "/card/variables/0/type",
+        "parameter_pointers": []
+      },
+      "/card/variables/0/value": {
+        "source_pointer": "/card/variables/0/value",
+        "parameter_pointers": []
+      },
+      "/card/variables/1": {
+        "source_pointer": "/card/variables/1",
+        "parameter_pointers": []
+      },
+      "/card/variables/1/name": {
+        "source_pointer": "/card/variables/1/name",
+        "parameter_pointers": []
+      },
+      "/card/variables/1/type": {
+        "source_pointer": "/card/variables/1/type",
+        "parameter_pointers": []
+      },
+      "/card/variables/1/value": {
+        "source_pointer": "/card/variables/1/value",
+        "parameter_pointers": []
+      },
+      "/card/states": {
+        "source_pointer": "/card/states",
+        "parameter_pointers": []
+      },
+      "/card/states/0": {
+        "source_pointer": "/card/states/0",
+        "parameter_pointers": []
+      },
+      "/card/states/0/state_id": {
+        "source_pointer": "/card/states/0/state_id",
+        "parameter_pointers": []
+      },
+      "/card/states/0/div": {
+        "source_pointer": "/templates/label",
+        "parameter_pointers": []
+      },
+      "/card/states/0/div/type": {
+        "source_pointer": "/templates/label/type",
+        "parameter_pointers": []
+      },
+      "/card/states/0/div/text": {
+        "source_pointer": "/templates/label/text",
+        "parameter_pointers": []
+      },
+      "/card/states/0/div/alpha": {
+        "source_pointer": "/templates/label/alpha",
+        "parameter_pointers": []
+      }
+    },
+    "input_sha256": "a9af5c63cd77f5dc616d9111b130ba86d444978ff388366290bcfb97dd0f0004",
+    "expanded_sha256": "4e5634751108a1cda0d4b011f3d3ebcf68567d8bd00f6ad327839689406422d9"
+  }
+}

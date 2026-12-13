@@ -1,0 +1,7 @@
+PREFIX dk: <https://example.org/divkit-schema#>
+PREFIX ui: <https://example.org/divkit-ui#>
+SELECT ?component ?field ?source ?pointer WHERE {
+  ?definition a dk:ComponentDefinition ; ui:divkitType ?component ; dk:requiredProperty ?property .
+  ?property dk:jsonName ?field ; dk:sourceFile ?source ; dk:sourcePointer ?pointer .
+}
+ORDER BY ?component ?field ?source ?pointer

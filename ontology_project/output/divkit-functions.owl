@@ -1,0 +1,2107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:fn="https://example.org/divkit-function-analysis#"
+   xmlns:ns1="https://example.org/divkit-semantics#"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Adict%3A187">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>getOptArrayFromDict</ns1:name>
+    <fn:signatureJson>[{"type":"dict"},{"isVararg":true,"type":"string"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/dict.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">187</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fdict.ts/187"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Astd%3A348">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>toNumber</ns1:name>
+    <fn:signatureJson>[{"type":"integer"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/std.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">348</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fstd.ts/348"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Amath%3A350">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>sum</ns1:name>
+    <fn:signatureJson>[{"isVararg":true,"type":"integer"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/math.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">350</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fmath.ts/350"/>
+    <fn:returnType>integer</fn:returnType>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Adict%3A177">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>getDictOptUrl</ns1:name>
+    <fn:signatureJson>[{"type":"string"},{"type":"dict"},{"isVararg":true,"type":"string"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/dict.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">177</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fdict.ts/177"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Aarray%3A382">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>getOptUrlFromArray</ns1:name>
+    <fn:signatureJson>[{"type":"array"},{"type":"integer"},{"type":"string"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/array.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">382</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Farray.ts/382"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Acolors%3A122">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>getColorGreen</ns1:name>
+    <fn:signatureJson>[{"type":"string"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/colors.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">122</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fcolors.ts/122"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Adict%3A165">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>getDictOptInteger</ns1:name>
+    <fn:signatureJson>[{"type":"integer"},{"type":"dict"},{"isVararg":true,"type":"string"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/dict.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">165</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fdict.ts/165"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Astd%3A345">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>toString</ns1:name>
+    <fn:signatureJson>[{"type":"array"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/std.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">345</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fstd.ts/345"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Astrings%3A186">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>replaceAll</ns1:name>
+    <fn:signatureJson>[{"type":"string"},{"type":"string"},{"type":"string"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/strings.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">186</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fstrings.ts/186"/>
+    <fn:returnType>string</fn:returnType>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Aarray%3A269">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>getBooleanFromArray</ns1:name>
+    <fn:signatureJson>[{"type":"array"},{"type":"integer"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/array.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">269</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Farray.ts/269"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Acolors%3A127">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>setColorAlpha</ns1:name>
+    <fn:signatureJson>[{"type":"string"},{"type":"number"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/colors.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">127</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fcolors.ts/127"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Aarray%3A287">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>getUrlFromArray</ns1:name>
+    <fn:signatureJson>[{"type":"array"},{"type":"integer"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/array.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">287</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Farray.ts/287"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Astrings%3A196">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>padEnd</ns1:name>
+    <fn:signatureJson>[{"type":"string"},{"type":"integer"},{"type":"string"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/strings.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">196</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fstrings.ts/196"/>
+    <fn:returnType>string</fn:returnType>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Astd%3A346">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>toString</ns1:name>
+    <fn:signatureJson>[{"type":"dict"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/std.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">346</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fstd.ts/346"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Ainterval%3A73">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>getIntervalTotalHours</ns1:name>
+    <fn:signatureJson>[{"type":"integer"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/interval.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">73</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Finterval.ts/73"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Atrigonometry%3A102">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>tan</ns1:name>
+    <fn:signatureJson>[{"type":"number"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/trigonometry.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">102</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Ftrigonometry.ts/102"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Astrings%3A197">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>padEnd</ns1:name>
+    <fn:signatureJson>[{"type":"integer"},{"type":"integer"},{"type":"string"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/strings.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">197</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fstrings.ts/197"/>
+    <fn:returnType>string</fn:returnType>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Amath%3A384">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>minInteger</ns1:name>
+    <fn:signatureJson>[]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/math.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">384</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fmath.ts/384"/>
+    <fn:returnType>integer</fn:returnType>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Adict%3A150">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>getDictBoolean</ns1:name>
+    <fn:signatureJson>[{"type":"dict"},{"isVararg":true,"type":"string"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/dict.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">150</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fdict.ts/150"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Amath%3A354">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>sum</ns1:name>
+    <fn:signatureJson>[{"isVararg":true,"type":"number"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/math.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">354</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fmath.ts/354"/>
+    <fn:returnType>number</fn:returnType>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Aarray%3A256">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>getArrayInteger</ns1:name>
+    <fn:signatureJson>[{"type":"array"},{"type":"integer"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/array.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">256</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Farray.ts/256"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Adatetime%3A226">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>getYear</ns1:name>
+    <fn:signatureJson>[{"type":"datetime"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/datetime.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">226</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fdatetime.ts/226"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Amath%3A387">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>floor</ns1:name>
+    <fn:signatureJson>[{"type":"number"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/math.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">387</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fmath.ts/387"/>
+    <fn:returnType>number</fn:returnType>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Adict%3A163">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>getOptNumberFromDict</ns1:name>
+    <fn:signatureJson>[{"type":"number"},{"type":"dict"},{"isVararg":true,"type":"string"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/dict.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">163</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fdict.ts/163"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Astored%3A74">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>getStoredUrlValue</ns1:name>
+    <fn:signatureJson>[{"type":"string"},{"type":"string"},{"type":"url"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/stored.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">74</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fstored.ts/74"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Astrings%3A198">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>testRegex</ns1:name>
+    <fn:signatureJson>[{"type":"string"},{"type":"string"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/strings.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">198</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fstrings.ts/198"/>
+    <fn:returnType>boolean</fn:returnType>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Astd%3A349">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>toNumber</ns1:name>
+    <fn:signatureJson>[{"type":"string"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/std.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">349</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fstd.ts/349"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Amath%3A380">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>maxNumber</ns1:name>
+    <fn:signatureJson>[]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/math.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">380</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fmath.ts/380"/>
+    <fn:returnType>number</fn:returnType>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Astored%3A71">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>getStoredStringValue</ns1:name>
+    <fn:signatureJson>[{"type":"string"},{"type":"string"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/stored.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">71</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fstored.ts/71"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Astrings%3A199">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>encodeRegex</ns1:name>
+    <fn:signatureJson>[{"type":"string"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/strings.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">199</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fstrings.ts/199"/>
+    <fn:returnType>string</fn:returnType>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Amath%3A386">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>round</ns1:name>
+    <fn:signatureJson>[{"type":"number"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/math.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">386</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fmath.ts/386"/>
+    <fn:returnType>number</fn:returnType>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Amath%3A388">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>ceil</ns1:name>
+    <fn:signatureJson>[{"type":"number"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/math.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">388</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fmath.ts/388"/>
+    <fn:returnType>number</fn:returnType>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Adatetime%3A237">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>formatDateAsLocalWithLocale</ns1:name>
+    <fn:signatureJson>[{"type":"datetime"},{"type":"string"},{"type":"string"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/datetime.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">237</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fdatetime.ts/237"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Adatetime%3A238">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>formatDateAsUTCWithLocale</ns1:name>
+    <fn:signatureJson>[{"type":"datetime"},{"type":"string"},{"type":"string"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/datetime.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">238</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fdatetime.ts/238"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Aarray%3A335">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>getArrayOptBoolean</ns1:name>
+    <fn:signatureJson>[{"type":"array"},{"type":"integer"},{"type":"boolean"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/array.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">335</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Farray.ts/335"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Astored%3A81">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>getStoredBooleanValue</ns1:name>
+    <fn:signatureJson>[{"type":"string"},{"type":"boolean"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/stored.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">81</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fstored.ts/81"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Adict%3A180">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>getDictOptUrl</ns1:name>
+    <fn:signatureJson>[{"type":"url"},{"type":"dict"},{"isVararg":true,"type":"string"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/dict.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">180</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fdict.ts/180"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Adatetime%3A223">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>setSeconds</ns1:name>
+    <fn:signatureJson>[{"type":"datetime"},{"type":"integer"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/datetime.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">223</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fdatetime.ts/223"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Amath%3A393">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>copySign</ns1:name>
+    <fn:signatureJson>[{"type":"integer"},{"type":"integer"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/math.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">393</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fmath.ts/393"/>
+    <fn:returnType>integer</fn:returnType>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Adict%3A178">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>getOptUrlFromDict</ns1:name>
+    <fn:signatureJson>[{"type":"string"},{"type":"dict"},{"isVararg":true,"type":"string"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/dict.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">178</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fdict.ts/178"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Aarray%3A242">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>getStringFromArray</ns1:name>
+    <fn:signatureJson>[{"type":"array"},{"type":"integer"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/array.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">242</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Farray.ts/242"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Acolors%3A137">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>argb</ns1:name>
+    <fn:signatureJson>[{"type":"number"},{"type":"number"},{"type":"number"},{"type":"number"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/colors.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">137</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fcolors.ts/137"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Aarray%3A398">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>len</ns1:name>
+    <fn:signatureJson>[{"type":"array"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/array.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">398</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Farray.ts/398"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Atrigonometry%3A106">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>asin</ns1:name>
+    <fn:signatureJson>[{"type":"number"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/trigonometry.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">106</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Ftrigonometry.ts/106"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Astd%3A385">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>decimalFormat</ns1:name>
+    <fn:signatureJson>[{"type":"integer"},{"type":"string"},{"type":"string"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/std.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">385</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fstd.ts/385"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Ainterval%3A72">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>getIntervalHours</ns1:name>
+    <fn:signatureJson>[{"type":"integer"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/interval.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">72</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Finterval.ts/72"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Adatetime%3A213">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>parseUnixTime</ns1:name>
+    <fn:signatureJson>[{"type":"integer"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/datetime.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">213</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fdatetime.ts/213"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Adict%3A147">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>getDictInteger</ns1:name>
+    <fn:signatureJson>[{"type":"dict"},{"isVararg":true,"type":"string"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/dict.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">147</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fdict.ts/147"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Aarray%3A393">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>getOptDictFromArray</ns1:name>
+    <fn:signatureJson>[{"type":"array"},{"type":"integer"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/array.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">393</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Farray.ts/393"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Amath%3A383">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>maxInteger</ns1:name>
+    <fn:signatureJson>[]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/math.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">383</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fmath.ts/383"/>
+    <fn:returnType>integer</fn:returnType>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Amath%3A390">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>signum</ns1:name>
+    <fn:signatureJson>[{"type":"integer"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/math.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">390</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fmath.ts/390"/>
+    <fn:returnType>integer</fn:returnType>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Adict%3A160">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>getOptStringFromDict</ns1:name>
+    <fn:signatureJson>[{"type":"string"},{"type":"dict"},{"isVararg":true,"type":"string"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/dict.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">160</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fdict.ts/160"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Adatetime%3A214">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>parseUnixTimeAsLocal</ns1:name>
+    <fn:signatureJson>[{"type":"integer"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/datetime.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">214</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fdatetime.ts/214"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Amath%3A326">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>div</ns1:name>
+    <fn:signatureJson>[{"type":"integer"},{"type":"integer"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/math.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">326</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fmath.ts/326"/>
+    <fn:returnType>integer</fn:returnType>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Astd%3A367">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>getBooleanValue</ns1:name>
+    <fn:signatureJson>[{"type":"string"},{"type":"boolean"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/std.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">367</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fstd.ts/367"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Adict%3A148">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>getIntegerFromDict</ns1:name>
+    <fn:signatureJson>[{"type":"dict"},{"isVararg":true,"type":"string"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/dict.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">148</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fdict.ts/148"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Astd%3A372">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>getUrlValue</ns1:name>
+    <fn:signatureJson>[{"type":"string"},{"type":"string"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/std.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">372</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fstd.ts/372"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Astd%3A362">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>encodeUri</ns1:name>
+    <fn:signatureJson>[{"type":"string"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/std.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">362</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fstd.ts/362"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Adict%3A157">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>getUrlFromDict</ns1:name>
+    <fn:signatureJson>[{"type":"dict"},{"isVararg":true,"type":"string"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/dict.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">157</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fdict.ts/157"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Acolors%3A121">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>getColorRed</ns1:name>
+    <fn:signatureJson>[{"type":"color"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/colors.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">121</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fcolors.ts/121"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Astd%3A360">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>toUrl</ns1:name>
+    <fn:signatureJson>[{"type":"string"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/std.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">360</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fstd.ts/360"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Ainterval%3A69">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>getIntervalTotalSeconds</ns1:name>
+    <fn:signatureJson>[{"type":"integer"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/interval.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">69</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Finterval.ts/69"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Acolors%3A130">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>setColorRed</ns1:name>
+    <fn:signatureJson>[{"type":"color"},{"type":"number"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/colors.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">130</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fcolors.ts/130"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Adict%3A141">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>getDictString</ns1:name>
+    <fn:signatureJson>[{"type":"dict"},{"isVararg":true,"type":"string"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/dict.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">141</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fdict.ts/141"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Adict%3A156">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>getDictUrl</ns1:name>
+    <fn:signatureJson>[{"type":"dict"},{"isVararg":true,"type":"string"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/dict.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">156</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fdict.ts/156"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Aarray%3A313">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>getArrayOptNumber</ns1:name>
+    <fn:signatureJson>[{"type":"array"},{"type":"integer"},{"type":"number"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/array.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">313</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Farray.ts/313"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Astrings%3A190">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>trimLeft</ns1:name>
+    <fn:signatureJson>[{"type":"string"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/strings.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">190</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fstrings.ts/190"/>
+    <fn:returnType>string</fn:returnType>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Amath%3A330">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>mod</ns1:name>
+    <fn:signatureJson>[{"type":"number"},{"type":"number"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/math.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">330</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fmath.ts/330"/>
+    <fn:returnType>number</fn:returnType>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Amath%3A332">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>mul</ns1:name>
+    <fn:signatureJson>[{"isVararg":true,"type":"integer"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/math.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">332</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fmath.ts/332"/>
+    <fn:returnType>integer</fn:returnType>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Acolors%3A129">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>setColorRed</ns1:name>
+    <fn:signatureJson>[{"type":"string"},{"type":"number"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/colors.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">129</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fcolors.ts/129"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Astored%3A79">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>getStoredColorValue</ns1:name>
+    <fn:signatureJson>[{"type":"string"},{"type":"string"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/stored.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">79</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fstored.ts/79"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Aarray%3A283">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>getArrayUrl</ns1:name>
+    <fn:signatureJson>[{"type":"array"},{"type":"integer"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/array.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">283</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Farray.ts/283"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Adict%3A151">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>getBooleanFromDict</ns1:name>
+    <fn:signatureJson>[{"type":"dict"},{"isVararg":true,"type":"string"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/dict.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">151</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fdict.ts/151"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Astd%3A365">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>getIntegerValue</ns1:name>
+    <fn:signatureJson>[{"type":"string"},{"type":"integer"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/std.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">365</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fstd.ts/365"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Aarray%3A324">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>getArrayOptInteger</ns1:name>
+    <fn:signatureJson>[{"type":"array"},{"type":"integer"},{"type":"integer"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/array.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">324</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Farray.ts/324"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Atrigonometry%3A97">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>pi</ns1:name>
+    <fn:signatureJson>[]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/trigonometry.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">97</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Ftrigonometry.ts/97"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Adict%3A189">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>getOptDictFromDict</ns1:name>
+    <fn:signatureJson>[{"type":"dict"},{"isVararg":true,"type":"string"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/dict.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">189</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fdict.ts/189"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Aarray%3A274">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>getArrayColor</ns1:name>
+    <fn:signatureJson>[{"type":"array"},{"type":"integer"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/array.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">274</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Farray.ts/274"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Astored%3A83">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>getStoredArrayValue</ns1:name>
+    <fn:signatureJson>[{"type":"string"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/stored.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">83</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fstored.ts/83"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Aarray%3A260">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>getIntegerFromArray</ns1:name>
+    <fn:signatureJson>[{"type":"array"},{"type":"integer"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/array.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">260</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Farray.ts/260"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Aarray%3A361">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>getOptColorFromArray</ns1:name>
+    <fn:signatureJson>[{"type":"array"},{"type":"integer"},{"type":"string"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/array.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">361</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Farray.ts/361"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Aarray%3A351">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>getOptColorFromArray</ns1:name>
+    <fn:signatureJson>[{"type":"array"},{"type":"integer"},{"type":"color"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/array.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">351</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Farray.ts/351"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Acolors%3A128">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>setColorAlpha</ns1:name>
+    <fn:signatureJson>[{"type":"color"},{"type":"number"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/colors.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">128</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fcolors.ts/128"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Astrings%3A194">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>padStart</ns1:name>
+    <fn:signatureJson>[{"type":"string"},{"type":"integer"},{"type":"string"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/strings.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">194</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fstrings.ts/194"/>
+    <fn:returnType>string</fn:returnType>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Adict%3A171">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>getDictOptColor</ns1:name>
+    <fn:signatureJson>[{"type":"color"},{"type":"dict"},{"isVararg":true,"type":"string"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/dict.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">171</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fdict.ts/171"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Astrings%3A193">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>toLowerCase</ns1:name>
+    <fn:signatureJson>[{"type":"string"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/strings.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">193</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fstrings.ts/193"/>
+    <fn:returnType>string</fn:returnType>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Aarray%3A377">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>getArrayOptUrl</ns1:name>
+    <fn:signatureJson>[{"type":"array"},{"type":"integer"},{"type":"string"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/array.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">377</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Farray.ts/377"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Astrings%3A183">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>len</ns1:name>
+    <fn:signatureJson>[{"type":"string"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/strings.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">183</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fstrings.ts/183"/>
+    <fn:returnType>integer</fn:returnType>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Adict%3A159">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>getDictOptString</ns1:name>
+    <fn:signatureJson>[{"type":"string"},{"type":"dict"},{"isVararg":true,"type":"string"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/dict.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">159</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fdict.ts/159"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Adict%3A185">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>getArrayFromDict</ns1:name>
+    <fn:signatureJson>[{"type":"dict"},{"isVararg":true,"type":"string"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/dict.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">185</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fdict.ts/185"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-function-analysis#sourceDefinition">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Ainterval%3A74">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>getIntervalTotalDays</ns1:name>
+    <fn:signatureJson>[{"type":"integer"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/interval.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">74</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Finterval.ts/74"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Amath%3A341">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>sub</ns1:name>
+    <fn:signatureJson>[{"isVararg":true,"type":"integer"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/math.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">341</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fmath.ts/341"/>
+    <fn:returnType>integer</fn:returnType>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Atrigonometry%3A99">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>toDegrees</ns1:name>
+    <fn:signatureJson>[{"type":"number"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/trigonometry.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">99</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Ftrigonometry.ts/99"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Amath%3A391">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>signum</ns1:name>
+    <fn:signatureJson>[{"type":"number"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/math.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">391</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fmath.ts/391"/>
+    <fn:returnType>number</fn:returnType>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Adict%3A145">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>getNumberFromDict</ns1:name>
+    <fn:signatureJson>[{"type":"dict"},{"isVararg":true,"type":"string"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/dict.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">145</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fdict.ts/145"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Adict%3A166">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>getOptIntegerFromDict</ns1:name>
+    <fn:signatureJson>[{"type":"integer"},{"type":"dict"},{"isVararg":true,"type":"string"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/dict.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">166</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fdict.ts/166"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Adict%3A154">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>getColorFromDict</ns1:name>
+    <fn:signatureJson>[{"type":"dict"},{"isVararg":true,"type":"string"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/dict.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">154</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fdict.ts/154"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Astored%3A72">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>getStoredStringValue</ns1:name>
+    <fn:signatureJson>[{"type":"string"},{"type":"string"},{"type":"string"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/stored.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">72</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fstored.ts/72"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Astd%3A351">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>toInteger</ns1:name>
+    <fn:signatureJson>[{"type":"number"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/std.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">351</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fstd.ts/351"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Astd%3A363">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>decodeUri</ns1:name>
+    <fn:signatureJson>[{"type":"string"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/std.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">363</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fstd.ts/363"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Aarray%3A388">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>getOptArrayFromArray</ns1:name>
+    <fn:signatureJson>[{"type":"array"},{"type":"integer"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/array.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">388</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Farray.ts/388"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Adict%3A169">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>getOptBooleanFromDict</ns1:name>
+    <fn:signatureJson>[{"type":"boolean"},{"type":"dict"},{"isVararg":true,"type":"string"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/dict.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">169</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fdict.ts/169"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Amath%3A360">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>abs</ns1:name>
+    <fn:signatureJson>[{"type":"number"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/math.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">360</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fmath.ts/360"/>
+    <fn:returnType>number</fn:returnType>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Aarray%3A238">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>getArrayString</ns1:name>
+    <fn:signatureJson>[{"type":"array"},{"type":"integer"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/array.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">238</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Farray.ts/238"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Amath%3A336">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>mul</ns1:name>
+    <fn:signatureJson>[{"isVararg":true,"type":"number"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/math.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">336</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fmath.ts/336"/>
+    <fn:returnType>number</fn:returnType>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Aarray%3A251">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>getNumberFromArray</ns1:name>
+    <fn:signatureJson>[{"type":"array"},{"type":"integer"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/array.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">251</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Farray.ts/251"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Astrings%3A189">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>trim</ns1:name>
+    <fn:signatureJson>[{"type":"string"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/strings.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">189</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fstrings.ts/189"/>
+    <fn:returnType>string</fn:returnType>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Adatetime%3A215">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>nowLocal</ns1:name>
+    <fn:signatureJson>[]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/datetime.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">215</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fdatetime.ts/215"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Aarray%3A292">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>getArrayFromArray</ns1:name>
+    <fn:signatureJson>[{"type":"array"},{"type":"integer"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/array.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">292</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Farray.ts/292"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Adatetime%3A220">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>setDay</ns1:name>
+    <fn:signatureJson>[{"type":"datetime"},{"type":"integer"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/datetime.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">220</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fdatetime.ts/220"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Acolors%3A131">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>setColorGreen</ns1:name>
+    <fn:signatureJson>[{"type":"string"},{"type":"number"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/colors.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">131</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fcolors.ts/131"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Astored%3A85">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>getStoredDictValue</ns1:name>
+    <fn:signatureJson>[{"type":"string"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/stored.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">85</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fstored.ts/85"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Atrigonometry%3A100">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>sin</ns1:name>
+    <fn:signatureJson>[{"type":"number"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/trigonometry.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">100</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Ftrigonometry.ts/100"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Astd%3A353">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>toInteger</ns1:name>
+    <fn:signatureJson>[{"type":"boolean"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/std.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">353</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fstd.ts/353"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Aarray%3A346">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>getArrayOptColor</ns1:name>
+    <fn:signatureJson>[{"type":"array"},{"type":"integer"},{"type":"color"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/array.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">346</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Farray.ts/346"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Ainterval%3A71">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>getIntervalTotalMinutes</ns1:name>
+    <fn:signatureJson>[{"type":"integer"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/interval.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">71</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Finterval.ts/71"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Acolors%3A134">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>setColorBlue</ns1:name>
+    <fn:signatureJson>[{"type":"color"},{"type":"number"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/colors.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">134</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fcolors.ts/134"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Ainterval%3A68">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>getIntervalSeconds</ns1:name>
+    <fn:signatureJson>[{"type":"integer"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/interval.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">68</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Finterval.ts/68"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Amath%3A381">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>minNumber</ns1:name>
+    <fn:signatureJson>[]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/math.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">381</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fmath.ts/381"/>
+    <fn:returnType>number</fn:returnType>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Amath%3A375">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>min</ns1:name>
+    <fn:signatureJson>[{"isVararg":true,"type":"number"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/math.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">375</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fmath.ts/375"/>
+    <fn:returnType>number</fn:returnType>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Adatetime%3A236">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>formatDateAsUTC</ns1:name>
+    <fn:signatureJson>[{"type":"datetime"},{"type":"string"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/datetime.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">236</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fdatetime.ts/236"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Astd%3A369">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>getColorValue</ns1:name>
+    <fn:signatureJson>[{"type":"string"},{"type":"color"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/std.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">369</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fstd.ts/369"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Astd%3A370">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>getColorValue</ns1:name>
+    <fn:signatureJson>[{"type":"string"},{"type":"string"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/std.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">370</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fstd.ts/370"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Adatetime%3A235">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>formatDateAsLocal</ns1:name>
+    <fn:signatureJson>[{"type":"datetime"},{"type":"string"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/datetime.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">235</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fdatetime.ts/235"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Acolors%3A125">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>getColorBlue</ns1:name>
+    <fn:signatureJson>[{"type":"color"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/colors.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">125</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fcolors.ts/125"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Astrings%3A192">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>toUpperCase</ns1:name>
+    <fn:signatureJson>[{"type":"string"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/strings.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">192</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fstrings.ts/192"/>
+    <fn:returnType>string</fn:returnType>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Aarray%3A297">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>getDictFromArray</ns1:name>
+    <fn:signatureJson>[{"type":"array"},{"type":"integer"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/array.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">297</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Farray.ts/297"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Adict%3A172">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>getOptColorFromDict</ns1:name>
+    <fn:signatureJson>[{"type":"color"},{"type":"dict"},{"isVararg":true,"type":"string"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/dict.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">172</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fdict.ts/172"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Aarray%3A340">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>getOptBooleanFromArray</ns1:name>
+    <fn:signatureJson>[{"type":"array"},{"type":"integer"},{"type":"boolean"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/array.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">340</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Farray.ts/340"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Acolors%3A119">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>getColorAlpha</ns1:name>
+    <fn:signatureJson>[{"type":"color"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/colors.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">119</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fcolors.ts/119"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Astrings%3A191">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>trimRight</ns1:name>
+    <fn:signatureJson>[{"type":"string"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/strings.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">191</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fstrings.ts/191"/>
+    <fn:returnType>string</fn:returnType>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Astd%3A340">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>toString</ns1:name>
+    <fn:signatureJson>[{"type":"number"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/std.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">340</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fstd.ts/340"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Atrigonometry%3A105">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>atan2</ns1:name>
+    <fn:signatureJson>[{"type":"number"},{"type":"number"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/trigonometry.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">105</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Ftrigonometry.ts/105"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Amath%3A329">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>mod</ns1:name>
+    <fn:signatureJson>[{"type":"integer"},{"type":"integer"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/math.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">329</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fmath.ts/329"/>
+    <fn:returnType>integer</fn:returnType>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Astored%3A84">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>getStoredArrayValue</ns1:name>
+    <fn:signatureJson>[{"type":"string"},{"type":"string"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/stored.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">84</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fstored.ts/84"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Astored%3A73">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>getStoredUrlValue</ns1:name>
+    <fn:signatureJson>[{"type":"string"},{"type":"url"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/stored.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">73</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fstored.ts/73"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Astored%3A75">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>getStoredUrlValue</ns1:name>
+    <fn:signatureJson>[{"type":"string"},{"type":"string"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/stored.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">75</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fstored.ts/75"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Acolors%3A133">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>setColorBlue</ns1:name>
+    <fn:signatureJson>[{"type":"string"},{"type":"number"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/colors.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">133</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fcolors.ts/133"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Aarray%3A247">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>getArrayNumber</ns1:name>
+    <fn:signatureJson>[{"type":"array"},{"type":"integer"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/array.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">247</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Farray.ts/247"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Aarray%3A302">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>getArrayOptString</ns1:name>
+    <fn:signatureJson>[{"type":"array"},{"type":"integer"},{"type":"string"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/array.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">302</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Farray.ts/302"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Astrings%3A185">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>substring</ns1:name>
+    <fn:signatureJson>[{"type":"string"},{"type":"integer"},{"type":"integer"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/strings.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">185</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fstrings.ts/185"/>
+    <fn:returnType>string</fn:returnType>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Adatetime%3A230">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>getHours</ns1:name>
+    <fn:signatureJson>[{"type":"datetime"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/datetime.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">230</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fdatetime.ts/230"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Astrings%3A195">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>padStart</ns1:name>
+    <fn:signatureJson>[{"type":"integer"},{"type":"integer"},{"type":"string"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/strings.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">195</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fstrings.ts/195"/>
+    <fn:returnType>string</fn:returnType>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Amath%3A366">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>max</ns1:name>
+    <fn:signatureJson>[{"isVararg":true,"type":"number"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/math.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">366</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fmath.ts/366"/>
+    <fn:returnType>number</fn:returnType>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Adict%3A175">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>getOptColorFromDict</ns1:name>
+    <fn:signatureJson>[{"type":"string"},{"type":"dict"},{"isVararg":true,"type":"string"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/dict.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">175</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fdict.ts/175"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Astored%3A80">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>getStoredColorValue</ns1:name>
+    <fn:signatureJson>[{"type":"string"},{"type":"string"},{"type":"string"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/stored.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">80</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fstored.ts/80"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Amath%3A394">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>copySign</ns1:name>
+    <fn:signatureJson>[{"type":"number"},{"type":"number"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/math.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">394</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fmath.ts/394"/>
+    <fn:returnType>number</fn:returnType>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Ainterval%3A75">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>getIntervalTotalWeeks</ns1:name>
+    <fn:signatureJson>[{"type":"integer"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/interval.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">75</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Finterval.ts/75"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Adatetime%3A231">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>getMinutes</ns1:name>
+    <fn:signatureJson>[{"type":"datetime"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/datetime.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">231</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fdatetime.ts/231"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Astrings%3A188">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>lastIndex</ns1:name>
+    <fn:signatureJson>[{"type":"string"},{"type":"string"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/strings.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">188</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fstrings.ts/188"/>
+    <fn:returnType>integer</fn:returnType>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Aarray%3A307">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>getOptStringFromArray</ns1:name>
+    <fn:signatureJson>[{"type":"array"},{"type":"integer"},{"type":"string"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/array.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">307</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Farray.ts/307"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Astd%3A352">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>toInteger</ns1:name>
+    <fn:signatureJson>[{"type":"string"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/std.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">352</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fstd.ts/352"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-function-analysis#hasArgumentReference">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Astd%3A383">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>decimalFormat</ns1:name>
+    <fn:signatureJson>[{"type":"integer"},{"type":"string"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/std.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">383</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fstd.ts/383"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Ainterval%3A70">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>getIntervalMinutes</ns1:name>
+    <fn:signatureJson>[{"type":"integer"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/interval.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">70</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Finterval.ts/70"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Astd%3A356">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>toBoolean</ns1:name>
+    <fn:signatureJson>[{"type":"string"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/std.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">356</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fstd.ts/356"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Adatetime%3A222">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>setMinutes</ns1:name>
+    <fn:signatureJson>[{"type":"datetime"},{"type":"integer"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/datetime.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">222</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fdatetime.ts/222"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Aarray%3A372">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>getOptUrlFromArray</ns1:name>
+    <fn:signatureJson>[{"type":"array"},{"type":"integer"},{"type":"url"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/array.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">372</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Farray.ts/372"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Astored%3A68">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>getStoredIntegerValue</ns1:name>
+    <fn:signatureJson>[{"type":"string"},{"type":"string"},{"type":"integer"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/stored.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">68</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fstored.ts/68"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Aarray%3A329">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>getOptIntegerFromArray</ns1:name>
+    <fn:signatureJson>[{"type":"array"},{"type":"integer"},{"type":"integer"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/array.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">329</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Farray.ts/329"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Astored%3A76">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>getStoredUrlValue</ns1:name>
+    <fn:signatureJson>[{"type":"string"},{"type":"string"},{"type":"string"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/stored.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">76</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fstored.ts/76"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Amath%3A359">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>abs</ns1:name>
+    <fn:signatureJson>[{"type":"integer"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/math.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">359</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fmath.ts/359"/>
+    <fn:returnType>integer</fn:returnType>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Adatetime%3A229">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>getDayOfWeek</ns1:name>
+    <fn:signatureJson>[{"type":"datetime"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/datetime.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">229</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fdatetime.ts/229"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Adict%3A191">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>len</ns1:name>
+    <fn:signatureJson>[{"type":"dict"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/dict.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">191</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fdict.ts/191"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Aarray%3A265">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>getArrayBoolean</ns1:name>
+    <fn:signatureJson>[{"type":"array"},{"type":"integer"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/array.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">265</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Farray.ts/265"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Atrigonometry%3A103">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>cot</ns1:name>
+    <fn:signatureJson>[{"type":"number"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/trigonometry.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">103</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Ftrigonometry.ts/103"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Acolors%3A136">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>rgb</ns1:name>
+    <fn:signatureJson>[{"type":"number"},{"type":"number"},{"type":"number"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/colors.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">136</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fcolors.ts/136"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Adict%3A142">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>getStringFromDict</ns1:name>
+    <fn:signatureJson>[{"type":"dict"},{"isVararg":true,"type":"string"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/dict.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">142</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fdict.ts/142"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Acolors%3A124">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>getColorBlue</ns1:name>
+    <fn:signatureJson>[{"type":"string"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/colors.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">124</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fcolors.ts/124"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Aarray%3A318">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>getOptNumberFromArray</ns1:name>
+    <fn:signatureJson>[{"type":"array"},{"type":"integer"},{"type":"number"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/array.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">318</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Farray.ts/318"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Aarray%3A367">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>getArrayOptUrl</ns1:name>
+    <fn:signatureJson>[{"type":"array"},{"type":"integer"},{"type":"url"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/array.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">367</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Farray.ts/367"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Adict%3A162">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>getDictOptNumber</ns1:name>
+    <fn:signatureJson>[{"type":"number"},{"type":"dict"},{"isVararg":true,"type":"string"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/dict.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">162</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fdict.ts/162"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Astd%3A384">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>decimalFormat</ns1:name>
+    <fn:signatureJson>[{"type":"number"},{"type":"string"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/std.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">384</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fstd.ts/384"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Atrigonometry%3A104">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>atan</ns1:name>
+    <fn:signatureJson>[{"type":"number"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/trigonometry.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">104</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Ftrigonometry.ts/104"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Acolors%3A132">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>setColorGreen</ns1:name>
+    <fn:signatureJson>[{"type":"color"},{"type":"number"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/colors.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">132</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fcolors.ts/132"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Adatetime%3A221">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>setHours</ns1:name>
+    <fn:signatureJson>[{"type":"datetime"},{"type":"integer"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/datetime.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">221</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fdatetime.ts/221"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Astored%3A70">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>getStoredNumberValue</ns1:name>
+    <fn:signatureJson>[{"type":"string"},{"type":"string"},{"type":"number"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/stored.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">70</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fstored.ts/70"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Adict%3A174">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>getDictOptColor</ns1:name>
+    <fn:signatureJson>[{"type":"string"},{"type":"dict"},{"isVararg":true,"type":"string"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/dict.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">174</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fdict.ts/174"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Astored%3A86">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>getStoredDictValue</ns1:name>
+    <fn:signatureJson>[{"type":"string"},{"type":"string"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/stored.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">86</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fstored.ts/86"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Astored%3A82">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>getStoredBooleanValue</ns1:name>
+    <fn:signatureJson>[{"type":"string"},{"type":"string"},{"type":"boolean"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/stored.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">82</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fstored.ts/82"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Astd%3A355">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>toBoolean</ns1:name>
+    <fn:signatureJson>[{"type":"integer"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/std.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">355</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fstd.ts/355"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Adict%3A183">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>getDictFromDict</ns1:name>
+    <fn:signatureJson>[{"type":"dict"},{"isVararg":true,"type":"string"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/dict.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">183</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fdict.ts/183"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Adict%3A153">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>getDictColor</ns1:name>
+    <fn:signatureJson>[{"type":"dict"},{"isVararg":true,"type":"string"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/dict.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">153</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fdict.ts/153"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Adict%3A193">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>getDictValues</ns1:name>
+    <fn:signatureJson>[{"type":"dict"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/dict.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">193</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fdict.ts/193"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Astd%3A368">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>getStringValue</ns1:name>
+    <fn:signatureJson>[{"type":"string"},{"type":"string"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/std.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">368</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fstd.ts/368"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Aarray%3A356">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>getArrayOptColor</ns1:name>
+    <fn:signatureJson>[{"type":"array"},{"type":"integer"},{"type":"string"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/array.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">356</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Farray.ts/356"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Acolors%3A123">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>getColorGreen</ns1:name>
+    <fn:signatureJson>[{"type":"color"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/colors.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">123</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fcolors.ts/123"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Adict%3A168">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>getDictOptBoolean</ns1:name>
+    <fn:signatureJson>[{"type":"boolean"},{"type":"dict"},{"isVararg":true,"type":"string"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/dict.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">168</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fdict.ts/168"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-function-analysis#signatureJson">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Astd%3A344">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>toString</ns1:name>
+    <fn:signatureJson>[{"type":"string"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/std.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">344</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fstd.ts/344"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Adatetime%3A227">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>getMonth</ns1:name>
+    <fn:signatureJson>[{"type":"datetime"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/datetime.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">227</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fdatetime.ts/227"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Adict%3A192">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>getDictKeys</ns1:name>
+    <fn:signatureJson>[{"type":"dict"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/dict.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">192</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fdict.ts/192"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Adict%3A144">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>getDictNumber</ns1:name>
+    <fn:signatureJson>[{"type":"dict"},{"isVararg":true,"type":"string"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/dict.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">144</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fdict.ts/144"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Atrigonometry%3A107">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>acos</ns1:name>
+    <fn:signatureJson>[{"type":"number"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/trigonometry.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">107</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Ftrigonometry.ts/107"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Astd%3A358">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>toColor</ns1:name>
+    <fn:signatureJson>[{"type":"string"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/std.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">358</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fstd.ts/358"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Astored%3A67">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>getStoredIntegerValue</ns1:name>
+    <fn:signatureJson>[{"type":"string"},{"type":"integer"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/stored.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">67</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fstored.ts/67"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Astd%3A343">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>toString</ns1:name>
+    <fn:signatureJson>[{"type":"url"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/std.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">343</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fstd.ts/343"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-function-analysis#FunctionAnalysis">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Amath%3A371">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>min</ns1:name>
+    <fn:signatureJson>[{"isVararg":true,"type":"integer"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/math.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">371</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fmath.ts/371"/>
+    <fn:returnType>integer</fn:returnType>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Adatetime%3A216">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>addMillis</ns1:name>
+    <fn:signatureJson>[{"type":"datetime"},{"type":"integer"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/datetime.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">216</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fdatetime.ts/216"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Astd%3A342">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>toString</ns1:name>
+    <fn:signatureJson>[{"type":"color"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/std.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">342</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fstd.ts/342"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Adatetime%3A232">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>getSeconds</ns1:name>
+    <fn:signatureJson>[{"type":"datetime"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/datetime.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">232</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fdatetime.ts/232"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Astd%3A371">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>getUrlValue</ns1:name>
+    <fn:signatureJson>[{"type":"string"},{"type":"url"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/std.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">371</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fstd.ts/371"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Acolors%3A118">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>getColorAlpha</ns1:name>
+    <fn:signatureJson>[{"type":"string"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/colors.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">118</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fcolors.ts/118"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Amath%3A345">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>sub</ns1:name>
+    <fn:signatureJson>[{"isVararg":true,"type":"number"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/math.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">345</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fmath.ts/345"/>
+    <fn:returnType>number</fn:returnType>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Atrigonometry%3A98">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>toRadians</ns1:name>
+    <fn:signatureJson>[{"type":"number"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/trigonometry.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">98</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Ftrigonometry.ts/98"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Astd%3A366">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>getNumberValue</ns1:name>
+    <fn:signatureJson>[{"type":"string"},{"type":"number"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/std.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">366</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fstd.ts/366"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Amath%3A362">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>max</ns1:name>
+    <fn:signatureJson>[{"isVararg":true,"type":"integer"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/math.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">362</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fmath.ts/362"/>
+    <fn:returnType>integer</fn:returnType>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Aarray%3A278">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>getColorFromArray</ns1:name>
+    <fn:signatureJson>[{"type":"array"},{"type":"integer"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/array.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">278</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Farray.ts/278"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Astd%3A386">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>decimalFormat</ns1:name>
+    <fn:signatureJson>[{"type":"number"},{"type":"string"},{"type":"string"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/std.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">386</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fstd.ts/386"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Astored%3A77">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>getStoredColorValue</ns1:name>
+    <fn:signatureJson>[{"type":"string"},{"type":"color"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/stored.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">77</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fstored.ts/77"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Astd%3A339">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>toString</ns1:name>
+    <fn:signatureJson>[{"type":"integer"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/std.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">339</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fstd.ts/339"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Adatetime%3A228">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>getDay</ns1:name>
+    <fn:signatureJson>[{"type":"datetime"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/datetime.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">228</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fdatetime.ts/228"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Amath%3A327">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>div</ns1:name>
+    <fn:signatureJson>[{"type":"number"},{"type":"number"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/math.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">327</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fmath.ts/327"/>
+    <fn:returnType>number</fn:returnType>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Astored%3A69">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>getStoredNumberValue</ns1:name>
+    <fn:signatureJson>[{"type":"string"},{"type":"number"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/stored.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">69</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fstored.ts/69"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Acolors%3A139">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>alphaBlend</ns1:name>
+    <fn:signatureJson>[{"type":"color"},{"type":"color"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/colors.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">139</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fcolors.ts/139"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Astrings%3A187">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>index</ns1:name>
+    <fn:signatureJson>[{"type":"string"},{"type":"string"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/strings.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">187</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fstrings.ts/187"/>
+    <fn:returnType>integer</fn:returnType>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Astd%3A341">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>toString</ns1:name>
+    <fn:signatureJson>[{"type":"boolean"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/std.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">341</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fstd.ts/341"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Atrigonometry%3A101">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>cos</ns1:name>
+    <fn:signatureJson>[{"type":"number"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/trigonometry.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">101</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Ftrigonometry.ts/101"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Astored%3A78">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>getStoredColorValue</ns1:name>
+    <fn:signatureJson>[{"type":"string"},{"type":"string"},{"type":"color"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/stored.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">78</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fstored.ts/78"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Acolors%3A120">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>getColorRed</ns1:name>
+    <fn:signatureJson>[{"type":"string"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/colors.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">120</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fcolors.ts/120"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Adatetime%3A224">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>setMillis</ns1:name>
+    <fn:signatureJson>[{"type":"datetime"},{"type":"integer"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/datetime.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">224</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fdatetime.ts/224"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Astrings%3A184">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>contains</ns1:name>
+    <fn:signatureJson>[{"type":"string"},{"type":"string"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/strings.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">184</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fstrings.ts/184"/>
+    <fn:returnType>boolean</fn:returnType>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Adatetime%3A219">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>setMonth</ns1:name>
+    <fn:signatureJson>[{"type":"datetime"},{"type":"integer"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/datetime.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">219</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fdatetime.ts/219"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Adatetime%3A240">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>getTimestamp</ns1:name>
+    <fn:signatureJson>[{"type":"datetime"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/datetime.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">240</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fdatetime.ts/240"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Adatetime%3A233">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>getMillis</ns1:name>
+    <fn:signatureJson>[{"type":"datetime"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/datetime.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">233</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fdatetime.ts/233"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Adatetime%3A218">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>setYear</ns1:name>
+    <fn:signatureJson>[{"type":"datetime"},{"type":"integer"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/datetime.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">218</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fdatetime.ts/218"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-functions/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/builtin%3Adict%3A181">
+    <rdf:type rdf:resource="https://example.org/divkit-semantics#FunctionDefinition"/>
+    <ns1:name>getOptUrlFromDict</ns1:name>
+    <fn:signatureJson>[{"type":"url"},{"type":"dict"},{"isVararg":true,"type":"string"}]</fn:signatureJson>
+    <ns1:sourcePath>expressions/funcs/dict.ts</ns1:sourcePath>
+    <ns1:sourceLine rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">181</ns1:sourceLine>
+    <ns1:sourceRevision>3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7</ns1:sourceRevision>
+    <fn:fromRegistration rdf:resource="https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/registration/expressions%2Ffuncs%2Fdict.ts/181"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-function-analysis">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+    <owl:versionInfo>0.8.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-function-analysis#conversionCount">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-function-analysis#fromRegistration">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-function-analysis#returnType">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-function-analysis#bodyStatus">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+</rdf:RDF>

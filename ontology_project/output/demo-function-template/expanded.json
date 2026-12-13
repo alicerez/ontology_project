@@ -1,0 +1,40 @@
+{
+  "card": {
+    "log_id": "functions_demo",
+    "states": [
+      {
+        "state_id": 0,
+        "div": {
+          "type": "text",
+          "text": "@{toUpperCase(label)}",
+          "alpha": "@{normalize(1)}",
+          "variables": [
+            {
+              "name": "label",
+              "type": "string",
+              "value": "Комментарий"
+            },
+            {
+              "name": "opacity",
+              "type": "number",
+              "value": 1
+            }
+          ],
+          "functions": [
+            {
+              "name": "normalize",
+              "arguments": [
+                {
+                  "name": "x",
+                  "type": "number"
+                }
+              ],
+              "return_type": "number",
+              "body": "@{abs(x) / 2}"
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

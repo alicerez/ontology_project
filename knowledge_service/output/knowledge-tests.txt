@@ -1,0 +1,30 @@
+test_catalog_pagination_exhaustive_and_sorted (test_knowledge.KnowledgeTests.test_catalog_pagination_exhaustive_and_sorted) ... ok
+test_command_queued_before_work (test_knowledge.KnowledgeTests.test_command_queued_before_work) ... ok
+test_concurrent_same_key_creates_one_operation (test_knowledge.KnowledgeTests.test_concurrent_same_key_creates_one_operation) ... ok
+test_contract_nullable_oneof_and_integer (test_knowledge.KnowledgeTests.test_contract_nullable_oneof_and_integer) ... ok
+test_corrupt_stored_artifact_rejects_publication (test_knowledge.KnowledgeTests.test_corrupt_stored_artifact_rejects_publication) ... ok
+test_coverage_requirements_and_artifact (test_knowledge.KnowledgeTests.test_coverage_requirements_and_artifact) ... ok
+test_cursor_cannot_change_parameters_or_collection (test_knowledge.KnowledgeTests.test_cursor_cannot_change_parameters_or_collection) ... ok
+test_definition_root_pointer_and_inherited_property_provenance (test_knowledge.KnowledgeTests.test_definition_root_pointer_and_inherited_property_provenance) ... ok
+test_full_package_roundtrip_and_coverage (test_knowledge.KnowledgeTests.test_full_package_roundtrip_and_coverage) ... ok
+test_http_transport_and_real_binary_artifact (test_knowledge.KnowledgeTests.test_http_transport_and_real_binary_artifact) ... ok
+test_idempotency_and_conflict (test_knowledge.KnowledgeTests.test_idempotency_and_conflict) ... ok
+test_import_publication_and_immutable_release (test_knowledge.KnowledgeTests.test_import_publication_and_immutable_release) ... ok
+test_inspection_rejects_changed_source (test_knowledge.KnowledgeTests.test_inspection_rejects_changed_source) ... ok
+test_inspection_rejects_forged_coverage (test_knowledge.KnowledgeTests.test_inspection_rejects_forged_coverage) ... ok
+test_interrupted_import_recovers (test_knowledge.KnowledgeTests.test_interrupted_import_recovers) ... ok
+test_interrupted_publication_recovers_from_checking (test_knowledge.KnowledgeTests.test_interrupted_publication_recovers_from_checking) ... ok
+test_invalid_request_json_headers_and_query (test_knowledge.KnowledgeTests.test_invalid_request_json_headers_and_query) ... ok
+test_only_one_worker_can_own_database (test_knowledge.KnowledgeTests.test_only_one_worker_can_own_database) ... ok
+test_package_checksum_detects_tampering (test_knowledge.KnowledgeTests.test_package_checksum_detects_tampering) ... ok
+test_publication_projection_mismatch_rejected (test_knowledge.KnowledgeTests.test_publication_projection_mismatch_rejected) ... ok
+test_reimport_same_package_keeps_existing_release (test_knowledge.KnowledgeTests.test_reimport_same_package_keeps_existing_release) ... ok
+test_release_page_uses_frozen_snapshot (test_knowledge.KnowledgeTests.test_release_page_uses_frozen_snapshot) ... ok
+test_restart_preserves_catalog_and_idempotency (test_knowledge.KnowledgeTests.test_restart_preserves_catalog_and_idempotency) ... ok
+test_unknown_package_fails_asynchronous_operation (test_knowledge.KnowledgeTests.test_unknown_package_fails_asynchronous_operation) ... ok
+test_unsafe_package_path_is_not_read (test_knowledge.KnowledgeTests.test_unsafe_package_path_is_not_read) ... ok
+
+----------------------------------------------------------------------
+Ran 25 tests in 12.297s
+
+OK

@@ -1,0 +1,4 @@
+{
+  "type": "text",
+  "text": "@{false && (1 + true)}"
+}

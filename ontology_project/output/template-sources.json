@@ -1,0 +1,20 @@
+[
+  {
+    "path": "client/web/divkit/src/utils/applyTemplate.ts",
+    "revision": "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7",
+    "sha256": "503001628d6434d08aba8b15805c0231fed3c708b5acc47d87b98a18592138ad",
+    "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/client/web/divkit/src/utils/applyTemplate.ts"
+  },
+  {
+    "path": "client/web/divkit/src/components/Root.svelte",
+    "revision": "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7",
+    "sha256": "4c3358a9b69febbb5ceab2406b7984c5cf505a14a2f72282824b7ed7292e9335",
+    "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/client/web/divkit/src/components/Root.svelte"
+  },
+  {
+    "path": "client/web/divkit/tests/utils/applyTemplate.test.ts",
+    "revision": "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7",
+    "sha256": "9f512fbdd9669a74527c10e088ab7fd1580e2f4a5859f3d8392e237d58272635",
+    "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/client/web/divkit/tests/utils/applyTemplate.test.ts"
+  }
+]

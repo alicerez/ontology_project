@@ -1,0 +1,111 @@
+{
+  "$description": "translations.json#/div_video",
+  "allOf": [
+    {
+      "$ref": "div-base.json"
+    },
+    {
+      "properties": {
+        "type": {
+          "type": "string",
+          "enum": [
+            "video"
+          ]
+        },
+        "video_sources": {
+          "type": "array",
+          "$description": "translations.json#/div_video_sources",
+          "items": {
+            "$ref": "div-video-source.json"
+          }
+        },
+        "repeatable": {
+          "$ref": "common.json#/boolean_int",
+          "default_value": "false",
+          "$description": "translations.json#/div_video_repeatable"
+        },
+        "autostart": {
+          "$ref": "common.json#/boolean_int",
+          "default_value": "false",
+          "$description": "translations.json#/div_video_autostart"
+        },
+        "preload_required": {
+          "$ref": "common.json#/boolean_int",
+          "default_value": "false",
+          "$description": "translations.json#/div_video_preload_required",
+          "deprecated": true
+        },
+        "muted": {
+          "$ref": "common.json#/boolean_int",
+          "default_value": "false",
+          "$description": "translations.json#/div_video_muted"
+        },
+        "preview": {
+          "type": "string",
+          "$description": "translations.json#/div_video_preview"
+        },
+        "elapsed_time_variable": {
+          "$ref": "div-variable-name.json",
+          "$description": "translations.json#/div_video_elapsed_time_variable"
+        },
+        "resume_actions": {
+          "type": "array",
+          "items": {
+            "$ref": "div-action.json"
+          },
+          "$description": "translations.json#/div_video_resume_actions"
+        },
+        "pause_actions": {
+          "type": "array",
+          "items": {
+            "$ref": "div-action.json"
+          },
+          "$description": "translations.json#/div_video_pause_actions"
+        },
+        "end_actions": {
+          "type": "array",
+          "items": {
+            "$ref": "div-action.json"
+          },
+          "$description": "translations.json#/div_video_end_actions"
+        },
+        "buffering_actions": {
+          "type": "array",
+          "items": {
+            "$ref": "div-action.json"
+          },
+          "$description": "translations.json#/div_video_buffering_actions"
+        },
+        "fatal_actions": {
+          "type": "array",
+          "items": {
+            "$ref": "div-action.json"
+          },
+          "$description": "translations.json#/div_video_fatal_actions"
+        },
+        "player_settings_payload": {
+          "type": "object",
+          "additionalProperties": true,
+          "$description": "translations.json#/div_video_player_settings_payload"
+        },
+        "aspect": {
+          "$ref": "div-aspect.json",
+          "$description": "translations.json#/div_aspect"
+        },
+        "scale": {
+          "$ref": "div-video-scale.json",
+          "default_value": "fit",
+          "$description": "translations.json#/div_video_scale"
+        },
+        "playback_speed": {
+          "$ref": "common.json#/positive_number",
+          "default_value": "1.0",
+          "$description": "translations.json#/div_video_playback_speed"
+        }
+      }
+    }
+  ],
+  "required": [
+    "type"
+  ]
+}

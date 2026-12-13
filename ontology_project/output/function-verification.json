@@ -1,0 +1,75 @@
+{
+  "version": "0.8.0",
+  "revision": "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7",
+  "profile": "web-static-functions-v1",
+  "tests_passed": 178,
+  "function_tests": 37,
+  "reference_cases": 14,
+  "reference_kind": "synthetic overload cases compared with pinned funcs.ts, no callbacks executed",
+  "builtin_signatures": 225,
+  "modeled_builtin_return_types": 44,
+  "source_files": 15,
+  "demonstrations": {
+    "function-types": {
+      "status": "incomplete",
+      "function_definitions": 1,
+      "body_statuses": [
+        "typed"
+      ],
+      "resolved_call_links": 3,
+      "json_roundtrip": true
+    },
+    "function-return-error": {
+      "status": "fail",
+      "function_definitions": 1,
+      "body_statuses": [
+        "conflict"
+      ],
+      "resolved_call_links": 3,
+      "json_roundtrip": true
+    },
+    "function-isolation": {
+      "status": "incomplete",
+      "function_definitions": 1,
+      "body_statuses": [
+        "undetermined"
+      ],
+      "resolved_call_links": 2,
+      "json_roundtrip": true
+    },
+    "function-recursion": {
+      "status": "incomplete",
+      "function_definitions": 1,
+      "body_statuses": [
+        "undetermined"
+      ],
+      "resolved_call_links": 3,
+      "json_roundtrip": true
+    },
+    "function-overload-error": {
+      "status": "fail",
+      "function_definitions": 1,
+      "body_statuses": [
+        "typed"
+      ],
+      "resolved_call_links": 2,
+      "json_roundtrip": true
+    },
+    "function-template": {
+      "status": "incomplete",
+      "function_definitions": 1,
+      "body_statuses": [
+        "typed"
+      ],
+      "resolved_call_links": 3,
+      "json_roundtrip": true
+    }
+  },
+  "combined_graph_triples": 85305,
+  "combined_graph_union_verified": true,
+  "signature_registration_links_verified": 225,
+  "full_sdk_executed": false,
+  "function_values_evaluated": false,
+  "full_function_semantics": false,
+  "full_semantic_validation": false
+}

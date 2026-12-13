@@ -1,0 +1,2647 @@
+{
+  "dataset_id": "warehouse-scenarios-v1",
+  "dataset_sha256": "e723963a8914feb1ce3954cfaaa890b3ee739c8f728f02e7d7b50eaaa5462128",
+  "status": "unannotated",
+  "annotator": null,
+  "reviewed_at": null,
+  "scales": {
+    "relevance": {
+      "0": "нерелевантен",
+      "1": "частично релевантен",
+      "2": "релевантен"
+    },
+    "applicability": [
+      "applicable",
+      "incompatible",
+      "undetermined"
+    ]
+  },
+  "scope": "Relevance to query; applicability to all stated conditions and context, not only encoded rules. null means not annotated, undetermined is an explicit judgment.",
+  "scenarios": [
+    {
+      "scenario_id": "S01",
+      "no_relevant_component": null,
+      "judgments": [
+        {
+          "component": "container",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "custom",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "gallery",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "gif",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "grid",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "image",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "indicator",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "input",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "pager",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "select",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "separator",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "slider",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "state",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "switch",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "tabs",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "text",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "video",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "scenario_id": "S02",
+      "no_relevant_component": null,
+      "judgments": [
+        {
+          "component": "container",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "custom",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "gallery",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "gif",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "grid",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "image",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "indicator",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "input",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "pager",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "select",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "separator",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "slider",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "state",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "switch",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "tabs",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "text",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "video",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "scenario_id": "S03",
+      "no_relevant_component": null,
+      "judgments": [
+        {
+          "component": "container",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "custom",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "gallery",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "gif",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "grid",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "image",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "indicator",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "input",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "pager",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "select",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "separator",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "slider",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "state",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "switch",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "tabs",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "text",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "video",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "scenario_id": "S04",
+      "no_relevant_component": null,
+      "judgments": [
+        {
+          "component": "container",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "custom",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "gallery",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "gif",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "grid",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "image",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "indicator",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "input",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "pager",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "select",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "separator",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "slider",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "state",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "switch",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "tabs",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "text",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "video",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "scenario_id": "S05",
+      "no_relevant_component": null,
+      "judgments": [
+        {
+          "component": "container",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "custom",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "gallery",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "gif",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "grid",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "image",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "indicator",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "input",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "pager",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "select",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "separator",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "slider",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "state",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "switch",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "tabs",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "text",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "video",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "scenario_id": "S06",
+      "no_relevant_component": null,
+      "judgments": [
+        {
+          "component": "container",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "custom",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "gallery",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "gif",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "grid",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "image",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "indicator",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "input",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "pager",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "select",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "separator",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "slider",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "state",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "switch",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "tabs",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "text",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "video",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "scenario_id": "S07",
+      "no_relevant_component": null,
+      "judgments": [
+        {
+          "component": "container",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "custom",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "gallery",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "gif",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "grid",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "image",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "indicator",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "input",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "pager",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "select",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "separator",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "slider",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "state",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "switch",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "tabs",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "text",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "video",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "scenario_id": "S08",
+      "no_relevant_component": null,
+      "judgments": [
+        {
+          "component": "container",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "custom",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "gallery",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "gif",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "grid",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "image",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "indicator",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "input",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "pager",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "select",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "separator",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "slider",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "state",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "switch",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "tabs",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "text",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "video",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "scenario_id": "S09",
+      "no_relevant_component": null,
+      "judgments": [
+        {
+          "component": "container",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "custom",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "gallery",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "gif",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "grid",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "image",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "indicator",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "input",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "pager",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "select",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "separator",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "slider",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "state",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "switch",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "tabs",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "text",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "video",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "scenario_id": "S10",
+      "no_relevant_component": null,
+      "judgments": [
+        {
+          "component": "container",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "custom",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "gallery",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "gif",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "grid",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "image",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "indicator",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "input",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "pager",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "select",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "separator",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "slider",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "state",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "switch",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "tabs",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "text",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "video",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "scenario_id": "S11",
+      "no_relevant_component": null,
+      "judgments": [
+        {
+          "component": "container",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "custom",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "gallery",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "gif",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "grid",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "image",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "indicator",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "input",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "pager",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "select",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "separator",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "slider",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "state",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "switch",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "tabs",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "text",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "video",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "scenario_id": "S12",
+      "no_relevant_component": null,
+      "judgments": [
+        {
+          "component": "container",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "custom",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "gallery",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "gif",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "grid",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "image",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "indicator",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "input",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "pager",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "select",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "separator",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "slider",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "state",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "switch",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "tabs",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "text",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "video",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "scenario_id": "S13",
+      "no_relevant_component": null,
+      "judgments": [
+        {
+          "component": "container",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "custom",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "gallery",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "gif",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "grid",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "image",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "indicator",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "input",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "pager",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "select",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "separator",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "slider",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "state",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "switch",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "tabs",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "text",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "video",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "scenario_id": "S14",
+      "no_relevant_component": null,
+      "judgments": [
+        {
+          "component": "container",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "custom",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "gallery",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "gif",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "grid",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "image",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "indicator",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "input",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "pager",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "select",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "separator",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "slider",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "state",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "switch",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "tabs",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "text",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "video",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "scenario_id": "S15",
+      "no_relevant_component": null,
+      "judgments": [
+        {
+          "component": "container",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "custom",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "gallery",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "gif",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "grid",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "image",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "indicator",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "input",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "pager",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "select",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "separator",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "slider",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "state",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "switch",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "tabs",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "text",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "video",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "scenario_id": "S16",
+      "no_relevant_component": null,
+      "judgments": [
+        {
+          "component": "container",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "custom",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "gallery",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "gif",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "grid",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "image",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "indicator",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "input",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "pager",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "select",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "separator",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "slider",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "state",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "switch",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "tabs",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "text",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "video",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "scenario_id": "S17",
+      "no_relevant_component": null,
+      "judgments": [
+        {
+          "component": "container",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "custom",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "gallery",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "gif",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "grid",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "image",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "indicator",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "input",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "pager",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "select",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "separator",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "slider",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "state",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "switch",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "tabs",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "text",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "video",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "scenario_id": "S18",
+      "no_relevant_component": null,
+      "judgments": [
+        {
+          "component": "container",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "custom",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "gallery",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "gif",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "grid",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "image",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "indicator",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "input",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "pager",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "select",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "separator",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "slider",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "state",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "switch",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "tabs",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "text",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "video",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "scenario_id": "S19",
+      "no_relevant_component": null,
+      "judgments": [
+        {
+          "component": "container",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "custom",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "gallery",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "gif",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "grid",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "image",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "indicator",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "input",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "pager",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "select",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "separator",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "slider",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "state",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "switch",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "tabs",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "text",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "video",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "scenario_id": "S20",
+      "no_relevant_component": null,
+      "judgments": [
+        {
+          "component": "container",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "custom",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "gallery",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "gif",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "grid",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "image",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "indicator",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "input",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "pager",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "select",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "separator",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "slider",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "state",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "switch",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "tabs",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "text",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "video",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "scenario_id": "S19-present",
+      "no_relevant_component": null,
+      "judgments": [
+        {
+          "component": "container",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "custom",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "gallery",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "gif",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "grid",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "image",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "indicator",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "input",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "pager",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "select",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "separator",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "slider",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "state",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "switch",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "tabs",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "text",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        },
+        {
+          "component": "video",
+          "relevance": null,
+          "applicability": null,
+          "rationale": null,
+          "evidence": []
+        }
+      ]
+    }
+  ]
+}

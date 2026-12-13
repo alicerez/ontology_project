@@ -1,0 +1,505 @@
+{
+  "$description": "translations.json#/div_text",
+  "codegen": {
+    "divan": {
+      "forced_properties_order": [
+        "text"
+      ]
+    }
+  },
+  "definitions": {
+    "range": {
+      "type": "object",
+      "properties": {
+        "start": {
+          "$ref": "common.json#/non_negative_integer",
+          "default_value": "0",
+          "$description": "translations.json#/div_text_range_start"
+        },
+        "end": {
+          "$ref": "common.json#/positive_integer",
+          "$description": "translations.json#/div_text_range_end"
+        },
+        "alignment_vertical": {
+          "$ref": "div-text-alignment-vertical.json",
+          "$description": "translations.json#/div_text_range_alignment_vertical"
+        },
+        "baseline_offset": {
+          "type": "number",
+          "$description": "translations.json#/div_text_range_baseline_offset",
+          "default_value": "0"
+        },
+        "font_size": {
+          "$ref": "common.json#/non_negative_integer",
+          "$description": "translations.json#/div_font_size"
+        },
+        "font_family": {
+          "type": "string",
+          "$description": "translations.json#/div_font_family"
+        },
+        "font_size_unit": {
+          "$ref": "div-size-unit.json",
+          "default_value": "sp",
+          "$description": "translations.json#/div_font_size_unit"
+        },
+        "font_feature_settings": {
+          "type": "string",
+          "$description": "translations.json#/div_font_feature_settings"
+        },
+        "font_variation_settings": {
+          "type": "dict",
+          "$description": "translations.json#/div_font_variation_settings"
+        },
+        "letter_spacing": {
+          "type": "number",
+          "$description": "translations.json#/div_text_range_letter_spacing"
+        },
+        "font_weight": {
+          "$ref": "div-font-weight.json",
+          "$description": "translations.json#/div_font_weight"
+        },
+        "font_weight_value": {
+          "$ref": "common.json#/positive_integer",
+          "$description": "translations.json#/div_font_weight_value"
+        },
+        "text_color": {
+          "$ref": "common.json#/color",
+          "$description": "translations.json#/div_text_range_text_color"
+        },
+        "underline": {
+          "$ref": "div-line-style.json",
+          "$description": "translations.json#/div_text_range_underline"
+        },
+        "strike": {
+          "$ref": "div-line-style.json",
+          "$description": "translations.json#/div_text_range_strike"
+        },
+        "actions": {
+          "type": "array",
+          "items": {
+            "$ref": "div-action.json"
+          },
+          "$description": "translations.json#/div_text_range_actions"
+        },
+        "line_height": {
+          "$ref": "common.json#/non_negative_integer",
+          "$description": "translations.json#/div_text_range_line_height"
+        },
+        "top_offset": {
+          "$ref": "common.json#/non_negative_integer",
+          "$description": "translations.json#/div_text_range_top_offset"
+        },
+        "border": {
+          "$ref": "div-text-range-border.json",
+          "$description": "translations.json#/div_text_range_border"
+        },
+        "background": {
+          "$ref": "div-text-range-background.json",
+          "$description": "translations.json#/div_text_range_background"
+        },
+        "text_shadow": {
+          "$ref": "div-shadow.json",
+          "$description": "translations.json#/div_text_range_shadow"
+        },
+        "mask": {
+          "$ref": "div-text-range-mask.json",
+          "$description": "translations.json#/div_text_range_mask"
+        }
+      },
+      "$description": "translations.json#/div_text_range"
+    },
+    "range_builder": {
+      "type": "object",
+      "properties": {
+        "data": {
+          "type": "array",
+          "$description": "translations.json#/div_text_range_builder_data"
+        },
+        "data_element_name": {
+          "type": "string",
+          "default_value": "it",
+          "supports_expressions": false,
+          "$description": "translations.json#/div_text_range_builder_data_element_name"
+        },
+        "prototypes": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "properties": {
+              "selector": {
+                "$ref": "common.json#/boolean_int",
+                "default_value": "true",
+                "$description": "translations.json#/div_text_range_builder_prototype_selector"
+              },
+              "range": {
+                "$ref": "#/definitions/range",
+                "$description": "translations.json#/div_text_range_builder_prototype_range"
+              }
+            },
+            "required": [
+              "range"
+            ]
+          },
+          "$description": "translations.json#/div_text_range_builder_prototypes"
+        }
+      },
+      "required": [
+        "data",
+        "prototypes"
+      ],
+      "$description": "translations.json#/div_text_range_builder"
+    },
+    "image_builder": {
+      "type": "object",
+      "properties": {
+        "data": {
+          "type": "array",
+          "$description": "translations.json#/div_text_image_builder_data"
+        },
+        "data_element_name": {
+          "type": "string",
+          "default_value": "it",
+          "supports_expressions": false,
+          "$description": "translations.json#/div_text_image_builder_data_element_name"
+        },
+        "prototypes": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "properties": {
+              "selector": {
+                "$ref": "common.json#/boolean_int",
+                "default_value": "true",
+                "$description": "translations.json#/div_text_image_builder_prototype_selector"
+              },
+              "image": {
+                "$ref": "#/definitions/image",
+                "$description": "translations.json#/div_text_image_builder_prototype_image"
+              }
+            },
+            "required": [
+              "image"
+            ]
+          },
+          "$description": "translations.json#/div_text_image_builder_prototypes"
+        }
+      },
+      "required": [
+        "data",
+        "prototypes"
+      ],
+      "$description": "translations.json#/div_text_image_builder"
+    },
+    "image": {
+      "type": "object",
+      "properties": {
+        "start": {
+          "$ref": "common.json#/non_negative_integer",
+          "$description": "translations.json#/div_text_image_start"
+        },
+        "url": {
+          "$ref": "common.json#/url",
+          "$description": "translations.json#/div_text_image_url"
+        },
+        "width": {
+          "$ref": "div-fixed-size.json",
+          "default_value": "{\"type\": \"fixed\",\"value\":20}",
+          "$description": "translations.json#/div_text_image_width"
+        },
+        "height": {
+          "$ref": "div-fixed-size.json",
+          "default_value": "{\"type\": \"fixed\",\"value\":20}",
+          "$description": "translations.json#/div_text_image_height"
+        },
+        "tint_color": {
+          "$ref": "common.json#/color",
+          "$description": "translations.json#/div_text_image_tint_color"
+        },
+        "tint_mode": {
+          "$ref": "div-blend-mode.json",
+          "default_value": "source_in",
+          "$description": "translations.json#/div_text_image_tint_mode"
+        },
+        "preload_required": {
+          "$ref": "common.json#/boolean_int",
+          "default_value": "false",
+          "$description": "translations.json#/div_image_base_preload_required",
+          "deprecated": true
+        },
+        "accessibility": {
+          "type": "object",
+          "properties": {
+            "description": {
+              "type": "string",
+              "$description": "translations.json#/div_accessibility_description"
+            },
+            "type": {
+              "type": "string",
+              "enum": [
+                "none",
+                "button",
+                "image",
+                "text",
+                "auto"
+              ],
+              "default_value": "auto",
+              "supports_expressions": false,
+              "$description": "translations.json#/div_accessibility_type"
+            }
+          },
+          "platforms": [
+            "android",
+            "web"
+          ],
+          "unsupported_platforms": {
+            "ios": "There is no direct implementation, no plans for support."
+          }
+        },
+        "alignment_vertical": {
+          "$ref": "div-text-alignment-vertical.json",
+          "default_value": "center",
+          "$description": "translations.json#/div_text_image_alignment_vertical"
+        },
+        "baseline_offset": {
+          "type": "number",
+          "$description": "translations.json#/div_text_image_baseline_offset",
+          "platforms": [
+            "web"
+          ]
+        },
+        "indexing_direction": {
+          "type": "string",
+          "enum": [
+            "normal",
+            "reversed"
+          ],
+          "default_value": "normal",
+          "$description": "translations.json#/div_text_image_indexing_direction"
+        }
+      },
+      "required": [
+        "url",
+        "start"
+      ],
+      "$description": "translations.json#/div_text_image"
+    },
+    "ellipsis": {
+      "type": "object",
+      "properties": {
+        "text": {
+          "type": "string",
+          "$description": "translations.json#/div_text_ellipsis_text"
+        },
+        "actions": {
+          "type": "array",
+          "items": {
+            "$ref": "div-action.json"
+          },
+          "$description": "translations.json#/div_text_ellipsis_actions"
+        },
+        "ranges": {
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/range"
+          },
+          "$description": "translations.json#/div_text_ellipsis_ranges"
+        },
+        "range_builder": {
+          "$ref": "#/definitions/range_builder",
+          "platforms": [
+            "android",
+            "ios"
+          ],
+          "unsupported_platforms": {
+            "web": "Ellipsis is not supported."
+          }
+        },
+        "images": {
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/image"
+          },
+          "$description": "translations.json#/div_text_ellipsis_images"
+        },
+        "image_builder": {
+          "$ref": "#/definitions/image_builder",
+          "platforms": [
+            "android",
+            "ios"
+          ],
+          "unsupported_platforms": {
+            "web": "Ellipsis is not supported."
+          }
+        }
+      },
+      "required": [
+        "text"
+      ],
+      "$description": "translations.json#/div_text_ellipsis",
+      "platforms": [
+        "android",
+        "ios"
+      ],
+      "unsupported_platforms": {
+        "web": "There is no css implementation for this."
+      }
+    }
+  },
+  "allOf": [
+    {
+      "$ref": "div-base.json"
+    },
+    {
+      "$ref": "div-actionable.json"
+    },
+    {
+      "$ref": "div-font-base.json"
+    },
+    {
+      "properties": {
+        "type": {
+          "type": "string",
+          "enum": [
+            "text"
+          ]
+        },
+        "font_feature_settings": {
+          "type": "string",
+          "$description": "translations.json#/div_font_feature_settings"
+        },
+        "line_height": {
+          "$ref": "common.json#/non_negative_integer",
+          "$description": "translations.json#/div_text_line_height"
+        },
+        "max_lines": {
+          "$ref": "common.json#/non_negative_integer",
+          "$description": "translations.json#/div_text_max_lines"
+        },
+        "min_hidden_lines": {
+          "$ref": "common.json#/non_negative_integer",
+          "$description": "translations.json#/div_text_min_hidden_lines",
+          "platforms": [
+            "android",
+            "ios"
+          ],
+          "unsupported_platforms": {
+            "web": "There is no css implementation for this."
+          }
+        },
+        "auto_ellipsize": {
+          "$ref": "common.json#/boolean_int",
+          "$description": "translations.json#/div_text_auto_ellipsize"
+        },
+        "text_alignment_horizontal": {
+          "$ref": "div-alignment-horizontal.json",
+          "default_value": "start",
+          "$description": "translations.json#/div_text_text_alignment_horizontal"
+        },
+        "text_alignment_vertical": {
+          "$ref": "div-alignment-vertical.json",
+          "default_value": "top",
+          "$description": "translations.json#/div_text_text_alignment_vertical"
+        },
+        "focused_text_color": {
+          "$ref": "common.json#/color",
+          "$description": "translations.json#/div_text_focused_text_color"
+        },
+        "text_gradient": {
+          "$ref": "div-text-gradient.json",
+          "$description": "translations.json#/div_text_text_gradient"
+        },
+        "text": {
+          "type": "string",
+          "$description": "translations.json#/div_text_text"
+        },
+        "underline": {
+          "$ref": "div-line-style.json",
+          "default_value": "none",
+          "$description": "translations.json#/div_text_underline"
+        },
+        "strike": {
+          "$ref": "div-line-style.json",
+          "default_value": "none",
+          "$description": "translations.json#/div_text_strike"
+        },
+        "ranges": {
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/range"
+          },
+          "$description": "translations.json#/div_text_ranges"
+        },
+        "range_builder": {
+          "$ref": "#/definitions/range_builder"
+        },
+        "images": {
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/image"
+          },
+          "$description": "translations.json#/div_text_images"
+        },
+        "image_builder": {
+          "$ref": "#/definitions/image_builder"
+        },
+        "ellipsis": {
+          "$ref": "#/definitions/ellipsis"
+        },
+        "selectable": {
+          "$ref": "common.json#/boolean_int",
+          "default_value": "false",
+          "$description": "translations.json#/div_text_selectable"
+        },
+        "tighten_width": {
+          "$ref": "common.json#/boolean_int",
+          "default_value": "false",
+          "$description": "translations.json#/div_text_tighten_width",
+          "platforms": [
+            "android",
+            "ios"
+          ],
+          "unsupported_platforms": {
+            "web": "There is no css implementation for this."
+          }
+        },
+        "truncate": {
+          "type": "string",
+          "enum": [
+            "none",
+            "start",
+            "end",
+            "middle"
+          ],
+          "default_value": "end",
+          "$description": "translations.json#/div_text_truncate",
+          "platforms": [
+            "android",
+            "ios"
+          ],
+          "unsupported_platforms": {
+            "web": "There is no css implementation for this."
+          }
+        },
+        "truncate_policy": {
+          "type": "string",
+          "enum": [
+            "grapheme",
+            "word"
+          ],
+          "default_value": "grapheme",
+          "$description": "translations.json#/div_text_truncate_policy"
+        },
+        "text_shadow": {
+          "$ref": "div-shadow.json",
+          "$description": "translations.json#/div_text_shadow"
+        }
+      }
+    }
+  ],
+  "required": [
+    "type",
+    "text"
+  ]
+}

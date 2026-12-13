@@ -1,0 +1,293 @@
+[
+  {
+    "expression": "@{1 + 2 * 3}",
+    "synthetic": true,
+    "reference": {
+      "type": "integer",
+      "value": "7"
+    },
+    "analysis": {
+      "inferred_type": "integer",
+      "type_status": "inferred",
+      "conflicts": [],
+      "unknown": [],
+      "calls": []
+    }
+  },
+  {
+    "expression": "@{1 + 2.5}",
+    "synthetic": true,
+    "reference": {
+      "type": "number",
+      "value": 3.5
+    },
+    "analysis": {
+      "inferred_type": "number",
+      "type_status": "inferred",
+      "conflicts": [],
+      "unknown": [],
+      "calls": []
+    }
+  },
+  {
+    "expression": "@{5 / 2}",
+    "synthetic": true,
+    "reference": {
+      "type": "integer",
+      "value": "2"
+    },
+    "analysis": {
+      "inferred_type": "integer",
+      "type_status": "inferred",
+      "conflicts": [],
+      "unknown": [],
+      "calls": []
+    }
+  },
+  {
+    "expression": "@{'a' + 'b'}",
+    "synthetic": true,
+    "reference": {
+      "type": "string",
+      "value": "ab"
+    },
+    "analysis": {
+      "inferred_type": "string",
+      "type_status": "inferred",
+      "conflicts": [],
+      "unknown": [],
+      "calls": []
+    }
+  },
+  {
+    "expression": "@{1 < 2.0}",
+    "synthetic": true,
+    "reference": {
+      "type": "boolean",
+      "value": 1
+    },
+    "analysis": {
+      "inferred_type": "boolean",
+      "type_status": "inferred",
+      "conflicts": [],
+      "unknown": [],
+      "calls": []
+    }
+  },
+  {
+    "expression": "@{1 == 1.0}",
+    "synthetic": true,
+    "reference": {
+      "type": "boolean",
+      "value": 1
+    },
+    "analysis": {
+      "inferred_type": "boolean",
+      "type_status": "inferred",
+      "conflicts": [],
+      "unknown": [],
+      "calls": []
+    }
+  },
+  {
+    "expression": "@{!false}",
+    "synthetic": true,
+    "reference": {
+      "type": "boolean",
+      "value": 1
+    },
+    "analysis": {
+      "inferred_type": "boolean",
+      "type_status": "inferred",
+      "conflicts": [],
+      "unknown": [],
+      "calls": []
+    }
+  },
+  {
+    "expression": "@{-2}",
+    "synthetic": true,
+    "reference": {
+      "type": "integer",
+      "value": "-2"
+    },
+    "analysis": {
+      "inferred_type": "integer",
+      "type_status": "inferred",
+      "conflicts": [],
+      "unknown": [],
+      "calls": []
+    }
+  },
+  {
+    "expression": "@{'a' - 'b'}",
+    "synthetic": true,
+    "reference": {
+      "type": "error",
+      "value": "Failed to evaluate ['a' - 'b']. Operator '-' cannot be applied to String type."
+    },
+    "analysis": {
+      "inferred_type": null,
+      "type_status": "conflict",
+      "conflicts": [
+        {
+          "code": "BINARY_OPERATOR_TYPE",
+          "ast_pointer": "",
+          "conditional": false
+        }
+      ],
+      "unknown": [],
+      "calls": []
+    }
+  },
+  {
+    "expression": "@{true + false}",
+    "synthetic": true,
+    "reference": {
+      "type": "error",
+      "value": "Failed to evaluate [true + false]. Operator '+' cannot be applied to Boolean type."
+    },
+    "analysis": {
+      "inferred_type": null,
+      "type_status": "conflict",
+      "conflicts": [
+        {
+          "code": "BINARY_OPERATOR_TYPE",
+          "ast_pointer": "",
+          "conditional": false
+        }
+      ],
+      "unknown": [],
+      "calls": []
+    }
+  },
+  {
+    "expression": "@{1 == '1'}",
+    "synthetic": true,
+    "reference": {
+      "type": "error",
+      "value": "Failed to evaluate [1 == '1']. Operator '==' cannot be applied to different types: Integer and String."
+    },
+    "analysis": {
+      "inferred_type": null,
+      "type_status": "conflict",
+      "conflicts": [
+        {
+          "code": "BINARY_OPERAND_TYPES_DIFFER",
+          "ast_pointer": "",
+          "conditional": false
+        }
+      ],
+      "unknown": [],
+      "calls": []
+    }
+  },
+  {
+    "expression": "@{!1}",
+    "synthetic": true,
+    "reference": {
+      "type": "error",
+      "value": "Failed to evaluate [!1]. A Boolean is expected after a unary not."
+    },
+    "analysis": {
+      "inferred_type": null,
+      "type_status": "conflict",
+      "conflicts": [
+        {
+          "code": "UNARY_OPERAND_TYPE",
+          "ast_pointer": "",
+          "conditional": false
+        }
+      ],
+      "unknown": [],
+      "calls": []
+    }
+  },
+  {
+    "expression": "@{'a' < 'b'}",
+    "synthetic": true,
+    "reference": {
+      "type": "error",
+      "value": "Failed to evaluate ['a' < 'b']. Operator '<' cannot be applied to String type."
+    },
+    "analysis": {
+      "inferred_type": null,
+      "type_status": "conflict",
+      "conflicts": [
+        {
+          "code": "BINARY_OPERATOR_TYPE",
+          "ast_pointer": "",
+          "conditional": false
+        }
+      ],
+      "unknown": [],
+      "calls": []
+    }
+  },
+  {
+    "expression": "@{false && (1 + true)}",
+    "synthetic": true,
+    "reference": {
+      "type": "boolean",
+      "value": 0
+    },
+    "analysis": {
+      "inferred_type": "boolean",
+      "type_status": "inferred",
+      "conflicts": [],
+      "unknown": [],
+      "calls": []
+    }
+  },
+  {
+    "expression": "@{true || missing}",
+    "synthetic": true,
+    "reference": {
+      "type": "boolean",
+      "value": 1
+    },
+    "analysis": {
+      "inferred_type": "boolean",
+      "type_status": "inferred",
+      "conflicts": [],
+      "unknown": [],
+      "calls": []
+    }
+  },
+  {
+    "expression": "@{true && 1}",
+    "synthetic": true,
+    "reference": {
+      "type": "error",
+      "value": "Failed to evaluate [true && 1]. Operator '&&' cannot be applied to different types: Boolean and Integer."
+    },
+    "analysis": {
+      "inferred_type": null,
+      "type_status": "conflict",
+      "conflicts": [
+        {
+          "code": "LOGICAL_RIGHT_TYPE",
+          "ast_pointer": "/right",
+          "conditional": false
+        }
+      ],
+      "unknown": [],
+      "calls": []
+    }
+  },
+  {
+    "expression": "@{x * 2}",
+    "synthetic": true,
+    "reference": {
+      "type": "number",
+      "value": 1
+    },
+    "analysis": {
+      "inferred_type": "number",
+      "type_status": "inferred",
+      "conflicts": [],
+      "unknown": [],
+      "calls": []
+    }
+  }
+]

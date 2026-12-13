@@ -1,0 +1,273 @@
+[
+  {
+    "definitions": [
+      {
+        "id": "0",
+        "args": [
+          {
+            "type": "integer"
+          }
+        ]
+      },
+      {
+        "id": "1",
+        "args": [
+          {
+            "type": "number"
+          }
+        ]
+      }
+    ],
+    "types": [
+      "integer"
+    ],
+    "exact_cache": false
+  },
+  {
+    "definitions": [
+      {
+        "id": "0",
+        "args": [
+          {
+            "type": "number"
+          }
+        ]
+      },
+      {
+        "id": "1",
+        "args": [
+          {
+            "type": "integer"
+          }
+        ]
+      }
+    ],
+    "types": [
+      "integer"
+    ],
+    "exact_cache": false
+  },
+  {
+    "definitions": [
+      {
+        "id": "0",
+        "args": [
+          {
+            "type": "number"
+          }
+        ]
+      }
+    ],
+    "types": [
+      "integer"
+    ],
+    "exact_cache": false
+  },
+  {
+    "definitions": [
+      {
+        "id": "0",
+        "args": [
+          {
+            "type": "integer"
+          }
+        ]
+      }
+    ],
+    "types": [
+      "number"
+    ],
+    "exact_cache": false
+  },
+  {
+    "definitions": [
+      {
+        "id": "0",
+        "args": [
+          {
+            "type": "number"
+          }
+        ]
+      },
+      {
+        "id": "1",
+        "args": [
+          {
+            "type": "number"
+          }
+        ]
+      }
+    ],
+    "types": [
+      "integer"
+    ],
+    "exact_cache": false
+  },
+  {
+    "definitions": [
+      {
+        "id": "0",
+        "args": [
+          {
+            "type": "number"
+          }
+        ]
+      },
+      {
+        "id": "1",
+        "args": [
+          {
+            "type": "number"
+          }
+        ]
+      }
+    ],
+    "types": [
+      "number"
+    ],
+    "exact_cache": true
+  },
+  {
+    "definitions": [
+      {
+        "id": "0",
+        "args": [
+          {
+            "type": "integer",
+            "isVararg": true
+          }
+        ]
+      }
+    ],
+    "types": [],
+    "exact_cache": false
+  },
+  {
+    "definitions": [
+      {
+        "id": "0",
+        "args": [
+          {
+            "type": "integer",
+            "isVararg": true
+          }
+        ]
+      }
+    ],
+    "types": [
+      "integer",
+      "integer"
+    ],
+    "exact_cache": false
+  },
+  {
+    "definitions": [
+      {
+        "id": "0",
+        "args": [
+          {
+            "type": "number",
+            "isVararg": true
+          }
+        ]
+      }
+    ],
+    "types": [
+      "integer",
+      "number"
+    ],
+    "exact_cache": false
+  },
+  {
+    "definitions": [
+      {
+        "id": "0",
+        "args": []
+      }
+    ],
+    "types": [],
+    "exact_cache": false
+  },
+  {
+    "definitions": [
+      {
+        "id": "0",
+        "args": []
+      }
+    ],
+    "types": [
+      "string"
+    ],
+    "exact_cache": false
+  },
+  {
+    "definitions": [
+      {
+        "id": "0",
+        "args": [
+          {
+            "type": "string"
+          },
+          {
+            "type": "integer"
+          }
+        ]
+      }
+    ],
+    "types": [
+      "string"
+    ],
+    "exact_cache": false
+  },
+  {
+    "definitions": [
+      {
+        "id": "0",
+        "args": [
+          {
+            "type": "string"
+          },
+          {
+            "type": "integer"
+          }
+        ]
+      }
+    ],
+    "types": [
+      "string",
+      "integer"
+    ],
+    "exact_cache": false
+  },
+  {
+    "definitions": [
+      {
+        "id": "0",
+        "args": [
+          {
+            "type": "number"
+          },
+          {
+            "type": "integer"
+          }
+        ]
+      },
+      {
+        "id": "1",
+        "args": [
+          {
+            "type": "integer"
+          },
+          {
+            "type": "number"
+          }
+        ]
+      }
+    ],
+    "types": [
+      "integer",
+      "integer"
+    ],
+    "exact_cache": false
+  }
+]

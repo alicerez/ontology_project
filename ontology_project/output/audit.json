@@ -1,0 +1,35 @@
+{
+  "mapping_version": "0.2.0",
+  "explicit_schema_nodes": 1376,
+  "effective_projections": 914,
+  "simple_conflicts": [],
+  "unbound_required": [
+    {
+      "owner": [
+        "div-action-scroll-by.json",
+        "/allOf/1"
+      ],
+      "names": [
+        "id"
+      ],
+      "has_alternatives": false,
+      "resolved_in_enclosing_allOf": true,
+      "enclosing_pointer": ""
+    },
+    {
+      "owner": [
+        "div-action-scroll-to.json",
+        "/allOf/1"
+      ],
+      "names": [
+        "id"
+      ],
+      "has_alternatives": false,
+      "resolved_in_enclosing_allOf": true,
+      "enclosing_pointer": ""
+    }
+  ],
+  "alternative_policy": "preserved, not flattened",
+  "platform_policy": "explicit declarations only; missing means unspecified",
+  "reasoner_consistency": "not checked"
+}

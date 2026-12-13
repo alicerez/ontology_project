@@ -1,0 +1,439 @@
+[
+  {
+    "fixture": {
+      "definitions": [
+        {
+          "id": "0",
+          "args": [
+            {
+              "type": "integer"
+            }
+          ]
+        },
+        {
+          "id": "1",
+          "args": [
+            {
+              "type": "number"
+            }
+          ]
+        }
+      ],
+      "types": [
+        "integer"
+      ],
+      "exact_cache": false
+    },
+    "reference": {
+      "status": "resolved",
+      "id": "0",
+      "conversions": 0
+    },
+    "actual": {
+      "status": "resolved",
+      "id": "0",
+      "conversions": 0
+    },
+    "equal": true
+  },
+  {
+    "fixture": {
+      "definitions": [
+        {
+          "id": "0",
+          "args": [
+            {
+              "type": "number"
+            }
+          ]
+        },
+        {
+          "id": "1",
+          "args": [
+            {
+              "type": "integer"
+            }
+          ]
+        }
+      ],
+      "types": [
+        "integer"
+      ],
+      "exact_cache": false
+    },
+    "reference": {
+      "status": "resolved",
+      "id": "1",
+      "conversions": 0
+    },
+    "actual": {
+      "status": "resolved",
+      "id": "1",
+      "conversions": 0
+    },
+    "equal": true
+  },
+  {
+    "fixture": {
+      "definitions": [
+        {
+          "id": "0",
+          "args": [
+            {
+              "type": "number"
+            }
+          ]
+        }
+      ],
+      "types": [
+        "integer"
+      ],
+      "exact_cache": false
+    },
+    "reference": {
+      "status": "resolved",
+      "id": "0",
+      "conversions": 1
+    },
+    "actual": {
+      "status": "resolved",
+      "id": "0",
+      "conversions": 1
+    },
+    "equal": true
+  },
+  {
+    "fixture": {
+      "definitions": [
+        {
+          "id": "0",
+          "args": [
+            {
+              "type": "integer"
+            }
+          ]
+        }
+      ],
+      "types": [
+        "number"
+      ],
+      "exact_cache": false
+    },
+    "reference": {
+      "status": "no_match"
+    },
+    "actual": {
+      "status": "no_match"
+    },
+    "equal": true
+  },
+  {
+    "fixture": {
+      "definitions": [
+        {
+          "id": "0",
+          "args": [
+            {
+              "type": "number"
+            }
+          ]
+        },
+        {
+          "id": "1",
+          "args": [
+            {
+              "type": "number"
+            }
+          ]
+        }
+      ],
+      "types": [
+        "integer"
+      ],
+      "exact_cache": false
+    },
+    "reference": {
+      "status": "resolved",
+      "id": "0",
+      "conversions": 1
+    },
+    "actual": {
+      "status": "resolved",
+      "id": "0",
+      "conversions": 1
+    },
+    "equal": true
+  },
+  {
+    "fixture": {
+      "definitions": [
+        {
+          "id": "0",
+          "args": [
+            {
+              "type": "number"
+            }
+          ]
+        },
+        {
+          "id": "1",
+          "args": [
+            {
+              "type": "number"
+            }
+          ]
+        }
+      ],
+      "types": [
+        "number"
+      ],
+      "exact_cache": true
+    },
+    "reference": {
+      "status": "resolved",
+      "id": "1",
+      "conversions": 0
+    },
+    "actual": {
+      "status": "resolved",
+      "id": "1",
+      "conversions": 0
+    },
+    "equal": true
+  },
+  {
+    "fixture": {
+      "definitions": [
+        {
+          "id": "0",
+          "args": [
+            {
+              "type": "integer",
+              "isVararg": true
+            }
+          ]
+        }
+      ],
+      "types": [],
+      "exact_cache": false
+    },
+    "reference": {
+      "status": "no_match"
+    },
+    "actual": {
+      "status": "no_match"
+    },
+    "equal": true
+  },
+  {
+    "fixture": {
+      "definitions": [
+        {
+          "id": "0",
+          "args": [
+            {
+              "type": "integer",
+              "isVararg": true
+            }
+          ]
+        }
+      ],
+      "types": [
+        "integer",
+        "integer"
+      ],
+      "exact_cache": false
+    },
+    "reference": {
+      "status": "resolved",
+      "id": "0",
+      "conversions": 0
+    },
+    "actual": {
+      "status": "resolved",
+      "id": "0",
+      "conversions": 0
+    },
+    "equal": true
+  },
+  {
+    "fixture": {
+      "definitions": [
+        {
+          "id": "0",
+          "args": [
+            {
+              "type": "number",
+              "isVararg": true
+            }
+          ]
+        }
+      ],
+      "types": [
+        "integer",
+        "number"
+      ],
+      "exact_cache": false
+    },
+    "reference": {
+      "status": "resolved",
+      "id": "0",
+      "conversions": 1
+    },
+    "actual": {
+      "status": "resolved",
+      "id": "0",
+      "conversions": 1
+    },
+    "equal": true
+  },
+  {
+    "fixture": {
+      "definitions": [
+        {
+          "id": "0",
+          "args": []
+        }
+      ],
+      "types": [],
+      "exact_cache": false
+    },
+    "reference": {
+      "status": "resolved",
+      "id": "0",
+      "conversions": 0
+    },
+    "actual": {
+      "status": "resolved",
+      "id": "0",
+      "conversions": 0
+    },
+    "equal": true
+  },
+  {
+    "fixture": {
+      "definitions": [
+        {
+          "id": "0",
+          "args": []
+        }
+      ],
+      "types": [
+        "string"
+      ],
+      "exact_cache": false
+    },
+    "reference": {
+      "status": "no_match"
+    },
+    "actual": {
+      "status": "no_match"
+    },
+    "equal": true
+  },
+  {
+    "fixture": {
+      "definitions": [
+        {
+          "id": "0",
+          "args": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "integer"
+            }
+          ]
+        }
+      ],
+      "types": [
+        "string"
+      ],
+      "exact_cache": false
+    },
+    "reference": {
+      "status": "no_match"
+    },
+    "actual": {
+      "status": "no_match"
+    },
+    "equal": true
+  },
+  {
+    "fixture": {
+      "definitions": [
+        {
+          "id": "0",
+          "args": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "integer"
+            }
+          ]
+        }
+      ],
+      "types": [
+        "string",
+        "integer"
+      ],
+      "exact_cache": false
+    },
+    "reference": {
+      "status": "resolved",
+      "id": "0",
+      "conversions": 0
+    },
+    "actual": {
+      "status": "resolved",
+      "id": "0",
+      "conversions": 0
+    },
+    "equal": true
+  },
+  {
+    "fixture": {
+      "definitions": [
+        {
+          "id": "0",
+          "args": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "integer"
+            }
+          ]
+        },
+        {
+          "id": "1",
+          "args": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "number"
+            }
+          ]
+        }
+      ],
+      "types": [
+        "integer",
+        "integer"
+      ],
+      "exact_cache": false
+    },
+    "reference": {
+      "status": "resolved",
+      "id": "0",
+      "conversions": 1
+    },
+    "actual": {
+      "status": "resolved",
+      "id": "0",
+      "conversions": 1
+    },
+    "equal": true
+  }
+]

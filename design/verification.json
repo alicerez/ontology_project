@@ -1,0 +1,12 @@
+{
+  "date": "2026-11-15",
+  "openapi_json_parse": "pass",
+  "local_references": "pass",
+  "path_parameters": "pass",
+  "operation_id_uniqueness": "pass",
+  "required_property_names": "pass",
+  "source_files_json_parse": 193,
+  "source_sha256_verified": 193,
+  "full_openapi_validator": "not run: package not installed",
+  "runtime_api_tests": "not applicable: design only"
+}

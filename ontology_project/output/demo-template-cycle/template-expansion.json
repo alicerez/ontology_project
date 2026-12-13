@@ -1,0 +1,33 @@
+{
+  "profile": "web-static-component-templates-v1",
+  "revision": "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7",
+  "status": "fail",
+  "complete": false,
+  "errors": [
+    {
+      "code": "TEMPLATE_INHERITANCE_CYCLE",
+      "instance_pointer": "/card/states/0/div",
+      "schema_file": "",
+      "schema_pointer": "",
+      "message": "Цикл наследования шаблона: a"
+    }
+  ],
+  "skipped": [],
+  "steps": [
+    {
+      "component_pointer": "/card/states/0/div",
+      "template_name": "a",
+      "template_pointer": "/templates/a",
+      "usage_pointer": "/card/states/0/div"
+    },
+    {
+      "component_pointer": "/card/states/0/div",
+      "template_name": "b",
+      "template_pointer": "/templates/b",
+      "usage_pointer": "/templates/a"
+    }
+  ],
+  "expanded_document": null,
+  "provenance": {},
+  "input_sha256": "24624430dce5858ca544e26ded61565f7090dd316e5036c6f9ac9f8274cc502a"
+}

@@ -1,0 +1,941 @@
+{
+  "review": {
+    "author": "Алиса Резник",
+    "author_review_date": "28.11.2026",
+    "import_client_date": "2026-11-29",
+    "source_snapshot": "AUTHOR-REVIEW-FILLED-2026-11-28.md",
+    "source_sha256": "0067a32688ce96eec1731e3bfe3eed0fdc1e9ce30505b30705a0a0d8ec8dbb15",
+    "decision_count": 18,
+    "scope": "Only selected decisions are author-reviewed. Other pair labels remain inherited assistant assessments.",
+    "annotation_origin": "assistant-prepared, selectively author-reviewed; not independent expert annotation"
+  },
+  "decisions": [
+    {
+      "decision_id": "S01",
+      "answer": "А",
+      "selected_option": "`input = 0`, поле ввода неуместно.",
+      "description": "Показать адрес склада и время начала смены. Данные уже получены; нужно только текстовое отображение.",
+      "expectation": "Основной ответ: `text = 2`. Альтернатива: заранее заполненный `input` с отключённым редактированием.",
+      "comment": ""
+    },
+    {
+      "decision_id": "S02",
+      "answer": "А",
+      "selected_option": "`gif = 0`, GIF-компонент не нужен.",
+      "description": "Показать фотографию входа на склад по известному адресу. Загрузка фотографии пользователем не нужна.",
+      "expectation": "Основной ответ: `image = 2`. Альтернатива `gif` требует GIF-источник; формат фотографии не задан.",
+      "comment": ""
+    },
+    {
+      "decision_id": "S05",
+      "answer": "А",
+      "selected_option": "`select = 0`, нужен именно переключатель.",
+      "description": "Включить или выключить напоминания о сменах. Сохранение настройки и отправку уведомлений выполняет приложение.",
+      "expectation": "Основной ответ: `switch = 2`. Альтернатива: `select` с двумя пунктами «Включены» и «Выключены».",
+      "comment": ""
+    },
+    {
+      "decision_id": "S07.1",
+      "answer": "Б",
+      "selected_option": "обязательно не более одной страницы за один жест; уточнить условие и отдельно проверить применимость `gallery`.",
+      "description": "Горизонтально перелистывать шаги инструкции по одному.",
+      "expectation": "`pager` и `gallery` поддерживают постраничный режим. Для `pager` есть настройка ограничения числа пролистываемых страниц за жест; такое ограничение для `gallery` пока не подтверждено.",
+      "comment": ""
+    },
+    {
+      "decision_id": "S07.2",
+      "answer": "Б",
+      "selected_option": "`tabs/state = 1`, частичные решения с дополнительной настройкой. Если оценки различаются, укажите их в комментарии.",
+      "description": "Та же инструкция с горизонтальным постраничным просмотром.",
+      "expectation": "Дополнительные альтернативы: `tabs` и `state` с отдельно организованной навигацией.",
+      "comment": ""
+    },
+    {
+      "decision_id": "S08",
+      "answer": "А",
+      "selected_option": "`gallery = 0`, нужна обычная раскладка.",
+      "description": "Разместить название склада, адрес и время друг под другом. Вложенные элементы уже заданы.",
+      "expectation": "Основные ответы: вертикальный `container` и `grid` с одним столбцом. Спорная альтернатива: вертикальная `gallery`, которая добавляет прокрутку.",
+      "comment": ""
+    },
+    {
+      "decision_id": "S09",
+      "answer": "А",
+      "selected_option": "`container = 0`, нужно явное задание числа столбцов.",
+      "description": "Разместить готовые карточки видов работ в два столбца.",
+      "expectation": "Основные ответы: `grid` и плиточная `gallery`. Альтернатива: `container` с переносом строк и рассчитанной шириной карточек.",
+      "comment": ""
+    },
+    {
+      "decision_id": "S10",
+      "answer": "В",
+      "selected_option": "принимается только готовый интерфейс вкладок; `tabs = 2`, остальные `0`.",
+      "description": "Разделить смены на предстоящие и завершённые с переключением между разделами. Каждый раздел содержит свою коллекцию.",
+      "expectation": "Основной ответ: `tabs`. Альтернативы: страницы `pager/gallery` или состояния `state`. Видимые названия вкладок пока явно не требуются.",
+      "comment": ""
+    },
+    {
+      "decision_id": "S12",
+      "answer": "А",
+      "selected_option": "`text = 0`, нужен визуальный индикатор страниц.",
+      "description": "Показать текущий шаг инструкции, уже реализованной через пейджер.",
+      "expectation": "Основной ответ: связанный с пейджером `indicator`. Альтернатива: `text` с надписью «Шаг 2 из 3». Получение и обновление номера шага для текста отдельно не заданы.",
+      "comment": ""
+    },
+    {
+      "decision_id": "S13",
+      "answer": "Б",
+      "selected_option": "`tabs = 1`, близкий, но менее подходящий вариант.",
+      "description": "Показать карточки смен, которые можно листать вбок. Режим прокрутки не уточнён.",
+      "expectation": "Основные ответы: `gallery` и `pager`. Спорная альтернатива: `tabs` с переключением содержимого свайпом.",
+      "comment": ""
+    },
+    {
+      "decision_id": "S14",
+      "answer": "А",
+      "selected_option": "нужен именно ползунок; `slider = 2`, остальные `0`.",
+      "description": "Выбрать максимальное расстояние до склада от 1 до 30 км. Поиск складов выполняется отдельно.",
+      "expectation": "Основной ответ: `slider`. Альтернативы: `select` со значениями 1–30 и числовой `input`. Шаг выбора не определён; числовая клавиатура не доказывает проверку диапазона.",
+      "comment": ""
+    },
+    {
+      "decision_id": "S16",
+      "answer": "А",
+      "selected_option": "`custom = 0`, ищем готовый компонент сканирования.",
+      "description": "Считать камерой штрихкод пропуска при входе на объект.",
+      "expectation": "`custom` позволяет подключить нативную реализацию. Наличие готового сканера и разрешений камеры неизвестно.",
+      "comment": ""
+    },
+    {
+      "decision_id": "S17",
+      "answer": "А",
+      "selected_option": "`select = 2`, применимость — недостаточно сведений; функциональное соответствие оцениваем отдельно.",
+      "description": "Выбрать один склад из списка на Android и iOS.",
+      "expectation": "`select` соответствует одиночному выбору. Полная платформенная применимость не проверена.",
+      "comment": ""
+    },
+    {
+      "decision_id": "S18.1",
+      "answer": "А",
+      "selected_option": "`select/switch = 0`, обязательное условие не выполнено.",
+      "description": "Отметить несколько складов одним готовым компонентом. Композиция нескольких элементов не допускается условиями.",
+      "expectation": "`select` поддерживает одиночный выбор; один `switch` хранит одно булево состояние. Они несовместимы с условиями. Спорной остаётся текстовая релевантность.",
+      "comment": ""
+    },
+    {
+      "decision_id": "S18.2",
+      "answer": "А",
+      "selected_option": "`custom = 0`, готовой реализации нет.",
+      "description": "Тот же множественный выбор складов одним готовым компонентом.",
+      "expectation": "Спорная альтернатива: `custom`. Конкретная реализация множественного выбора не предоставлена.",
+      "comment": ""
+    },
+    {
+      "decision_id": "S19",
+      "answer": "А",
+      "selected_option": "сохранить результат и обязательность внешней переменной.",
+      "description": "Ввести причину отмены смены. Обязательна внешняя глобальная переменная `cancellation_reason`, но переданный контекст пуст.",
+      "expectation": "`input` релевантен запросу. Предложенная оценка: релевантность `2`, применимость — несовместим из-за нарушенного условия контекста.",
+      "comment": ""
+    },
+    {
+      "decision_id": "S20",
+      "answer": "А",
+      "selected_option": "сохранить запрос за пределами назначения каталога UI-компонентов.",
+      "description": "Перевести заработанные деньги на банковский счёт. Требуется сама финансовая операция, а не её отображение или элемент управления.",
+      "expectation": "Предложено: все UI-компоненты имеют релевантность `0`. Возможности внешних реализаций неизвестны; их отсутствие не доказано.",
+      "comment": ""
+    },
+    {
+      "decision_id": "S19-present",
+      "answer": "А",
+      "selected_option": "достаточно проверки наличия переменной; сохранить результат.",
+      "description": "Ввести причину отмены; обязательная внешняя глобальная переменная `cancellation_reason` объявлена. Дополнительный парный случай к S19.",
+      "expectation": "Предложено: `input = 2`, применим на уровне выбора типа. Наличие переменной подтверждено контекстом; привязка конкретного поля отдельно не проверена.",
+      "comment": ""
+    }
+  ],
+  "changes": [
+    {
+      "scenario_id": "S01",
+      "component": "input",
+      "field": "relevance",
+      "before": 1,
+      "after": 0,
+      "decision_id": "S01",
+      "author_reviewed": true,
+      "reason": "Автор выбрала А в S01: `input = 0`, поле ввода неуместно.. Оценка input: 0."
+    },
+    {
+      "scenario_id": "S02",
+      "component": "gif",
+      "field": "relevance",
+      "before": 1,
+      "after": 0,
+      "decision_id": "S02",
+      "author_reviewed": true,
+      "reason": "Автор выбрала А в S02: `gif = 0`, GIF-компонент не нужен.. Оценка gif: 0."
+    },
+    {
+      "scenario_id": "S05",
+      "component": "select",
+      "field": "relevance",
+      "before": 1,
+      "after": 0,
+      "decision_id": "S05",
+      "author_reviewed": true,
+      "reason": "Автор выбрала А в S05: `select = 0`, нужен именно переключатель.. Оценка select: 0."
+    },
+    {
+      "scenario_id": "S08",
+      "component": "gallery",
+      "field": "relevance",
+      "before": 1,
+      "after": 0,
+      "decision_id": "S08",
+      "author_reviewed": true,
+      "reason": "Автор выбрала А в S08: `gallery = 0`, нужна обычная раскладка.. Оценка gallery: 0."
+    },
+    {
+      "scenario_id": "S09",
+      "component": "container",
+      "field": "relevance",
+      "before": 1,
+      "after": 0,
+      "decision_id": "S09",
+      "author_reviewed": true,
+      "reason": "Автор выбрала А в S09: `container = 0`, нужно явное задание числа столбцов.. Оценка container: 0."
+    },
+    {
+      "scenario_id": "S12",
+      "component": "text",
+      "field": "relevance",
+      "before": 1,
+      "after": 0,
+      "decision_id": "S12",
+      "author_reviewed": true,
+      "reason": "Автор выбрала А в S12: `text = 0`, нужен визуальный индикатор страниц.. Оценка text: 0."
+    },
+    {
+      "scenario_id": "S16",
+      "component": "custom",
+      "field": "relevance",
+      "before": 1,
+      "after": 0,
+      "decision_id": "S16",
+      "author_reviewed": true,
+      "reason": "Автор выбрала А в S16: `custom = 0`, ищем готовый компонент сканирования.. Оценка custom: 0."
+    },
+    {
+      "scenario_id": "S07",
+      "component": "tabs",
+      "field": "relevance",
+      "before": 1,
+      "after": 1,
+      "decision_id": "S07.2",
+      "author_reviewed": true,
+      "reason": "Автор выбрала Б в S07.2: `tabs/state = 1`, частичные решения с дополнительной настройкой. Если оценки различаются, укажите их в комментарии.. Оценка tabs: 1."
+    },
+    {
+      "scenario_id": "S07",
+      "component": "state",
+      "field": "relevance",
+      "before": 1,
+      "after": 1,
+      "decision_id": "S07.2",
+      "author_reviewed": true,
+      "reason": "Автор выбрала Б в S07.2: `tabs/state = 1`, частичные решения с дополнительной настройкой. Если оценки различаются, укажите их в комментарии.. Оценка state: 1."
+    },
+    {
+      "scenario_id": "S10",
+      "component": "container",
+      "field": "relevance",
+      "before": 0,
+      "after": 0,
+      "decision_id": "S10",
+      "author_reviewed": true,
+      "reason": "Автор выбрала В в S10: принимается только готовый интерфейс вкладок; `tabs = 2`, остальные `0`.. Оценка container: 0."
+    },
+    {
+      "scenario_id": "S10",
+      "component": "custom",
+      "field": "relevance",
+      "before": 0,
+      "after": 0,
+      "decision_id": "S10",
+      "author_reviewed": true,
+      "reason": "Автор выбрала В в S10: принимается только готовый интерфейс вкладок; `tabs = 2`, остальные `0`.. Оценка custom: 0."
+    },
+    {
+      "scenario_id": "S10",
+      "component": "gallery",
+      "field": "relevance",
+      "before": 1,
+      "after": 0,
+      "decision_id": "S10",
+      "author_reviewed": true,
+      "reason": "Автор выбрала В в S10: принимается только готовый интерфейс вкладок; `tabs = 2`, остальные `0`.. Оценка gallery: 0."
+    },
+    {
+      "scenario_id": "S10",
+      "component": "gif",
+      "field": "relevance",
+      "before": 0,
+      "after": 0,
+      "decision_id": "S10",
+      "author_reviewed": true,
+      "reason": "Автор выбрала В в S10: принимается только готовый интерфейс вкладок; `tabs = 2`, остальные `0`.. Оценка gif: 0."
+    },
+    {
+      "scenario_id": "S10",
+      "component": "grid",
+      "field": "relevance",
+      "before": 0,
+      "after": 0,
+      "decision_id": "S10",
+      "author_reviewed": true,
+      "reason": "Автор выбрала В в S10: принимается только готовый интерфейс вкладок; `tabs = 2`, остальные `0`.. Оценка grid: 0."
+    },
+    {
+      "scenario_id": "S10",
+      "component": "image",
+      "field": "relevance",
+      "before": 0,
+      "after": 0,
+      "decision_id": "S10",
+      "author_reviewed": true,
+      "reason": "Автор выбрала В в S10: принимается только готовый интерфейс вкладок; `tabs = 2`, остальные `0`.. Оценка image: 0."
+    },
+    {
+      "scenario_id": "S10",
+      "component": "indicator",
+      "field": "relevance",
+      "before": 0,
+      "after": 0,
+      "decision_id": "S10",
+      "author_reviewed": true,
+      "reason": "Автор выбрала В в S10: принимается только готовый интерфейс вкладок; `tabs = 2`, остальные `0`.. Оценка indicator: 0."
+    },
+    {
+      "scenario_id": "S10",
+      "component": "input",
+      "field": "relevance",
+      "before": 0,
+      "after": 0,
+      "decision_id": "S10",
+      "author_reviewed": true,
+      "reason": "Автор выбрала В в S10: принимается только готовый интерфейс вкладок; `tabs = 2`, остальные `0`.. Оценка input: 0."
+    },
+    {
+      "scenario_id": "S10",
+      "component": "pager",
+      "field": "relevance",
+      "before": 1,
+      "after": 0,
+      "decision_id": "S10",
+      "author_reviewed": true,
+      "reason": "Автор выбрала В в S10: принимается только готовый интерфейс вкладок; `tabs = 2`, остальные `0`.. Оценка pager: 0."
+    },
+    {
+      "scenario_id": "S10",
+      "component": "select",
+      "field": "relevance",
+      "before": 0,
+      "after": 0,
+      "decision_id": "S10",
+      "author_reviewed": true,
+      "reason": "Автор выбрала В в S10: принимается только готовый интерфейс вкладок; `tabs = 2`, остальные `0`.. Оценка select: 0."
+    },
+    {
+      "scenario_id": "S10",
+      "component": "separator",
+      "field": "relevance",
+      "before": 0,
+      "after": 0,
+      "decision_id": "S10",
+      "author_reviewed": true,
+      "reason": "Автор выбрала В в S10: принимается только готовый интерфейс вкладок; `tabs = 2`, остальные `0`.. Оценка separator: 0."
+    },
+    {
+      "scenario_id": "S10",
+      "component": "slider",
+      "field": "relevance",
+      "before": 0,
+      "after": 0,
+      "decision_id": "S10",
+      "author_reviewed": true,
+      "reason": "Автор выбрала В в S10: принимается только готовый интерфейс вкладок; `tabs = 2`, остальные `0`.. Оценка slider: 0."
+    },
+    {
+      "scenario_id": "S10",
+      "component": "state",
+      "field": "relevance",
+      "before": 1,
+      "after": 0,
+      "decision_id": "S10",
+      "author_reviewed": true,
+      "reason": "Автор выбрала В в S10: принимается только готовый интерфейс вкладок; `tabs = 2`, остальные `0`.. Оценка state: 0."
+    },
+    {
+      "scenario_id": "S10",
+      "component": "switch",
+      "field": "relevance",
+      "before": 0,
+      "after": 0,
+      "decision_id": "S10",
+      "author_reviewed": true,
+      "reason": "Автор выбрала В в S10: принимается только готовый интерфейс вкладок; `tabs = 2`, остальные `0`.. Оценка switch: 0."
+    },
+    {
+      "scenario_id": "S10",
+      "component": "tabs",
+      "field": "relevance",
+      "before": 2,
+      "after": 2,
+      "decision_id": "S10",
+      "author_reviewed": true,
+      "reason": "Автор выбрала В в S10: принимается только готовый интерфейс вкладок; `tabs = 2`, остальные `0`.. Оценка tabs: 2."
+    },
+    {
+      "scenario_id": "S10",
+      "component": "text",
+      "field": "relevance",
+      "before": 0,
+      "after": 0,
+      "decision_id": "S10",
+      "author_reviewed": true,
+      "reason": "Автор выбрала В в S10: принимается только готовый интерфейс вкладок; `tabs = 2`, остальные `0`.. Оценка text: 0."
+    },
+    {
+      "scenario_id": "S10",
+      "component": "video",
+      "field": "relevance",
+      "before": 0,
+      "after": 0,
+      "decision_id": "S10",
+      "author_reviewed": true,
+      "reason": "Автор выбрала В в S10: принимается только готовый интерфейс вкладок; `tabs = 2`, остальные `0`.. Оценка video: 0."
+    },
+    {
+      "scenario_id": "S13",
+      "component": "tabs",
+      "field": "relevance",
+      "before": 1,
+      "after": 1,
+      "decision_id": "S13",
+      "author_reviewed": true,
+      "reason": "Автор выбрала Б в S13: `tabs = 1`, близкий, но менее подходящий вариант.. Оценка tabs: 1."
+    },
+    {
+      "scenario_id": "S14",
+      "component": "container",
+      "field": "relevance",
+      "before": 0,
+      "after": 0,
+      "decision_id": "S14",
+      "author_reviewed": true,
+      "reason": "Автор выбрала А в S14: нужен именно ползунок; `slider = 2`, остальные `0`.. Оценка container: 0."
+    },
+    {
+      "scenario_id": "S14",
+      "component": "custom",
+      "field": "relevance",
+      "before": 0,
+      "after": 0,
+      "decision_id": "S14",
+      "author_reviewed": true,
+      "reason": "Автор выбрала А в S14: нужен именно ползунок; `slider = 2`, остальные `0`.. Оценка custom: 0."
+    },
+    {
+      "scenario_id": "S14",
+      "component": "gallery",
+      "field": "relevance",
+      "before": 0,
+      "after": 0,
+      "decision_id": "S14",
+      "author_reviewed": true,
+      "reason": "Автор выбрала А в S14: нужен именно ползунок; `slider = 2`, остальные `0`.. Оценка gallery: 0."
+    },
+    {
+      "scenario_id": "S14",
+      "component": "gif",
+      "field": "relevance",
+      "before": 0,
+      "after": 0,
+      "decision_id": "S14",
+      "author_reviewed": true,
+      "reason": "Автор выбрала А в S14: нужен именно ползунок; `slider = 2`, остальные `0`.. Оценка gif: 0."
+    },
+    {
+      "scenario_id": "S14",
+      "component": "grid",
+      "field": "relevance",
+      "before": 0,
+      "after": 0,
+      "decision_id": "S14",
+      "author_reviewed": true,
+      "reason": "Автор выбрала А в S14: нужен именно ползунок; `slider = 2`, остальные `0`.. Оценка grid: 0."
+    },
+    {
+      "scenario_id": "S14",
+      "component": "image",
+      "field": "relevance",
+      "before": 0,
+      "after": 0,
+      "decision_id": "S14",
+      "author_reviewed": true,
+      "reason": "Автор выбрала А в S14: нужен именно ползунок; `slider = 2`, остальные `0`.. Оценка image: 0."
+    },
+    {
+      "scenario_id": "S14",
+      "component": "indicator",
+      "field": "relevance",
+      "before": 0,
+      "after": 0,
+      "decision_id": "S14",
+      "author_reviewed": true,
+      "reason": "Автор выбрала А в S14: нужен именно ползунок; `slider = 2`, остальные `0`.. Оценка indicator: 0."
+    },
+    {
+      "scenario_id": "S14",
+      "component": "input",
+      "field": "relevance",
+      "before": 1,
+      "after": 0,
+      "decision_id": "S14",
+      "author_reviewed": true,
+      "reason": "Автор выбрала А в S14: нужен именно ползунок; `slider = 2`, остальные `0`.. Оценка input: 0."
+    },
+    {
+      "scenario_id": "S14",
+      "component": "pager",
+      "field": "relevance",
+      "before": 0,
+      "after": 0,
+      "decision_id": "S14",
+      "author_reviewed": true,
+      "reason": "Автор выбрала А в S14: нужен именно ползунок; `slider = 2`, остальные `0`.. Оценка pager: 0."
+    },
+    {
+      "scenario_id": "S14",
+      "component": "select",
+      "field": "relevance",
+      "before": 1,
+      "after": 0,
+      "decision_id": "S14",
+      "author_reviewed": true,
+      "reason": "Автор выбрала А в S14: нужен именно ползунок; `slider = 2`, остальные `0`.. Оценка select: 0."
+    },
+    {
+      "scenario_id": "S14",
+      "component": "separator",
+      "field": "relevance",
+      "before": 0,
+      "after": 0,
+      "decision_id": "S14",
+      "author_reviewed": true,
+      "reason": "Автор выбрала А в S14: нужен именно ползунок; `slider = 2`, остальные `0`.. Оценка separator: 0."
+    },
+    {
+      "scenario_id": "S14",
+      "component": "slider",
+      "field": "relevance",
+      "before": 2,
+      "after": 2,
+      "decision_id": "S14",
+      "author_reviewed": true,
+      "reason": "Автор выбрала А в S14: нужен именно ползунок; `slider = 2`, остальные `0`.. Оценка slider: 2."
+    },
+    {
+      "scenario_id": "S14",
+      "component": "state",
+      "field": "relevance",
+      "before": 0,
+      "after": 0,
+      "decision_id": "S14",
+      "author_reviewed": true,
+      "reason": "Автор выбрала А в S14: нужен именно ползунок; `slider = 2`, остальные `0`.. Оценка state: 0."
+    },
+    {
+      "scenario_id": "S14",
+      "component": "switch",
+      "field": "relevance",
+      "before": 0,
+      "after": 0,
+      "decision_id": "S14",
+      "author_reviewed": true,
+      "reason": "Автор выбрала А в S14: нужен именно ползунок; `slider = 2`, остальные `0`.. Оценка switch: 0."
+    },
+    {
+      "scenario_id": "S14",
+      "component": "tabs",
+      "field": "relevance",
+      "before": 0,
+      "after": 0,
+      "decision_id": "S14",
+      "author_reviewed": true,
+      "reason": "Автор выбрала А в S14: нужен именно ползунок; `slider = 2`, остальные `0`.. Оценка tabs: 0."
+    },
+    {
+      "scenario_id": "S14",
+      "component": "text",
+      "field": "relevance",
+      "before": 0,
+      "after": 0,
+      "decision_id": "S14",
+      "author_reviewed": true,
+      "reason": "Автор выбрала А в S14: нужен именно ползунок; `slider = 2`, остальные `0`.. Оценка text: 0."
+    },
+    {
+      "scenario_id": "S14",
+      "component": "video",
+      "field": "relevance",
+      "before": 0,
+      "after": 0,
+      "decision_id": "S14",
+      "author_reviewed": true,
+      "reason": "Автор выбрала А в S14: нужен именно ползунок; `slider = 2`, остальные `0`.. Оценка video: 0."
+    },
+    {
+      "scenario_id": "S17",
+      "component": "select",
+      "field": "relevance",
+      "before": 2,
+      "after": 2,
+      "decision_id": "S17",
+      "author_reviewed": true,
+      "reason": "Автор выбрала А в S17: `select = 2`, применимость — недостаточно сведений; функциональное соответствие оцениваем отдельно.. Оценка select: 2."
+    },
+    {
+      "scenario_id": "S17",
+      "component": "select",
+      "field": "applicability",
+      "before": "undetermined",
+      "after": "undetermined",
+      "decision_id": "S17",
+      "author_reviewed": true,
+      "reason": "Автор сохранила функциональную релевантность отдельно от платформенной неопределённости. Работа всей конфигурации на двух SDK не проверена."
+    },
+    {
+      "scenario_id": "S18",
+      "component": "select",
+      "field": "relevance",
+      "before": 1,
+      "after": 0,
+      "decision_id": "S18.1",
+      "author_reviewed": true,
+      "reason": "Автор выбрала А в S18.1: `select/switch = 0`, обязательное условие не выполнено.. Оценка select: 0."
+    },
+    {
+      "scenario_id": "S18",
+      "component": "switch",
+      "field": "relevance",
+      "before": 1,
+      "after": 0,
+      "decision_id": "S18.1",
+      "author_reviewed": true,
+      "reason": "Автор выбрала А в S18.1: `select/switch = 0`, обязательное условие не выполнено.. Оценка switch: 0."
+    },
+    {
+      "scenario_id": "S18",
+      "component": "custom",
+      "field": "relevance",
+      "before": 1,
+      "after": 0,
+      "decision_id": "S18.2",
+      "author_reviewed": true,
+      "reason": "Автор выбрала А в S18.2: `custom = 0`, готовой реализации нет.. Оценка custom: 0."
+    },
+    {
+      "scenario_id": "S19",
+      "component": "input",
+      "field": "relevance",
+      "before": 2,
+      "after": 2,
+      "decision_id": "S19",
+      "author_reviewed": true,
+      "reason": "Автор выбрала А в S19: сохранить результат и обязательность внешней переменной.. Оценка input: 2."
+    },
+    {
+      "scenario_id": "S19",
+      "component": "input",
+      "field": "applicability",
+      "before": "incompatible",
+      "after": "incompatible",
+      "decision_id": "S19",
+      "author_reviewed": true,
+      "reason": "Автор сохранила проверку наличия обязательной внешней глобальной cancellation_reason: переменная отсутствует; создавать её при оценке нельзя."
+    },
+    {
+      "scenario_id": "S19-present",
+      "component": "input",
+      "field": "relevance",
+      "before": 2,
+      "after": 2,
+      "decision_id": "S19-present",
+      "author_reviewed": true,
+      "reason": "Автор выбрала А в S19-present: достаточно проверки наличия переменной; сохранить результат.. Оценка input: 2."
+    },
+    {
+      "scenario_id": "S19-present",
+      "component": "input",
+      "field": "applicability",
+      "before": "applicable",
+      "after": "applicable",
+      "decision_id": "S19-present",
+      "author_reviewed": true,
+      "reason": "Автор сохранила проверку наличия обязательной внешней глобальной cancellation_reason: переменная объявлена. Привязка экземпляра не проверяется."
+    },
+    {
+      "scenario_id": "S20",
+      "component": "container",
+      "field": "relevance",
+      "before": 0,
+      "after": 0,
+      "decision_id": "S20",
+      "author_reviewed": true,
+      "reason": "Автор выбрала А в S20: сохранить запрос за пределами назначения каталога UI-компонентов.. Оценка container: 0."
+    },
+    {
+      "scenario_id": "S20",
+      "component": "custom",
+      "field": "relevance",
+      "before": 0,
+      "after": 0,
+      "decision_id": "S20",
+      "author_reviewed": true,
+      "reason": "Автор выбрала А в S20: сохранить запрос за пределами назначения каталога UI-компонентов.. Оценка custom: 0."
+    },
+    {
+      "scenario_id": "S20",
+      "component": "gallery",
+      "field": "relevance",
+      "before": 0,
+      "after": 0,
+      "decision_id": "S20",
+      "author_reviewed": true,
+      "reason": "Автор выбрала А в S20: сохранить запрос за пределами назначения каталога UI-компонентов.. Оценка gallery: 0."
+    },
+    {
+      "scenario_id": "S20",
+      "component": "gif",
+      "field": "relevance",
+      "before": 0,
+      "after": 0,
+      "decision_id": "S20",
+      "author_reviewed": true,
+      "reason": "Автор выбрала А в S20: сохранить запрос за пределами назначения каталога UI-компонентов.. Оценка gif: 0."
+    },
+    {
+      "scenario_id": "S20",
+      "component": "grid",
+      "field": "relevance",
+      "before": 0,
+      "after": 0,
+      "decision_id": "S20",
+      "author_reviewed": true,
+      "reason": "Автор выбрала А в S20: сохранить запрос за пределами назначения каталога UI-компонентов.. Оценка grid: 0."
+    },
+    {
+      "scenario_id": "S20",
+      "component": "image",
+      "field": "relevance",
+      "before": 0,
+      "after": 0,
+      "decision_id": "S20",
+      "author_reviewed": true,
+      "reason": "Автор выбрала А в S20: сохранить запрос за пределами назначения каталога UI-компонентов.. Оценка image: 0."
+    },
+    {
+      "scenario_id": "S20",
+      "component": "indicator",
+      "field": "relevance",
+      "before": 0,
+      "after": 0,
+      "decision_id": "S20",
+      "author_reviewed": true,
+      "reason": "Автор выбрала А в S20: сохранить запрос за пределами назначения каталога UI-компонентов.. Оценка indicator: 0."
+    },
+    {
+      "scenario_id": "S20",
+      "component": "input",
+      "field": "relevance",
+      "before": 0,
+      "after": 0,
+      "decision_id": "S20",
+      "author_reviewed": true,
+      "reason": "Автор выбрала А в S20: сохранить запрос за пределами назначения каталога UI-компонентов.. Оценка input: 0."
+    },
+    {
+      "scenario_id": "S20",
+      "component": "pager",
+      "field": "relevance",
+      "before": 0,
+      "after": 0,
+      "decision_id": "S20",
+      "author_reviewed": true,
+      "reason": "Автор выбрала А в S20: сохранить запрос за пределами назначения каталога UI-компонентов.. Оценка pager: 0."
+    },
+    {
+      "scenario_id": "S20",
+      "component": "select",
+      "field": "relevance",
+      "before": 0,
+      "after": 0,
+      "decision_id": "S20",
+      "author_reviewed": true,
+      "reason": "Автор выбрала А в S20: сохранить запрос за пределами назначения каталога UI-компонентов.. Оценка select: 0."
+    },
+    {
+      "scenario_id": "S20",
+      "component": "separator",
+      "field": "relevance",
+      "before": 0,
+      "after": 0,
+      "decision_id": "S20",
+      "author_reviewed": true,
+      "reason": "Автор выбрала А в S20: сохранить запрос за пределами назначения каталога UI-компонентов.. Оценка separator: 0."
+    },
+    {
+      "scenario_id": "S20",
+      "component": "slider",
+      "field": "relevance",
+      "before": 0,
+      "after": 0,
+      "decision_id": "S20",
+      "author_reviewed": true,
+      "reason": "Автор выбрала А в S20: сохранить запрос за пределами назначения каталога UI-компонентов.. Оценка slider: 0."
+    },
+    {
+      "scenario_id": "S20",
+      "component": "state",
+      "field": "relevance",
+      "before": 0,
+      "after": 0,
+      "decision_id": "S20",
+      "author_reviewed": true,
+      "reason": "Автор выбрала А в S20: сохранить запрос за пределами назначения каталога UI-компонентов.. Оценка state: 0."
+    },
+    {
+      "scenario_id": "S20",
+      "component": "switch",
+      "field": "relevance",
+      "before": 0,
+      "after": 0,
+      "decision_id": "S20",
+      "author_reviewed": true,
+      "reason": "Автор выбрала А в S20: сохранить запрос за пределами назначения каталога UI-компонентов.. Оценка switch: 0."
+    },
+    {
+      "scenario_id": "S20",
+      "component": "tabs",
+      "field": "relevance",
+      "before": 0,
+      "after": 0,
+      "decision_id": "S20",
+      "author_reviewed": true,
+      "reason": "Автор выбрала А в S20: сохранить запрос за пределами назначения каталога UI-компонентов.. Оценка tabs: 0."
+    },
+    {
+      "scenario_id": "S20",
+      "component": "text",
+      "field": "relevance",
+      "before": 0,
+      "after": 0,
+      "decision_id": "S20",
+      "author_reviewed": true,
+      "reason": "Автор выбрала А в S20: сохранить запрос за пределами назначения каталога UI-компонентов.. Оценка text: 0."
+    },
+    {
+      "scenario_id": "S20",
+      "component": "video",
+      "field": "relevance",
+      "before": 0,
+      "after": 0,
+      "decision_id": "S20",
+      "author_reviewed": true,
+      "reason": "Автор выбрала А в S20: сохранить запрос за пределами назначения каталога UI-компонентов.. Оценка video: 0."
+    },
+    {
+      "scenario_id": "S05",
+      "component": "select",
+      "field": "applicability",
+      "before": "applicable",
+      "after": "undetermined",
+      "decision_id": "S05",
+      "author_reviewed": false,
+      "reason": "Теперь нужен именно переключатель двух состояний. Список позволяет выбрать состояние, но соответствие требуемому виду управления не подтверждается."
+    },
+    {
+      "scenario_id": "S07",
+      "component": "gallery",
+      "field": "applicability",
+      "before": "applicable",
+      "after": "undetermined",
+      "decision_id": "S07.1",
+      "author_reviewed": false,
+      "reason": "Подтверждён paging, но лимит не более одной страницы за жест по рассмотренным источникам не установлен."
+    },
+    {
+      "scenario_id": "S10",
+      "component": "gallery",
+      "field": "applicability",
+      "before": "applicable",
+      "after": "undetermined",
+      "decision_id": "S10",
+      "author_reviewed": false,
+      "reason": "Страницы gallery не подтверждают наличие требуемого готового интерфейса вкладок."
+    },
+    {
+      "scenario_id": "S10",
+      "component": "pager",
+      "field": "applicability",
+      "before": "applicable",
+      "after": "undetermined",
+      "decision_id": "S10",
+      "author_reviewed": false,
+      "reason": "Страницы pager не подтверждают наличие требуемого готового интерфейса вкладок."
+    },
+    {
+      "scenario_id": "S07",
+      "component": "pager",
+      "field": "applicability",
+      "before": "applicable",
+      "after": "applicable",
+      "decision_id": "S07.1",
+      "author_reviewed": false,
+      "reason": "Уточнение выполняется при multi_page_scroll=false: схема явно описывает запрет пролистывания более одной страницы за свайп. Требуются остальные обязательные настройки pager; SDK не запускался."
+    }
+  ],
+  "changed_relevance_values": 15,
+  "changed_applicability_values": 4,
+  "changed_scenario_conditions": [
+    "S05",
+    "S07",
+    "S08",
+    "S09",
+    "S10",
+    "S12",
+    "S14",
+    "S16",
+    "S19-present"
+  ],
+  "counts": {
+    "primary_pairs": 340,
+    "paired_control_pairs": 17,
+    "total_pairs": 357,
+    "relevance": {
+      "0": 330,
+      "2": 22,
+      "1": 5
+    },
+    "applicability": {
+      "undetermined": 317,
+      "applicable": 20,
+      "incompatible": 20
+    },
+    "pairs_with_author_reviewed_fields": 67,
+    "pairs_without_author_reviewed_fields": 290,
+    "author_reviewed_fields": 70
+  }
+}

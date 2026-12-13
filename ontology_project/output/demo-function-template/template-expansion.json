@@ -1,0 +1,172 @@
+{
+  "profile": "web-static-component-templates-v1",
+  "revision": "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7",
+  "status": "expanded",
+  "complete": true,
+  "errors": [],
+  "skipped": [],
+  "steps": [
+    {
+      "component_pointer": "/card/states/0/div",
+      "template_name": "label",
+      "template_pointer": "/templates/label",
+      "usage_pointer": "/card/states/0/div"
+    }
+  ],
+  "expanded_document": {
+    "card": {
+      "log_id": "functions_demo",
+      "states": [
+        {
+          "state_id": 0,
+          "div": {
+            "type": "text",
+            "text": "@{toUpperCase(label)}",
+            "alpha": "@{normalize(1)}",
+            "variables": [
+              {
+                "name": "label",
+                "type": "string",
+                "value": "Комментарий"
+              },
+              {
+                "name": "opacity",
+                "type": "number",
+                "value": 1
+              }
+            ],
+            "functions": [
+              {
+                "name": "normalize",
+                "arguments": [
+                  {
+                    "name": "x",
+                    "type": "number"
+                  }
+                ],
+                "return_type": "number",
+                "body": "@{abs(x) / 2}"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "provenance": {
+    "": {
+      "source_pointer": "",
+      "parameter_pointers": []
+    },
+    "/card": {
+      "source_pointer": "/card",
+      "parameter_pointers": []
+    },
+    "/card/log_id": {
+      "source_pointer": "/card/log_id",
+      "parameter_pointers": []
+    },
+    "/card/states": {
+      "source_pointer": "/card/states",
+      "parameter_pointers": []
+    },
+    "/card/states/0": {
+      "source_pointer": "/card/states/0",
+      "parameter_pointers": []
+    },
+    "/card/states/0/state_id": {
+      "source_pointer": "/card/states/0/state_id",
+      "parameter_pointers": []
+    },
+    "/card/states/0/div": {
+      "source_pointer": "/templates/label",
+      "parameter_pointers": []
+    },
+    "/card/states/0/div/type": {
+      "source_pointer": "/templates/label/type",
+      "parameter_pointers": []
+    },
+    "/card/states/0/div/text": {
+      "source_pointer": "/templates/label/text",
+      "parameter_pointers": []
+    },
+    "/card/states/0/div/alpha": {
+      "source_pointer": "/templates/label/alpha",
+      "parameter_pointers": []
+    },
+    "/card/states/0/div/variables": {
+      "source_pointer": "/templates/label/variables",
+      "parameter_pointers": []
+    },
+    "/card/states/0/div/variables/0": {
+      "source_pointer": "/templates/label/variables/0",
+      "parameter_pointers": []
+    },
+    "/card/states/0/div/variables/0/name": {
+      "source_pointer": "/templates/label/variables/0/name",
+      "parameter_pointers": []
+    },
+    "/card/states/0/div/variables/0/type": {
+      "source_pointer": "/templates/label/variables/0/type",
+      "parameter_pointers": []
+    },
+    "/card/states/0/div/variables/0/value": {
+      "source_pointer": "/templates/label/variables/0/value",
+      "parameter_pointers": []
+    },
+    "/card/states/0/div/variables/1": {
+      "source_pointer": "/templates/label/variables/1",
+      "parameter_pointers": []
+    },
+    "/card/states/0/div/variables/1/name": {
+      "source_pointer": "/templates/label/variables/1/name",
+      "parameter_pointers": []
+    },
+    "/card/states/0/div/variables/1/type": {
+      "source_pointer": "/templates/label/variables/1/type",
+      "parameter_pointers": []
+    },
+    "/card/states/0/div/variables/1/value": {
+      "source_pointer": "/templates/label/variables/1/value",
+      "parameter_pointers": []
+    },
+    "/card/states/0/div/functions": {
+      "source_pointer": "/templates/label/functions",
+      "parameter_pointers": []
+    },
+    "/card/states/0/div/functions/0": {
+      "source_pointer": "/templates/label/functions/0",
+      "parameter_pointers": []
+    },
+    "/card/states/0/div/functions/0/name": {
+      "source_pointer": "/templates/label/functions/0/name",
+      "parameter_pointers": []
+    },
+    "/card/states/0/div/functions/0/arguments": {
+      "source_pointer": "/templates/label/functions/0/arguments",
+      "parameter_pointers": []
+    },
+    "/card/states/0/div/functions/0/arguments/0": {
+      "source_pointer": "/templates/label/functions/0/arguments/0",
+      "parameter_pointers": []
+    },
+    "/card/states/0/div/functions/0/arguments/0/name": {
+      "source_pointer": "/templates/label/functions/0/arguments/0/name",
+      "parameter_pointers": []
+    },
+    "/card/states/0/div/functions/0/arguments/0/type": {
+      "source_pointer": "/templates/label/functions/0/arguments/0/type",
+      "parameter_pointers": []
+    },
+    "/card/states/0/div/functions/0/return_type": {
+      "source_pointer": "/templates/label/functions/0/return_type",
+      "parameter_pointers": []
+    },
+    "/card/states/0/div/functions/0/body": {
+      "source_pointer": "/templates/label/functions/0/body",
+      "parameter_pointers": []
+    }
+  },
+  "input_sha256": "244cdecbc64f8b4e2c3fc1d26223cd49e748c86d0e120577a26334378e78e098",
+  "expanded_sha256": "fb6f0a21539d9849c0c70f0160afbefceecc3747437039d611203b3f6982d9fe"
+}

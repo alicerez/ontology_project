@@ -1,0 +1,65 @@
+{
+  "profile": "web-static-expression-types-v1",
+  "revision": "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7",
+  "context_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+  "expressions": [
+    {
+      "instance_pointer": "/text",
+      "source": "@{false && (1 + true)}",
+      "schema_locations": [
+        {
+          "file": "div-text.json",
+          "pointer": "/allOf/3/properties/text"
+        }
+      ],
+      "expected_schema_types": [
+        "string"
+      ],
+      "scope_id": "local:",
+      "dependencies": [],
+      "calls": [],
+      "inferred_type": "boolean",
+      "type_status": "inferred",
+      "schema_type_relation": "requires_value_or_conversion_check",
+      "not_checked": [
+        "runtime_values",
+        "value_constraints",
+        "sdk_equivalence"
+      ],
+      "ast": {
+        "kind": "binary",
+        "operator": "&&",
+        "left": {
+          "kind": "literal",
+          "lexical": "false"
+        },
+        "right": {
+          "kind": "binary",
+          "operator": "+",
+          "left": {
+            "kind": "literal",
+            "lexical": "1"
+          },
+          "right": {
+            "kind": "literal",
+            "lexical": "true"
+          }
+        }
+      },
+      "function_names": [],
+      "conflicts": [],
+      "unknown": []
+    }
+  ],
+  "excluded_fields": [],
+  "errors": [],
+  "skipped": [
+    {
+      "code": "EXPRESSION_RUNTIME_NOT_CHECKED",
+      "instance_pointer": "/text",
+      "schema_file": "",
+      "schema_pointer": "",
+      "message": "Тип выведен условно; значения и ограничения не вычислены"
+    }
+  ]
+}

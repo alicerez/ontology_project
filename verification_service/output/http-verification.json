@@ -1,0 +1,132 @@
+{
+  "version": "0.9.0",
+  "verified_at": "2026-11-25T19:58:27.611304+00:00",
+  "release_id": "local-divkit-3d33b8cf27e5-08df528d8129",
+  "rules_digest": "08df528d81293aaa0382ee1a4898b05cf75f7cfd9edafea361c57eb1ec20ba41",
+  "source_revision": "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7",
+  "runtime": {
+    "python": "3.12.14",
+    "rdflib": "7.6.0",
+    "canonicalization": "python-json-sorted-utf8-v1"
+  },
+  "transport": "HTTP on loopback, two sequential server processes, spawned validator workers",
+  "external_services_used": false,
+  "cases": [
+    {
+      "case": "structure-pass",
+      "request": {
+        "release_id": "local-divkit-3d33b8cf27e5-08df528d8129",
+        "document_kind": "component",
+        "document": {
+          "type": "text",
+          "text": "Комментарий"
+        },
+        "levels": [
+          "structure"
+        ],
+        "context": {
+          "platform": "web"
+        }
+      },
+      "http_status": 200,
+      "report": {
+        "checked_rules": [
+          "divkit-phase:structure"
+        ],
+        "complete": true,
+        "findings": [],
+        "input_sha256": "f89d2d02b0a82796e37133063dd1b3e18b949b9261e569b97934ee1242b52c37",
+        "release_id": "local-divkit-3d33b8cf27e5-08df528d8129",
+        "report_id": "vr-43997ebd928a4ab699a5b7d6cf48bebe",
+        "rules_digest": "08df528d81293aaa0382ee1a4898b05cf75f7cfd9edafea361c57eb1ec20ba41",
+        "skipped_rules": [],
+        "status": "pass"
+      },
+      "equal_after_process_restart": true
+    },
+    {
+      "case": "structure-fail",
+      "request": {
+        "release_id": "local-divkit-3d33b8cf27e5-08df528d8129",
+        "document_kind": "component",
+        "document": {
+          "type": "text"
+        },
+        "levels": [
+          "structure"
+        ],
+        "context": {
+          "platform": "web"
+        }
+      },
+      "http_status": 200,
+      "report": {
+        "checked_rules": [
+          "divkit-phase:structure"
+        ],
+        "complete": true,
+        "findings": [
+          {
+            "code": "REQUIRED",
+            "message": "Отсутствует обязательное поле",
+            "rule_id": "divkit-check:REQUIRED",
+            "severity": "error",
+            "source_pointer": "/text"
+          }
+        ],
+        "input_sha256": "50bfe9573ac462e6f39ee69c504f2d1b044d9c9d39261db142d9a24996041553",
+        "release_id": "local-divkit-3d33b8cf27e5-08df528d8129",
+        "report_id": "vr-6354661b4c004ac8a749186a1b97209f",
+        "rules_digest": "08df528d81293aaa0382ee1a4898b05cf75f7cfd9edafea361c57eb1ec20ba41",
+        "skipped_rules": [],
+        "status": "fail"
+      },
+      "equal_after_process_restart": true
+    },
+    {
+      "case": "semantics-incomplete",
+      "request": {
+        "release_id": "local-divkit-3d33b8cf27e5-08df528d8129",
+        "document_kind": "component",
+        "document": {
+          "type": "text",
+          "text": "Комментарий"
+        },
+        "levels": [
+          "structure",
+          "semantics"
+        ],
+        "context": {
+          "platform": "web"
+        }
+      },
+      "http_status": 200,
+      "report": {
+        "checked_rules": [
+          "divkit-phase:structure",
+          "divkit-phase:variable_bindings",
+          "divkit-phase:expression_types"
+        ],
+        "complete": false,
+        "findings": [
+          {
+            "code": "SEMANTIC_CHECKS_PENDING",
+            "message": "Проверены привязки, поднабор типов выражений и функций; значения, остальные конструкции, платформы и SDK не проверены",
+            "rule_id": "divkit-check:SEMANTIC_CHECKS_PENDING",
+            "severity": "unknown",
+            "source_pointer": ""
+          }
+        ],
+        "input_sha256": "c7c999923272d1b0ca6898e9d2f14160ad72fa3871688bfd245f65c5479259aa",
+        "release_id": "local-divkit-3d33b8cf27e5-08df528d8129",
+        "report_id": "vr-9cab7ee5534a43eca61746f9c08771ce",
+        "rules_digest": "08df528d81293aaa0382ee1a4898b05cf75f7cfd9edafea361c57eb1ec20ba41",
+        "skipped_rules": [
+          "divkit-check:SEMANTIC_CHECKS_PENDING"
+        ],
+        "status": "incomplete"
+      },
+      "equal_after_process_restart": true
+    }
+  ]
+}

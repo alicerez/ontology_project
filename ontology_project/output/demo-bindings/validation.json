@@ -1,0 +1,88 @@
+{
+  "revision": "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7",
+  "document_kind": "card",
+  "requested_levels": [
+    "structure",
+    "semantics"
+  ],
+  "executed_levels": [
+    "structure",
+    "variable_bindings"
+  ],
+  "variable_analysis": {
+    "context_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+    "profile": "web-static-bindings-v1",
+    "errors": [],
+    "skipped": [],
+    "scopes": [
+      {
+        "scope_id": "global",
+        "owner_pointer": null,
+        "parent_id": null,
+        "declarations": []
+      },
+      {
+        "scope_id": "local:",
+        "owner_pointer": "",
+        "parent_id": "global",
+        "declarations": []
+      },
+      {
+        "scope_id": "local:/states/0/div",
+        "owner_pointer": "/states/0/div",
+        "parent_id": "local:",
+        "declarations": [
+          {
+            "name": "comment",
+            "type": "string",
+            "value_type": null,
+            "pointer": "/states/0/div/variables/0",
+            "scope_id": "local:/states/0/div"
+          }
+        ]
+      },
+      {
+        "scope_id": "local:/states/0/div/items/0",
+        "owner_pointer": "/states/0/div/items/0",
+        "parent_id": "local:/states/0/div",
+        "declarations": []
+      },
+      {
+        "scope_id": "local:/states/0/div/items/1",
+        "owner_pointer": "/states/0/div/items/1",
+        "parent_id": "local:/states/0/div",
+        "declarations": []
+      }
+    ],
+    "bindings": [
+      {
+        "component_pointer": "/states/0/div/items/1",
+        "field_pointer": "/states/0/div/items/1/text_variable",
+        "name": "comment",
+        "expected_type": "string",
+        "status": "resolved",
+        "resolved_declaration": {
+          "name": "comment",
+          "type": "string",
+          "value_type": null,
+          "pointer": "/states/0/div/variables/0",
+          "scope_id": "local:/states/0/div"
+        },
+        "reason": "nearest_string_declaration"
+      }
+    ]
+  },
+  "input_sha256": "c0cf4d459818c9676e64ec9b4c17345562aface0d931167d48f9a5fb90475124",
+  "status": "incomplete",
+  "complete": false,
+  "errors": [],
+  "skipped": [
+    {
+      "code": "SEMANTIC_CHECKS_PENDING",
+      "instance_pointer": "",
+      "schema_file": "",
+      "schema_pointer": "",
+      "message": "Проверены статические привязки input/select; выражения, прочие привязки, платформы и SDK ещё не проверены"
+    }
+  ]
+}

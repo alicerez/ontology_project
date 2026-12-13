@@ -1,0 +1,142 @@
+{
+  "version": "0.10.0",
+  "verified_at": "2026-11-25T21:02:30.813358+00:00",
+  "source_revision": "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7",
+  "package": {
+    "package_id": "pkg-078800f30c93f7064d7bd2e9952445a3c7057dcefd2e0922ed5555d742786776",
+    "source_revision": "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7",
+    "package_sha256": "078800f30c93f7064d7bd2e9952445a3c7057dcefd2e0922ed5555d742786776"
+  },
+  "release": {
+    "artifacts": [
+      {
+        "download_path": "/knowledge/v1/releases/kr-078800f30c93f7064d7bd2e9952445a3c7057dcefd2e0922ed5555d742786776/artifacts/LICENSE.txt",
+        "media_type": "text/plain",
+        "name": "LICENSE.txt",
+        "sha256": "d8b11fa86fb8fb5c1037be69f8abd53a3da905e2b4b7e74f091c0464a6f4e7cb"
+      },
+      {
+        "download_path": "/knowledge/v1/releases/kr-078800f30c93f7064d7bd2e9952445a3c7057dcefd2e0922ed5555d742786776/artifacts/coverage.json",
+        "media_type": "application/json",
+        "name": "coverage.json",
+        "sha256": "64e2eec79c868b827329ed6f6e8e134c170c9626c16e122022999832a647d1f9"
+      },
+      {
+        "download_path": "/knowledge/v1/releases/kr-078800f30c93f7064d7bd2e9952445a3c7057dcefd2e0922ed5555d742786776/artifacts/definitions.json",
+        "media_type": "application/json",
+        "name": "definitions.json",
+        "sha256": "c9f5b296b660ee711a27843ad81593e065ce3bec141997c479f19ef1a35174a4"
+      },
+      {
+        "download_path": "/knowledge/v1/releases/kr-078800f30c93f7064d7bd2e9952445a3c7057dcefd2e0922ed5555d742786776/artifacts/effective-properties.json",
+        "media_type": "application/json",
+        "name": "effective-properties.json",
+        "sha256": "849810986d066feef0c8644423a9f274f2b36156bbab2111ab5938aa98755983"
+      },
+      {
+        "download_path": "/knowledge/v1/releases/kr-078800f30c93f7064d7bd2e9952445a3c7057dcefd2e0922ed5555d742786776/artifacts/mapping.json",
+        "media_type": "application/json",
+        "name": "mapping.json",
+        "sha256": "234e981107b7fc4b99ffe3007733946ed51edf595ef36ba52d3da9b9c54f8a42"
+      },
+      {
+        "download_path": "/knowledge/v1/releases/kr-078800f30c93f7064d7bd2e9952445a3c7057dcefd2e0922ed5555d742786776/artifacts/ontology.ttl",
+        "media_type": "text/turtle",
+        "name": "ontology.ttl",
+        "sha256": "c183d2930ab23ace6214af86e23d56b14da40be9f098a3eeb5fe6c23981e6ea3"
+      },
+      {
+        "download_path": "/knowledge/v1/releases/kr-078800f30c93f7064d7bd2e9952445a3c7057dcefd2e0922ed5555d742786776/artifacts/provenance.json",
+        "media_type": "application/json",
+        "name": "provenance.json",
+        "sha256": "1edd8d790cbcc4e02ab97c02fc9a6368ec666653e5ab6fe779dab7db9d632127"
+      },
+      {
+        "download_path": "/knowledge/v1/releases/kr-078800f30c93f7064d7bd2e9952445a3c7057dcefd2e0922ed5555d742786776/artifacts/requirements.json",
+        "media_type": "application/json",
+        "name": "requirements.json",
+        "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+      },
+      {
+        "download_path": "/knowledge/v1/releases/kr-078800f30c93f7064d7bd2e9952445a3c7057dcefd2e0922ed5555d742786776/artifacts/source-manifest.json",
+        "media_type": "application/json",
+        "name": "source-manifest.json",
+        "sha256": "d35bb5d6f0a805aad9c40b1d7f485ed7ffea7bcdd0dffa4a7463fff6827ea5d3"
+      },
+      {
+        "download_path": "/knowledge/v1/releases/kr-078800f30c93f7064d7bd2e9952445a3c7057dcefd2e0922ed5555d742786776/artifacts/sources.json",
+        "media_type": "application/json",
+        "name": "sources.json",
+        "sha256": "7dca5c5c6ef54f4a7dbc8638fab762f493eee5f7c6f803302abd6e6eea6e8f0e"
+      }
+    ],
+    "release_id": "kr-078800f30c93f7064d7bd2e9952445a3c7057dcefd2e0922ed5555d742786776",
+    "source_revision": "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7",
+    "status": "published",
+    "structural_complete": true
+  },
+  "import_http_status": 202,
+  "publication_http_status": 202,
+  "publication_status_before_interruption": "running",
+  "publication_operation_after_restart": {
+    "error": null,
+    "operation_id": "op-2add1fa4f3914fa19f749ddc294c917b",
+    "result_id": "kr-078800f30c93f7064d7bd2e9952445a3c7057dcefd2e0922ed5555d742786776",
+    "status": "succeeded"
+  },
+  "idempotency_preserved_after_restart": true,
+  "published_release_equal_after_restart": true,
+  "coverage": {
+    "mapped_files": 193,
+    "mapped_properties": 820,
+    "release_id": "kr-078800f30c93f7064d7bd2e9952445a3c7057dcefd2e0922ed5555d742786776",
+    "structural_complete": true,
+    "total_files": 193,
+    "total_properties": 820,
+    "unmapped_constructs": [
+      "full_expression_and_template_semantics_not_verified",
+      "sdk_and_platform_behavior_not_verified",
+      "custom_extensions_not_verified",
+      "general_owl_dl_consistency_not_checked",
+      "shacl_forms_not_generated",
+      "applicability_requirement_dictionary_not_defined"
+    ],
+    "unresolved_references": 0
+  },
+  "definitions": 1376,
+  "definition_pages": 7,
+  "component_labels": [
+    "container",
+    "custom",
+    "gallery",
+    "gif",
+    "grid",
+    "image",
+    "indicator",
+    "input",
+    "pager",
+    "select",
+    "separator",
+    "slider",
+    "state",
+    "switch",
+    "tabs",
+    "text",
+    "video"
+  ],
+  "requirements": {
+    "items": [],
+    "next_cursor": null
+  },
+  "sample_provenance": {
+    "definition_id": "def-df7ec9f507495d50661e7f1483457e1ea3240701d69941b9386326e5440829a5",
+    "iri": "https://example.org/divkit-schema/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/div-text.json#",
+    "source_file": "div-text.json",
+    "source_pointer": "",
+    "label": "text"
+  },
+  "downloaded_ontology_sha256": "c183d2930ab23ace6214af86e23d56b14da40be9f098a3eeb5fe6c23981e6ea3",
+  "artifact_checksum_verified": true,
+  "transport": "loopback HTTP, three sequential server processes, durable background worker",
+  "external_services_used": false
+}

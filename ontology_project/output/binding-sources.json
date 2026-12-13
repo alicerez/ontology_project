@@ -1,0 +1,20 @@
+[
+  {
+    "path": "components/Root.svelte",
+    "revision": "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7",
+    "sha256": "4c3358a9b69febbb5ceab2406b7984c5cf505a14a2f72282824b7ed7292e9335",
+    "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/client/web/divkit/src/components/Root.svelte"
+  },
+  {
+    "path": "components/input/Input.svelte",
+    "revision": "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7",
+    "sha256": "9f1dad36d1968fc0166945960b73ebe1491a9d8c13a4ac06586b21d92dccf3d6",
+    "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/client/web/divkit/src/components/input/Input.svelte"
+  },
+  {
+    "path": "components/select/Select.svelte",
+    "revision": "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7",
+    "sha256": "75b8ea6133145abb9d345af04e13da407678a2adb1a42b65cd60f76e44bad3fd",
+    "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/client/web/divkit/src/components/select/Select.svelte"
+  }
+]

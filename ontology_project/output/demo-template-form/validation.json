@@ -1,0 +1,184 @@
+{
+  "revision": "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7",
+  "document_kind": "envelope",
+  "requested_levels": [
+    "structure"
+  ],
+  "executed_levels": [
+    "template_expansion",
+    "structure"
+  ],
+  "variable_analysis": null,
+  "input_sha256": "6519b796c6181880d0ea9b9c59e6ac57e9d1e3fd1fffbc6dc4d60046e2cd7196",
+  "status": "pass",
+  "complete": true,
+  "errors": [],
+  "skipped": [],
+  "validated_input_sha256": "5be6668ddf1b62e09dcad58a8780c465a89e5373aee6735687d6a4f5bcaa2e4d",
+  "diagnostic_document": "expanded",
+  "template_expansion": {
+    "profile": "web-static-component-templates-v1",
+    "revision": "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7",
+    "status": "expanded",
+    "complete": true,
+    "errors": [],
+    "skipped": [],
+    "steps": [
+      {
+        "component_pointer": "/card/states/0/div",
+        "template_name": "form",
+        "template_pointer": "/templates/form",
+        "usage_pointer": "/card/states/0/div"
+      },
+      {
+        "component_pointer": "/card/states/0/div/items/0",
+        "template_name": "heading",
+        "template_pointer": "/templates/heading",
+        "usage_pointer": "/templates/form/items/0"
+      },
+      {
+        "component_pointer": "/card/states/0/div/items/0",
+        "template_name": "base_heading",
+        "template_pointer": "/templates/base_heading",
+        "usage_pointer": "/templates/heading"
+      },
+      {
+        "component_pointer": "/card/states/0/div/items/1",
+        "template_name": "field",
+        "template_pointer": "/templates/field",
+        "usage_pointer": "/templates/form/items/1"
+      }
+    ],
+    "expanded_document": {
+      "card": {
+        "log_id": "template_demo",
+        "states": [
+          {
+            "state_id": 0,
+            "div": {
+              "type": "container",
+              "items": [
+                {
+                  "type": "text",
+                  "text": "Внутренний текст",
+                  "font_size": 18,
+                  "caption": "Внутренний текст"
+                },
+                {
+                  "type": "input",
+                  "text_variable": "comment"
+                }
+              ],
+              "variables": [
+                {
+                  "name": "comment",
+                  "type": "string",
+                  "value": ""
+                }
+              ],
+              "caption": "Комментарий"
+            }
+          }
+        ]
+      }
+    },
+    "provenance": {
+      "": {
+        "source_pointer": "",
+        "parameter_pointers": []
+      },
+      "/card": {
+        "source_pointer": "/card",
+        "parameter_pointers": []
+      },
+      "/card/log_id": {
+        "source_pointer": "/card/log_id",
+        "parameter_pointers": []
+      },
+      "/card/states": {
+        "source_pointer": "/card/states",
+        "parameter_pointers": []
+      },
+      "/card/states/0": {
+        "source_pointer": "/card/states/0",
+        "parameter_pointers": []
+      },
+      "/card/states/0/state_id": {
+        "source_pointer": "/card/states/0/state_id",
+        "parameter_pointers": []
+      },
+      "/card/states/0/div": {
+        "source_pointer": "/templates/form",
+        "parameter_pointers": []
+      },
+      "/card/states/0/div/type": {
+        "source_pointer": "/templates/form/type",
+        "parameter_pointers": []
+      },
+      "/card/states/0/div/items": {
+        "source_pointer": "/templates/form/items",
+        "parameter_pointers": []
+      },
+      "/card/states/0/div/items/0": {
+        "source_pointer": "/templates/base_heading",
+        "parameter_pointers": []
+      },
+      "/card/states/0/div/items/0/type": {
+        "source_pointer": "/templates/base_heading/type",
+        "parameter_pointers": []
+      },
+      "/card/states/0/div/items/0/text": {
+        "source_pointer": "/templates/form/items/0/caption",
+        "parameter_pointers": [
+          "/templates/base_heading/$text"
+        ]
+      },
+      "/card/states/0/div/items/0/font_size": {
+        "source_pointer": "/templates/heading/font_size",
+        "parameter_pointers": []
+      },
+      "/card/states/0/div/items/0/caption": {
+        "source_pointer": "/templates/form/items/0/caption",
+        "parameter_pointers": []
+      },
+      "/card/states/0/div/items/1": {
+        "source_pointer": "/templates/field",
+        "parameter_pointers": []
+      },
+      "/card/states/0/div/items/1/type": {
+        "source_pointer": "/templates/field/type",
+        "parameter_pointers": []
+      },
+      "/card/states/0/div/items/1/text_variable": {
+        "source_pointer": "/templates/field/text_variable",
+        "parameter_pointers": []
+      },
+      "/card/states/0/div/variables": {
+        "source_pointer": "/templates/form/variables",
+        "parameter_pointers": []
+      },
+      "/card/states/0/div/variables/0": {
+        "source_pointer": "/templates/form/variables/0",
+        "parameter_pointers": []
+      },
+      "/card/states/0/div/variables/0/name": {
+        "source_pointer": "/templates/form/variables/0/name",
+        "parameter_pointers": []
+      },
+      "/card/states/0/div/variables/0/type": {
+        "source_pointer": "/templates/form/variables/0/type",
+        "parameter_pointers": []
+      },
+      "/card/states/0/div/variables/0/value": {
+        "source_pointer": "/templates/form/variables/0/value",
+        "parameter_pointers": []
+      },
+      "/card/states/0/div/caption": {
+        "source_pointer": "/card/states/0/div/caption",
+        "parameter_pointers": []
+      }
+    },
+    "input_sha256": "6519b796c6181880d0ea9b9c59e6ac57e9d1e3fd1fffbc6dc4d60046e2cd7196",
+    "expanded_sha256": "5be6668ddf1b62e09dcad58a8780c465a89e5373aee6735687d6a4f5bcaa2e4d"
+  }
+}

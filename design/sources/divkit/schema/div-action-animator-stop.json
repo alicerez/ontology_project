@@ -1,0 +1,20 @@
+{
+  "type": "object",
+  "$description": "translations.json#/div_action_animator_stop",
+  "properties": {
+    "type": {
+      "type": "string",
+      "enum": [
+        "animator_stop"
+      ]
+    },
+    "animator_id": {
+      "$ref": "common.json#/id",
+      "$description": "translations.json#/div_action_animator_stop_animator_id"
+    }
+  },
+  "required": [
+    "type",
+    "animator_id"
+  ]
+}

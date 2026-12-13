@@ -1,0 +1,134 @@
+{
+  "version": "0.12.0",
+  "release_id": "kr-e098df754d98df09c8757c2097a7ed1e63a9594b0da015914365dad3223d7072",
+  "index": {
+    "document_count": 17,
+    "index_id": "idx-fac3cc67668e2bad7ac04bf88071f9775bad56caec1394839e76c6b4eb9bde57",
+    "model_id": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+    "model_revision": "e8f8c211226b894fcb81acc59f3b34ba3efd5f42",
+    "projection_revision": "official-ru-description-nfc-whitespace-v1",
+    "release_id": "kr-e098df754d98df09c8757c2097a7ed1e63a9594b0da015914365dad3223d7072",
+    "status": "ready"
+  },
+  "source_revision": "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7",
+  "three_service_http_pipeline": true,
+  "index_preserved_after_restart": true,
+  "index_idempotency": true,
+  "unconstrained_queries": 6,
+  "text_input_filter": {
+    "candidates": [
+      {
+        "decision": {
+          "checked_requirements": [
+            "req-capability-v1"
+          ],
+          "definition_id": "def-351b6f490e01b2205ed8ae4c92aaaba71d16485182a8c939be2c3f1c8a0e5429",
+          "findings": [],
+          "status": "applicable",
+          "unchecked_requirements": []
+        },
+        "definition_id": "def-351b6f490e01b2205ed8ae4c92aaaba71d16485182a8c939be2c3f1c8a0e5429",
+        "label": "input",
+        "score": 0.5656340297389546
+      }
+    ],
+    "excluded_count": 0,
+    "index_id": "idx-fac3cc67668e2bad7ac04bf88071f9775bad56caec1394839e76c6b4eb9bde57",
+    "model_revision": "e8f8c211226b894fcb81acc59f3b34ba3efd5f42",
+    "release_id": "kr-e098df754d98df09c8757c2097a7ed1e63a9594b0da015914365dad3223d7072",
+    "rules_digest": "4a7005184990cfd41d0707a08f49cb17677b1403aa69a17c796c267cbd322fd8",
+    "total_scored": 17,
+    "truncation": false,
+    "undetermined_count": 16
+  },
+  "include_undetermined": {
+    "candidates": [
+      {
+        "decision": {
+          "checked_requirements": [
+            "req-capability-v1"
+          ],
+          "definition_id": "def-351b6f490e01b2205ed8ae4c92aaaba71d16485182a8c939be2c3f1c8a0e5429",
+          "findings": [],
+          "status": "applicable",
+          "unchecked_requirements": []
+        },
+        "definition_id": "def-351b6f490e01b2205ed8ae4c92aaaba71d16485182a8c939be2c3f1c8a0e5429",
+        "label": "input",
+        "score": 0.5656340297389546
+      },
+      {
+        "decision": {
+          "checked_requirements": [],
+          "definition_id": "def-df7ec9f507495d50661e7f1483457e1ea3240701d69941b9386326e5440829a5",
+          "findings": [
+            {
+              "code": "REQUIREMENT_UNDETERMINED",
+              "message": "Недостаточно подтверждённых сведений",
+              "rule_id": "req-capability-v1",
+              "severity": "unknown",
+              "source_pointer": "/div_input"
+            }
+          ],
+          "status": "undetermined",
+          "unchecked_requirements": [
+            "req-capability-v1"
+          ]
+        },
+        "definition_id": "def-df7ec9f507495d50661e7f1483457e1ea3240701d69941b9386326e5440829a5",
+        "label": "text",
+        "score": 0.6592496912563346
+      },
+      {
+        "decision": {
+          "checked_requirements": [],
+          "definition_id": "def-8a0c54fbcb2f4e1d8b3f3e7b6fa00945d86f9c249f0078cb8305011566c8b281",
+          "findings": [
+            {
+              "code": "REQUIREMENT_UNDETERMINED",
+              "message": "Недостаточно подтверждённых сведений",
+              "rule_id": "req-capability-v1",
+              "severity": "unknown",
+              "source_pointer": "/div_input"
+            }
+          ],
+          "status": "undetermined",
+          "unchecked_requirements": [
+            "req-capability-v1"
+          ]
+        },
+        "definition_id": "def-8a0c54fbcb2f4e1d8b3f3e7b6fa00945d86f9c249f0078cb8305011566c8b281",
+        "label": "indicator",
+        "score": 0.31558891272260287
+      }
+    ],
+    "excluded_count": 0,
+    "index_id": "idx-fac3cc67668e2bad7ac04bf88071f9775bad56caec1394839e76c6b4eb9bde57",
+    "model_revision": "e8f8c211226b894fcb81acc59f3b34ba3efd5f42",
+    "release_id": "kr-e098df754d98df09c8757c2097a7ed1e63a9594b0da015914365dad3223d7072",
+    "rules_digest": "4a7005184990cfd41d0707a08f49cb17677b1403aa69a17c796c267cbd322fd8",
+    "total_scored": 17,
+    "truncation": true,
+    "undetermined_count": 16
+  },
+  "multiple_selection_excluded_count": 1,
+  "index_release_mismatch_status": 409,
+  "ncd_pilot": "ncd-pilot.json",
+  "quality_evaluation_complete": false,
+  "ncd_diagnostics": {
+    "zlib-9": {
+      "self_distance_min": 0.03067484662576687,
+      "self_distance_max": 0.15,
+      "max_direction_gap": 0.058139534883721034,
+      "raw_distances_outside_unit_interval": 0,
+      "mean_top3_overlap_with_sbert": 0.4444444444444444
+    },
+    "bz2-9": {
+      "self_distance_min": 0.038461538461538464,
+      "self_distance_max": 0.20125786163522014,
+      "max_direction_gap": 0.0,
+      "raw_distances_outside_unit_interval": 0,
+      "mean_top3_overlap_with_sbert": 0.3333333333333333
+    }
+  }
+}

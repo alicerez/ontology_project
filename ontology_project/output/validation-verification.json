@@ -1,0 +1,13 @@
+{
+  "version": "0.4.0",
+  "tests_passed": 50,
+  "validation_tests": 18,
+  "demonstrations": {
+    "card": "pass",
+    "invalid-text": "fail",
+    "expression": "incomplete"
+  },
+  "sdk_executed": false,
+  "shacl_executed": false,
+  "full_semantic_validation": false
+}

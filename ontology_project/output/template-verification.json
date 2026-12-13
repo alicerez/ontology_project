@@ -1,0 +1,58 @@
+{
+  "version": "0.6.0",
+  "revision": "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7",
+  "profile": "web-static-component-templates-v1",
+  "tests_passed": 105,
+  "template_tests": 33,
+  "differential_cases": 14,
+  "official_test_cases": 9,
+  "reference": "Pinned applyTemplate.ts executed using Node TypeScript stripping; focused harness, not full SDK",
+  "node_version": "v25.2.1",
+  "demonstrations": {
+    "template-form": {
+      "status": "pass",
+      "expansion_status": "expanded",
+      "steps": 4,
+      "original_roundtrip": true,
+      "expanded_roundtrip": true,
+      "field_derivations": 23,
+      "variable_links": 0
+    },
+    "template-form-semantics": {
+      "status": "incomplete",
+      "expansion_status": "expanded",
+      "steps": 4,
+      "original_roundtrip": true,
+      "expanded_roundtrip": true,
+      "field_derivations": 23,
+      "variable_links": 1
+    },
+    "template-invalid": {
+      "status": "fail",
+      "expansion_status": "expanded",
+      "steps": 4,
+      "original_roundtrip": true,
+      "expanded_roundtrip": true,
+      "field_derivations": 24,
+      "variable_links": 0
+    },
+    "template-cycle": {
+      "status": "fail",
+      "expansion_status": "fail",
+      "steps": 2,
+      "original_roundtrip": true
+    },
+    "template-unknown": {
+      "status": "incomplete",
+      "expansion_status": "incomplete",
+      "steps": 0,
+      "original_roundtrip": true
+    }
+  },
+  "combined_graph_triples": 83664,
+  "combined_graph_union_verified": true,
+  "full_sdk_executed": false,
+  "shacl_executed": false,
+  "full_template_semantics": false,
+  "full_semantic_validation": false
+}

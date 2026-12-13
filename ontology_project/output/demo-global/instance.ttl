@@ -1,0 +1,96 @@
+@prefix inst: <https://example.org/divkit-instance#> .
+@prefix ns1: <https://example.org/divkit-ui#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix sem: <https://example.org/divkit-semantics#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+inst:Array a owl:Class .
+
+inst:Null a owl:Class .
+
+inst:describedBy a owl:ObjectProperty .
+
+inst:documentKind a owl:DatatypeProperty .
+
+inst:hasRoot a owl:ObjectProperty .
+
+inst:jsonLexical a owl:DatatypeProperty .
+
+inst:key a owl:DatatypeProperty .
+
+inst:member a owl:ObjectProperty .
+
+inst:owner a owl:ObjectProperty .
+
+inst:pointer a owl:DatatypeProperty .
+
+inst:position a owl:DatatypeProperty .
+
+inst:value a owl:ObjectProperty .
+
+inst:variableReference a owl:ObjectProperty .
+
+<https://example.org/divkit-instance/56606fc60df7b96a56eeecec1f71887eae123e22db571f57a6ce19f566cada23#document> a inst:Document ;
+    inst:documentKind "component" ;
+    inst:hasRoot <https://example.org/divkit-instance/56606fc60df7b96a56eeecec1f71887eae123e22db571f57a6ce19f566cada23#> .
+
+<https://example.org/divkit-instance/56606fc60df7b96a56eeecec1f71887eae123e22db571f57a6ce19f566cada23#semantic/7b24133d02c373fdff874c624f97d4c297c2ec24eb1452eed92ad6f163abe628/scope/local%3A> a sem:ElementScope ;
+    inst:owner <https://example.org/divkit-instance/56606fc60df7b96a56eeecec1f71887eae123e22db571f57a6ce19f566cada23#> ;
+    sem:parentScope <https://example.org/divkit-instance/56606fc60df7b96a56eeecec1f71887eae123e22db571f57a6ce19f566cada23#semantic/7b24133d02c373fdff874c624f97d4c297c2ec24eb1452eed92ad6f163abe628/scope/global> .
+
+inst:Document a owl:Class .
+
+inst:Object a owl:Class .
+
+<https://example.org/divkit-instance/56606fc60df7b96a56eeecec1f71887eae123e22db571f57a6ce19f566cada23#%2Ftext_variable> a inst:Scalar ;
+    inst:describedBy <https://example.org/divkit-schema/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/div-input.json#%2FallOf%2F2%2Fproperties%2Ftext_variable>,
+        <https://example.org/divkit-schema/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/div-variable-name.json#> ;
+    inst:jsonLexical "\"comment\"" ;
+    inst:pointer "/text_variable" .
+
+<https://example.org/divkit-instance/56606fc60df7b96a56eeecec1f71887eae123e22db571f57a6ce19f566cada23#%2Ftype> a inst:Scalar ;
+    inst:describedBy <https://example.org/divkit-schema/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/div-input.json#%2FallOf%2F2%2Fproperties%2Ftype> ;
+    inst:jsonLexical "\"input\"" ;
+    inst:pointer "/type" .
+
+<https://example.org/divkit-instance/56606fc60df7b96a56eeecec1f71887eae123e22db571f57a6ce19f566cada23#member/%2Ftext_variable> a inst:Member ;
+    inst:key "text_variable" ;
+    inst:position 1 ;
+    inst:value <https://example.org/divkit-instance/56606fc60df7b96a56eeecec1f71887eae123e22db571f57a6ce19f566cada23#%2Ftext_variable> .
+
+<https://example.org/divkit-instance/56606fc60df7b96a56eeecec1f71887eae123e22db571f57a6ce19f566cada23#member/%2Ftype> a inst:Member ;
+    inst:key "type" ;
+    inst:position 0 ;
+    inst:value <https://example.org/divkit-instance/56606fc60df7b96a56eeecec1f71887eae123e22db571f57a6ce19f566cada23#%2Ftype> .
+
+<https://example.org/divkit-instance/56606fc60df7b96a56eeecec1f71887eae123e22db571f57a6ce19f566cada23#semantic/7b24133d02c373fdff874c624f97d4c297c2ec24eb1452eed92ad6f163abe628/binding/%2Ftext_variable> a sem:VariableReference ;
+    sem:name "comment" ;
+    sem:resolvesTo <https://example.org/divkit-instance/56606fc60df7b96a56eeecec1f71887eae123e22db571f57a6ce19f566cada23#semantic/7b24133d02c373fdff874c624f97d4c297c2ec24eb1452eed92ad6f163abe628/declaration/context%2Fvariables%2F0> ;
+    sem:supportStatus "resolved" .
+
+<https://example.org/divkit-instance/56606fc60df7b96a56eeecec1f71887eae123e22db571f57a6ce19f566cada23#semantic/7b24133d02c373fdff874c624f97d4c297c2ec24eb1452eed92ad6f163abe628/scope/global> a sem:GlobalScope ;
+    sem:declaresVariable <https://example.org/divkit-instance/56606fc60df7b96a56eeecec1f71887eae123e22db571f57a6ce19f566cada23#semantic/7b24133d02c373fdff874c624f97d4c297c2ec24eb1452eed92ad6f163abe628/declaration/context%2Fvariables%2F0> .
+
+inst:Member a owl:Class .
+
+inst:Scalar a owl:Class .
+
+<https://example.org/divkit-instance/56606fc60df7b96a56eeecec1f71887eae123e22db571f57a6ce19f566cada23#> a inst:Object,
+        ns1:UIComponent ;
+    inst:describedBy <https://example.org/divkit-schema/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/div-base.json#>,
+        <https://example.org/divkit-schema/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/div-font-base.json#>,
+        <https://example.org/divkit-schema/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/div-input.json#>,
+        <https://example.org/divkit-schema/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/div-input.json#%2FallOf%2F0>,
+        <https://example.org/divkit-schema/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/div-input.json#%2FallOf%2F1>,
+        <https://example.org/divkit-schema/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/div-input.json#%2FallOf%2F2>,
+        <https://example.org/divkit-schema/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/div.json#> ;
+    inst:member <https://example.org/divkit-instance/56606fc60df7b96a56eeecec1f71887eae123e22db571f57a6ce19f566cada23#member/%2Ftext_variable>,
+        <https://example.org/divkit-instance/56606fc60df7b96a56eeecec1f71887eae123e22db571f57a6ce19f566cada23#member/%2Ftype> ;
+    inst:pointer "" ;
+    inst:variableReference <https://example.org/divkit-instance/56606fc60df7b96a56eeecec1f71887eae123e22db571f57a6ce19f566cada23#semantic/7b24133d02c373fdff874c624f97d4c297c2ec24eb1452eed92ad6f163abe628/binding/%2Ftext_variable> ;
+    ns1:hasDefinition <https://example.org/divkit-schema/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/div-input.json#> .
+
+<https://example.org/divkit-instance/56606fc60df7b96a56eeecec1f71887eae123e22db571f57a6ce19f566cada23#semantic/7b24133d02c373fdff874c624f97d4c297c2ec24eb1452eed92ad6f163abe628/declaration/context%2Fvariables%2F0> a sem:VariableDeclaration ;
+    sem:declaredType "string" ;
+    sem:name "comment" .
+

@@ -1,0 +1,653 @@
+{
+  "status": "unannotated_pilot_template_not_independent_test_set",
+  "source_corpus_sha256": "219f3657aa683cb2182b39d5680d021c2b5cd1c9c722a8558c245678ead0d79e",
+  "scale": {
+    "0": "not relevant",
+    "1": "partially relevant",
+    "2": "relevant"
+  },
+  "queries": [
+    {
+      "query": "Показать заголовок списка заданий",
+      "judgments": [
+        {
+          "definition_id": "def-0b88d00b6b601e10f7b66e5b76e84bdc62f694c5b48a59bb9a9cf28fcd5ee2f8",
+          "label": "gif",
+          "relevance": null,
+          "rationale": null
+        },
+        {
+          "definition_id": "def-0ed450517ea8f0ade7d48085914a75601f712afff76c827f6ffa973cc9729bd7",
+          "label": "image",
+          "relevance": null,
+          "rationale": null
+        },
+        {
+          "definition_id": "def-1bed94aebd070eab326cd995c04461aa95b1a068ae05b3a6a216a3d56c235053",
+          "label": "separator",
+          "relevance": null,
+          "rationale": null
+        },
+        {
+          "definition_id": "def-31548dd25e688b1958a1347842f89b890092fe6c24c634c65496253c37efda56",
+          "label": "grid",
+          "relevance": null,
+          "rationale": null
+        },
+        {
+          "definition_id": "def-351b6f490e01b2205ed8ae4c92aaaba71d16485182a8c939be2c3f1c8a0e5429",
+          "label": "input",
+          "relevance": null,
+          "rationale": null
+        },
+        {
+          "definition_id": "def-47fc7c0ca63109dfaca8b31f75da30aca20e1f71f95415a0951cfe1f61c3f3fd",
+          "label": "pager",
+          "relevance": null,
+          "rationale": null
+        },
+        {
+          "definition_id": "def-49e4582c0606e6e3e85a0b2856804050acf946ac82de50accab2c017dbe7396d",
+          "label": "slider",
+          "relevance": null,
+          "rationale": null
+        },
+        {
+          "definition_id": "def-53e6075b6da71fd44dd55e2284564140cbefc84845bd2bc08469fbfcf7943b4f",
+          "label": "custom",
+          "relevance": null,
+          "rationale": null
+        },
+        {
+          "definition_id": "def-54b67ed0b5a03ffbe8ef82a7e4e4c6069955e971753bf88e5c4ece898f684668",
+          "label": "state",
+          "relevance": null,
+          "rationale": null
+        },
+        {
+          "definition_id": "def-57f1d0ea9615d53357cdc92ae109ab82c502f59e4f4f6b6d24af19be6b6393fd",
+          "label": "container",
+          "relevance": null,
+          "rationale": null
+        },
+        {
+          "definition_id": "def-8a0c54fbcb2f4e1d8b3f3e7b6fa00945d86f9c249f0078cb8305011566c8b281",
+          "label": "indicator",
+          "relevance": null,
+          "rationale": null
+        },
+        {
+          "definition_id": "def-add99bab6be2b6cb92acc6f182ea363c74f93e5818a3923e7d2089613af69878",
+          "label": "switch",
+          "relevance": null,
+          "rationale": null
+        },
+        {
+          "definition_id": "def-ae24d82865ffae97e7eae75050abd2a102f067262d6e67701d25d3cd233f3542",
+          "label": "gallery",
+          "relevance": null,
+          "rationale": null
+        },
+        {
+          "definition_id": "def-c5945d0d3f3ec599f5cefbe8eb8b6a3bb941de1ed4435b89be3a2ada0487e6da",
+          "label": "select",
+          "relevance": null,
+          "rationale": null
+        },
+        {
+          "definition_id": "def-d5697afa88b1b44f4fc04b69a0beaf1544346a5db32bec1f9917f5bb9b52e3a7",
+          "label": "video",
+          "relevance": null,
+          "rationale": null
+        },
+        {
+          "definition_id": "def-d8db3373b1fab07ed86d0324067679790236b8930aafc5211d6f96b3c0e78553",
+          "label": "tabs",
+          "relevance": null,
+          "rationale": null
+        },
+        {
+          "definition_id": "def-df7ec9f507495d50661e7f1483457e1ea3240701d69941b9386326e5440829a5",
+          "label": "text",
+          "relevance": null,
+          "rationale": null
+        }
+      ]
+    },
+    {
+      "query": "Ввести комментарий к заданию",
+      "judgments": [
+        {
+          "definition_id": "def-0b88d00b6b601e10f7b66e5b76e84bdc62f694c5b48a59bb9a9cf28fcd5ee2f8",
+          "label": "gif",
+          "relevance": null,
+          "rationale": null
+        },
+        {
+          "definition_id": "def-0ed450517ea8f0ade7d48085914a75601f712afff76c827f6ffa973cc9729bd7",
+          "label": "image",
+          "relevance": null,
+          "rationale": null
+        },
+        {
+          "definition_id": "def-1bed94aebd070eab326cd995c04461aa95b1a068ae05b3a6a216a3d56c235053",
+          "label": "separator",
+          "relevance": null,
+          "rationale": null
+        },
+        {
+          "definition_id": "def-31548dd25e688b1958a1347842f89b890092fe6c24c634c65496253c37efda56",
+          "label": "grid",
+          "relevance": null,
+          "rationale": null
+        },
+        {
+          "definition_id": "def-351b6f490e01b2205ed8ae4c92aaaba71d16485182a8c939be2c3f1c8a0e5429",
+          "label": "input",
+          "relevance": null,
+          "rationale": null
+        },
+        {
+          "definition_id": "def-47fc7c0ca63109dfaca8b31f75da30aca20e1f71f95415a0951cfe1f61c3f3fd",
+          "label": "pager",
+          "relevance": null,
+          "rationale": null
+        },
+        {
+          "definition_id": "def-49e4582c0606e6e3e85a0b2856804050acf946ac82de50accab2c017dbe7396d",
+          "label": "slider",
+          "relevance": null,
+          "rationale": null
+        },
+        {
+          "definition_id": "def-53e6075b6da71fd44dd55e2284564140cbefc84845bd2bc08469fbfcf7943b4f",
+          "label": "custom",
+          "relevance": null,
+          "rationale": null
+        },
+        {
+          "definition_id": "def-54b67ed0b5a03ffbe8ef82a7e4e4c6069955e971753bf88e5c4ece898f684668",
+          "label": "state",
+          "relevance": null,
+          "rationale": null
+        },
+        {
+          "definition_id": "def-57f1d0ea9615d53357cdc92ae109ab82c502f59e4f4f6b6d24af19be6b6393fd",
+          "label": "container",
+          "relevance": null,
+          "rationale": null
+        },
+        {
+          "definition_id": "def-8a0c54fbcb2f4e1d8b3f3e7b6fa00945d86f9c249f0078cb8305011566c8b281",
+          "label": "indicator",
+          "relevance": null,
+          "rationale": null
+        },
+        {
+          "definition_id": "def-add99bab6be2b6cb92acc6f182ea363c74f93e5818a3923e7d2089613af69878",
+          "label": "switch",
+          "relevance": null,
+          "rationale": null
+        },
+        {
+          "definition_id": "def-ae24d82865ffae97e7eae75050abd2a102f067262d6e67701d25d3cd233f3542",
+          "label": "gallery",
+          "relevance": null,
+          "rationale": null
+        },
+        {
+          "definition_id": "def-c5945d0d3f3ec599f5cefbe8eb8b6a3bb941de1ed4435b89be3a2ada0487e6da",
+          "label": "select",
+          "relevance": null,
+          "rationale": null
+        },
+        {
+          "definition_id": "def-d5697afa88b1b44f4fc04b69a0beaf1544346a5db32bec1f9917f5bb9b52e3a7",
+          "label": "video",
+          "relevance": null,
+          "rationale": null
+        },
+        {
+          "definition_id": "def-d8db3373b1fab07ed86d0324067679790236b8930aafc5211d6f96b3c0e78553",
+          "label": "tabs",
+          "relevance": null,
+          "rationale": null
+        },
+        {
+          "definition_id": "def-df7ec9f507495d50661e7f1483457e1ea3240701d69941b9386326e5440829a5",
+          "label": "text",
+          "relevance": null,
+          "rationale": null
+        }
+      ]
+    },
+    {
+      "query": "Выбрать одно складское задание из выпадающего списка",
+      "judgments": [
+        {
+          "definition_id": "def-0b88d00b6b601e10f7b66e5b76e84bdc62f694c5b48a59bb9a9cf28fcd5ee2f8",
+          "label": "gif",
+          "relevance": null,
+          "rationale": null
+        },
+        {
+          "definition_id": "def-0ed450517ea8f0ade7d48085914a75601f712afff76c827f6ffa973cc9729bd7",
+          "label": "image",
+          "relevance": null,
+          "rationale": null
+        },
+        {
+          "definition_id": "def-1bed94aebd070eab326cd995c04461aa95b1a068ae05b3a6a216a3d56c235053",
+          "label": "separator",
+          "relevance": null,
+          "rationale": null
+        },
+        {
+          "definition_id": "def-31548dd25e688b1958a1347842f89b890092fe6c24c634c65496253c37efda56",
+          "label": "grid",
+          "relevance": null,
+          "rationale": null
+        },
+        {
+          "definition_id": "def-351b6f490e01b2205ed8ae4c92aaaba71d16485182a8c939be2c3f1c8a0e5429",
+          "label": "input",
+          "relevance": null,
+          "rationale": null
+        },
+        {
+          "definition_id": "def-47fc7c0ca63109dfaca8b31f75da30aca20e1f71f95415a0951cfe1f61c3f3fd",
+          "label": "pager",
+          "relevance": null,
+          "rationale": null
+        },
+        {
+          "definition_id": "def-49e4582c0606e6e3e85a0b2856804050acf946ac82de50accab2c017dbe7396d",
+          "label": "slider",
+          "relevance": null,
+          "rationale": null
+        },
+        {
+          "definition_id": "def-53e6075b6da71fd44dd55e2284564140cbefc84845bd2bc08469fbfcf7943b4f",
+          "label": "custom",
+          "relevance": null,
+          "rationale": null
+        },
+        {
+          "definition_id": "def-54b67ed0b5a03ffbe8ef82a7e4e4c6069955e971753bf88e5c4ece898f684668",
+          "label": "state",
+          "relevance": null,
+          "rationale": null
+        },
+        {
+          "definition_id": "def-57f1d0ea9615d53357cdc92ae109ab82c502f59e4f4f6b6d24af19be6b6393fd",
+          "label": "container",
+          "relevance": null,
+          "rationale": null
+        },
+        {
+          "definition_id": "def-8a0c54fbcb2f4e1d8b3f3e7b6fa00945d86f9c249f0078cb8305011566c8b281",
+          "label": "indicator",
+          "relevance": null,
+          "rationale": null
+        },
+        {
+          "definition_id": "def-add99bab6be2b6cb92acc6f182ea363c74f93e5818a3923e7d2089613af69878",
+          "label": "switch",
+          "relevance": null,
+          "rationale": null
+        },
+        {
+          "definition_id": "def-ae24d82865ffae97e7eae75050abd2a102f067262d6e67701d25d3cd233f3542",
+          "label": "gallery",
+          "relevance": null,
+          "rationale": null
+        },
+        {
+          "definition_id": "def-c5945d0d3f3ec599f5cefbe8eb8b6a3bb941de1ed4435b89be3a2ada0487e6da",
+          "label": "select",
+          "relevance": null,
+          "rationale": null
+        },
+        {
+          "definition_id": "def-d5697afa88b1b44f4fc04b69a0beaf1544346a5db32bec1f9917f5bb9b52e3a7",
+          "label": "video",
+          "relevance": null,
+          "rationale": null
+        },
+        {
+          "definition_id": "def-d8db3373b1fab07ed86d0324067679790236b8930aafc5211d6f96b3c0e78553",
+          "label": "tabs",
+          "relevance": null,
+          "rationale": null
+        },
+        {
+          "definition_id": "def-df7ec9f507495d50661e7f1483457e1ea3240701d69941b9386326e5440829a5",
+          "label": "text",
+          "relevance": null,
+          "rationale": null
+        }
+      ]
+    },
+    {
+      "query": "Расположить заголовок и поле ввода вертикально",
+      "judgments": [
+        {
+          "definition_id": "def-0b88d00b6b601e10f7b66e5b76e84bdc62f694c5b48a59bb9a9cf28fcd5ee2f8",
+          "label": "gif",
+          "relevance": null,
+          "rationale": null
+        },
+        {
+          "definition_id": "def-0ed450517ea8f0ade7d48085914a75601f712afff76c827f6ffa973cc9729bd7",
+          "label": "image",
+          "relevance": null,
+          "rationale": null
+        },
+        {
+          "definition_id": "def-1bed94aebd070eab326cd995c04461aa95b1a068ae05b3a6a216a3d56c235053",
+          "label": "separator",
+          "relevance": null,
+          "rationale": null
+        },
+        {
+          "definition_id": "def-31548dd25e688b1958a1347842f89b890092fe6c24c634c65496253c37efda56",
+          "label": "grid",
+          "relevance": null,
+          "rationale": null
+        },
+        {
+          "definition_id": "def-351b6f490e01b2205ed8ae4c92aaaba71d16485182a8c939be2c3f1c8a0e5429",
+          "label": "input",
+          "relevance": null,
+          "rationale": null
+        },
+        {
+          "definition_id": "def-47fc7c0ca63109dfaca8b31f75da30aca20e1f71f95415a0951cfe1f61c3f3fd",
+          "label": "pager",
+          "relevance": null,
+          "rationale": null
+        },
+        {
+          "definition_id": "def-49e4582c0606e6e3e85a0b2856804050acf946ac82de50accab2c017dbe7396d",
+          "label": "slider",
+          "relevance": null,
+          "rationale": null
+        },
+        {
+          "definition_id": "def-53e6075b6da71fd44dd55e2284564140cbefc84845bd2bc08469fbfcf7943b4f",
+          "label": "custom",
+          "relevance": null,
+          "rationale": null
+        },
+        {
+          "definition_id": "def-54b67ed0b5a03ffbe8ef82a7e4e4c6069955e971753bf88e5c4ece898f684668",
+          "label": "state",
+          "relevance": null,
+          "rationale": null
+        },
+        {
+          "definition_id": "def-57f1d0ea9615d53357cdc92ae109ab82c502f59e4f4f6b6d24af19be6b6393fd",
+          "label": "container",
+          "relevance": null,
+          "rationale": null
+        },
+        {
+          "definition_id": "def-8a0c54fbcb2f4e1d8b3f3e7b6fa00945d86f9c249f0078cb8305011566c8b281",
+          "label": "indicator",
+          "relevance": null,
+          "rationale": null
+        },
+        {
+          "definition_id": "def-add99bab6be2b6cb92acc6f182ea363c74f93e5818a3923e7d2089613af69878",
+          "label": "switch",
+          "relevance": null,
+          "rationale": null
+        },
+        {
+          "definition_id": "def-ae24d82865ffae97e7eae75050abd2a102f067262d6e67701d25d3cd233f3542",
+          "label": "gallery",
+          "relevance": null,
+          "rationale": null
+        },
+        {
+          "definition_id": "def-c5945d0d3f3ec599f5cefbe8eb8b6a3bb941de1ed4435b89be3a2ada0487e6da",
+          "label": "select",
+          "relevance": null,
+          "rationale": null
+        },
+        {
+          "definition_id": "def-d5697afa88b1b44f4fc04b69a0beaf1544346a5db32bec1f9917f5bb9b52e3a7",
+          "label": "video",
+          "relevance": null,
+          "rationale": null
+        },
+        {
+          "definition_id": "def-d8db3373b1fab07ed86d0324067679790236b8930aafc5211d6f96b3c0e78553",
+          "label": "tabs",
+          "relevance": null,
+          "rationale": null
+        },
+        {
+          "definition_id": "def-df7ec9f507495d50661e7f1483457e1ea3240701d69941b9386326e5440829a5",
+          "label": "text",
+          "relevance": null,
+          "rationale": null
+        }
+      ]
+    },
+    {
+      "query": "Показать горизонтальную прокручиваемую коллекцию карточек заданий",
+      "judgments": [
+        {
+          "definition_id": "def-0b88d00b6b601e10f7b66e5b76e84bdc62f694c5b48a59bb9a9cf28fcd5ee2f8",
+          "label": "gif",
+          "relevance": null,
+          "rationale": null
+        },
+        {
+          "definition_id": "def-0ed450517ea8f0ade7d48085914a75601f712afff76c827f6ffa973cc9729bd7",
+          "label": "image",
+          "relevance": null,
+          "rationale": null
+        },
+        {
+          "definition_id": "def-1bed94aebd070eab326cd995c04461aa95b1a068ae05b3a6a216a3d56c235053",
+          "label": "separator",
+          "relevance": null,
+          "rationale": null
+        },
+        {
+          "definition_id": "def-31548dd25e688b1958a1347842f89b890092fe6c24c634c65496253c37efda56",
+          "label": "grid",
+          "relevance": null,
+          "rationale": null
+        },
+        {
+          "definition_id": "def-351b6f490e01b2205ed8ae4c92aaaba71d16485182a8c939be2c3f1c8a0e5429",
+          "label": "input",
+          "relevance": null,
+          "rationale": null
+        },
+        {
+          "definition_id": "def-47fc7c0ca63109dfaca8b31f75da30aca20e1f71f95415a0951cfe1f61c3f3fd",
+          "label": "pager",
+          "relevance": null,
+          "rationale": null
+        },
+        {
+          "definition_id": "def-49e4582c0606e6e3e85a0b2856804050acf946ac82de50accab2c017dbe7396d",
+          "label": "slider",
+          "relevance": null,
+          "rationale": null
+        },
+        {
+          "definition_id": "def-53e6075b6da71fd44dd55e2284564140cbefc84845bd2bc08469fbfcf7943b4f",
+          "label": "custom",
+          "relevance": null,
+          "rationale": null
+        },
+        {
+          "definition_id": "def-54b67ed0b5a03ffbe8ef82a7e4e4c6069955e971753bf88e5c4ece898f684668",
+          "label": "state",
+          "relevance": null,
+          "rationale": null
+        },
+        {
+          "definition_id": "def-57f1d0ea9615d53357cdc92ae109ab82c502f59e4f4f6b6d24af19be6b6393fd",
+          "label": "container",
+          "relevance": null,
+          "rationale": null
+        },
+        {
+          "definition_id": "def-8a0c54fbcb2f4e1d8b3f3e7b6fa00945d86f9c249f0078cb8305011566c8b281",
+          "label": "indicator",
+          "relevance": null,
+          "rationale": null
+        },
+        {
+          "definition_id": "def-add99bab6be2b6cb92acc6f182ea363c74f93e5818a3923e7d2089613af69878",
+          "label": "switch",
+          "relevance": null,
+          "rationale": null
+        },
+        {
+          "definition_id": "def-ae24d82865ffae97e7eae75050abd2a102f067262d6e67701d25d3cd233f3542",
+          "label": "gallery",
+          "relevance": null,
+          "rationale": null
+        },
+        {
+          "definition_id": "def-c5945d0d3f3ec599f5cefbe8eb8b6a3bb941de1ed4435b89be3a2ada0487e6da",
+          "label": "select",
+          "relevance": null,
+          "rationale": null
+        },
+        {
+          "definition_id": "def-d5697afa88b1b44f4fc04b69a0beaf1544346a5db32bec1f9917f5bb9b52e3a7",
+          "label": "video",
+          "relevance": null,
+          "rationale": null
+        },
+        {
+          "definition_id": "def-d8db3373b1fab07ed86d0324067679790236b8930aafc5211d6f96b3c0e78553",
+          "label": "tabs",
+          "relevance": null,
+          "rationale": null
+        },
+        {
+          "definition_id": "def-df7ec9f507495d50661e7f1483457e1ea3240701d69941b9386326e5440829a5",
+          "label": "text",
+          "relevance": null,
+          "rationale": null
+        }
+      ]
+    },
+    {
+      "query": "Выбрать несколько заданий из списка",
+      "judgments": [
+        {
+          "definition_id": "def-0b88d00b6b601e10f7b66e5b76e84bdc62f694c5b48a59bb9a9cf28fcd5ee2f8",
+          "label": "gif",
+          "relevance": null,
+          "rationale": null
+        },
+        {
+          "definition_id": "def-0ed450517ea8f0ade7d48085914a75601f712afff76c827f6ffa973cc9729bd7",
+          "label": "image",
+          "relevance": null,
+          "rationale": null
+        },
+        {
+          "definition_id": "def-1bed94aebd070eab326cd995c04461aa95b1a068ae05b3a6a216a3d56c235053",
+          "label": "separator",
+          "relevance": null,
+          "rationale": null
+        },
+        {
+          "definition_id": "def-31548dd25e688b1958a1347842f89b890092fe6c24c634c65496253c37efda56",
+          "label": "grid",
+          "relevance": null,
+          "rationale": null
+        },
+        {
+          "definition_id": "def-351b6f490e01b2205ed8ae4c92aaaba71d16485182a8c939be2c3f1c8a0e5429",
+          "label": "input",
+          "relevance": null,
+          "rationale": null
+        },
+        {
+          "definition_id": "def-47fc7c0ca63109dfaca8b31f75da30aca20e1f71f95415a0951cfe1f61c3f3fd",
+          "label": "pager",
+          "relevance": null,
+          "rationale": null
+        },
+        {
+          "definition_id": "def-49e4582c0606e6e3e85a0b2856804050acf946ac82de50accab2c017dbe7396d",
+          "label": "slider",
+          "relevance": null,
+          "rationale": null
+        },
+        {
+          "definition_id": "def-53e6075b6da71fd44dd55e2284564140cbefc84845bd2bc08469fbfcf7943b4f",
+          "label": "custom",
+          "relevance": null,
+          "rationale": null
+        },
+        {
+          "definition_id": "def-54b67ed0b5a03ffbe8ef82a7e4e4c6069955e971753bf88e5c4ece898f684668",
+          "label": "state",
+          "relevance": null,
+          "rationale": null
+        },
+        {
+          "definition_id": "def-57f1d0ea9615d53357cdc92ae109ab82c502f59e4f4f6b6d24af19be6b6393fd",
+          "label": "container",
+          "relevance": null,
+          "rationale": null
+        },
+        {
+          "definition_id": "def-8a0c54fbcb2f4e1d8b3f3e7b6fa00945d86f9c249f0078cb8305011566c8b281",
+          "label": "indicator",
+          "relevance": null,
+          "rationale": null
+        },
+        {
+          "definition_id": "def-add99bab6be2b6cb92acc6f182ea363c74f93e5818a3923e7d2089613af69878",
+          "label": "switch",
+          "relevance": null,
+          "rationale": null
+        },
+        {
+          "definition_id": "def-ae24d82865ffae97e7eae75050abd2a102f067262d6e67701d25d3cd233f3542",
+          "label": "gallery",
+          "relevance": null,
+          "rationale": null
+        },
+        {
+          "definition_id": "def-c5945d0d3f3ec599f5cefbe8eb8b6a3bb941de1ed4435b89be3a2ada0487e6da",
+          "label": "select",
+          "relevance": null,
+          "rationale": null
+        },
+        {
+          "definition_id": "def-d5697afa88b1b44f4fc04b69a0beaf1544346a5db32bec1f9917f5bb9b52e3a7",
+          "label": "video",
+          "relevance": null,
+          "rationale": null
+        },
+        {
+          "definition_id": "def-d8db3373b1fab07ed86d0324067679790236b8930aafc5211d6f96b3c0e78553",
+          "label": "tabs",
+          "relevance": null,
+          "rationale": null
+        },
+        {
+          "definition_id": "def-df7ec9f507495d50661e7f1483457e1ea3240701d69941b9386326e5440829a5",
+          "label": "text",
+          "relevance": null,
+          "rationale": null
+        }
+      ]
+    }
+  ]
+}

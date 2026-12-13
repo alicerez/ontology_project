@@ -1,0 +1,2333 @@
+[
+  {
+    "name": "getArrayString",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/array.ts",
+    "line": 238,
+    "raw_tail": "[\n        ARRAY,\n        INTEGER\n    ], getArrayString)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "getStringFromArray",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/array.ts",
+    "line": 242,
+    "raw_tail": "[\n        ARRAY,\n        INTEGER\n    ], getArrayString)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "getArrayNumber",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/array.ts",
+    "line": 247,
+    "raw_tail": "[\n        ARRAY,\n        INTEGER\n    ], getArrayNumber)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "getNumberFromArray",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/array.ts",
+    "line": 251,
+    "raw_tail": "[\n        ARRAY,\n        INTEGER\n    ], getArrayNumber)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "getArrayInteger",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/array.ts",
+    "line": 256,
+    "raw_tail": "[\n        ARRAY,\n        INTEGER\n    ], getArrayInteger)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "getIntegerFromArray",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/array.ts",
+    "line": 260,
+    "raw_tail": "[\n        ARRAY,\n        INTEGER\n    ], getArrayInteger)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "getArrayBoolean",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/array.ts",
+    "line": 265,
+    "raw_tail": "[\n        ARRAY,\n        INTEGER\n    ], getArrayBoolean)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "getBooleanFromArray",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/array.ts",
+    "line": 269,
+    "raw_tail": "[\n        ARRAY,\n        INTEGER\n    ], getArrayBoolean)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "getArrayColor",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/array.ts",
+    "line": 274,
+    "raw_tail": "[\n        ARRAY,\n        INTEGER\n    ], getArrayColor)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "getColorFromArray",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/array.ts",
+    "line": 278,
+    "raw_tail": "[\n        ARRAY,\n        INTEGER\n    ], getArrayColor)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "getArrayUrl",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/array.ts",
+    "line": 283,
+    "raw_tail": "[\n        ARRAY,\n        INTEGER\n    ], getArrayUrl)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "getUrlFromArray",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/array.ts",
+    "line": 287,
+    "raw_tail": "[\n        ARRAY,\n        INTEGER\n    ], getArrayUrl)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "getArrayFromArray",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/array.ts",
+    "line": 292,
+    "raw_tail": "[\n        ARRAY,\n        INTEGER\n    ], getArrayArray)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "getDictFromArray",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/array.ts",
+    "line": 297,
+    "raw_tail": "[\n        ARRAY,\n        INTEGER\n    ], getArrayDict)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "getArrayOptString",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/array.ts",
+    "line": 302,
+    "raw_tail": "[\n        ARRAY,\n        INTEGER,\n        STRING\n    ], getArrayOptString)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "getOptStringFromArray",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/array.ts",
+    "line": 307,
+    "raw_tail": "[\n        ARRAY,\n        INTEGER,\n        STRING\n    ], getArrayOptString)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "getArrayOptNumber",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/array.ts",
+    "line": 313,
+    "raw_tail": "[\n        ARRAY,\n        INTEGER,\n        NUMBER\n    ], getArrayOptNumber)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "getOptNumberFromArray",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/array.ts",
+    "line": 318,
+    "raw_tail": "[\n        ARRAY,\n        INTEGER,\n        NUMBER\n    ], getArrayOptNumber)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "getArrayOptInteger",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/array.ts",
+    "line": 324,
+    "raw_tail": "[\n        ARRAY,\n        INTEGER,\n        INTEGER\n    ], getArrayOptInteger)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "getOptIntegerFromArray",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/array.ts",
+    "line": 329,
+    "raw_tail": "[\n        ARRAY,\n        INTEGER,\n        INTEGER\n    ], getArrayOptInteger)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "getArrayOptBoolean",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/array.ts",
+    "line": 335,
+    "raw_tail": "[\n        ARRAY,\n        INTEGER,\n        BOOLEAN\n    ], getArrayOptBoolean)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "getOptBooleanFromArray",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/array.ts",
+    "line": 340,
+    "raw_tail": "[\n        ARRAY,\n        INTEGER,\n        BOOLEAN\n    ], getArrayOptBoolean)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "getArrayOptColor",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/array.ts",
+    "line": 346,
+    "raw_tail": "[\n        ARRAY,\n        INTEGER,\n        COLOR\n    ], getArrayOptColor)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "getOptColorFromArray",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/array.ts",
+    "line": 351,
+    "raw_tail": "[\n        ARRAY,\n        INTEGER,\n        COLOR\n    ], getArrayOptColor)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "getArrayOptColor",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/array.ts",
+    "line": 356,
+    "raw_tail": "[\n        ARRAY,\n        INTEGER,\n        STRING\n    ], getArrayOptColor)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "getOptColorFromArray",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/array.ts",
+    "line": 361,
+    "raw_tail": "[\n        ARRAY,\n        INTEGER,\n        STRING\n    ], getArrayOptColor)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "getArrayOptUrl",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/array.ts",
+    "line": 367,
+    "raw_tail": "[\n        ARRAY,\n        INTEGER,\n        URL\n    ], getArrayOptUrl)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "getOptUrlFromArray",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/array.ts",
+    "line": 372,
+    "raw_tail": "[\n        ARRAY,\n        INTEGER,\n        URL\n    ], getArrayOptUrl)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "getArrayOptUrl",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/array.ts",
+    "line": 377,
+    "raw_tail": "[\n        ARRAY,\n        INTEGER,\n        STRING\n    ], getArrayOptUrl)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "getOptUrlFromArray",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/array.ts",
+    "line": 382,
+    "raw_tail": "[\n        ARRAY,\n        INTEGER,\n        STRING\n    ], getArrayOptUrl)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "getOptArrayFromArray",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/array.ts",
+    "line": 388,
+    "raw_tail": "[\n        ARRAY,\n        INTEGER\n    ], getArrayOptArray)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "getOptDictFromArray",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/array.ts",
+    "line": 393,
+    "raw_tail": "[\n        ARRAY,\n        INTEGER\n    ], getArrayOptDict)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "len",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/array.ts",
+    "line": 398,
+    "raw_tail": "[\n        ARRAY\n    ], len)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "getString",
+    "kind": "registerMethod",
+    "file": "expressions/funcs/array.ts",
+    "line": 402,
+    "raw_tail": "[ARRAY, INTEGER], getArrayString)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "getInteger",
+    "kind": "registerMethod",
+    "file": "expressions/funcs/array.ts",
+    "line": 403,
+    "raw_tail": "[ARRAY, INTEGER], getArrayInteger)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "getNumber",
+    "kind": "registerMethod",
+    "file": "expressions/funcs/array.ts",
+    "line": 404,
+    "raw_tail": "[ARRAY, INTEGER], getArrayNumber)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "getBoolean",
+    "kind": "registerMethod",
+    "file": "expressions/funcs/array.ts",
+    "line": 405,
+    "raw_tail": "[ARRAY, INTEGER], getArrayBoolean)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "getUrl",
+    "kind": "registerMethod",
+    "file": "expressions/funcs/array.ts",
+    "line": 406,
+    "raw_tail": "[ARRAY, INTEGER], getArrayUrl)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "getColor",
+    "kind": "registerMethod",
+    "file": "expressions/funcs/array.ts",
+    "line": 407,
+    "raw_tail": "[ARRAY, INTEGER], getArrayColor)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "getArray",
+    "kind": "registerMethod",
+    "file": "expressions/funcs/array.ts",
+    "line": 408,
+    "raw_tail": "[ARRAY, INTEGER], getArrayArray)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "getDict",
+    "kind": "registerMethod",
+    "file": "expressions/funcs/array.ts",
+    "line": 409,
+    "raw_tail": "[ARRAY, INTEGER], getArrayDict)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "isEmpty",
+    "kind": "registerMethod",
+    "file": "expressions/funcs/array.ts",
+    "line": 410,
+    "raw_tail": "[ARRAY], isEmpty)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "filter",
+    "kind": "registerMethod",
+    "file": "expressions/funcs/array.ts",
+    "line": 411,
+    "raw_tail": "[ARRAY, FUNCTION], filter)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "getColorAlpha",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/colors.ts",
+    "line": 118,
+    "raw_tail": "[STRING], getColorAlpha)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "getColorAlpha",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/colors.ts",
+    "line": 119,
+    "raw_tail": "[COLOR], getColorAlpha)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "getColorRed",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/colors.ts",
+    "line": 120,
+    "raw_tail": "[STRING], getColorRed)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "getColorRed",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/colors.ts",
+    "line": 121,
+    "raw_tail": "[COLOR], getColorRed)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "getColorGreen",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/colors.ts",
+    "line": 122,
+    "raw_tail": "[STRING], getColorGreen)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "getColorGreen",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/colors.ts",
+    "line": 123,
+    "raw_tail": "[COLOR], getColorGreen)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "getColorBlue",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/colors.ts",
+    "line": 124,
+    "raw_tail": "[STRING], getColorBlue)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "getColorBlue",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/colors.ts",
+    "line": 125,
+    "raw_tail": "[COLOR], getColorBlue)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "setColorAlpha",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/colors.ts",
+    "line": 127,
+    "raw_tail": "[STRING, NUMBER], setColorAlpha)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "setColorAlpha",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/colors.ts",
+    "line": 128,
+    "raw_tail": "[COLOR, NUMBER], setColorAlpha)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "setColorRed",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/colors.ts",
+    "line": 129,
+    "raw_tail": "[STRING, NUMBER], setColorRed)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "setColorRed",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/colors.ts",
+    "line": 130,
+    "raw_tail": "[COLOR, NUMBER], setColorRed)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "setColorGreen",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/colors.ts",
+    "line": 131,
+    "raw_tail": "[STRING, NUMBER], setColorGreen)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "setColorGreen",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/colors.ts",
+    "line": 132,
+    "raw_tail": "[COLOR, NUMBER], setColorGreen)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "setColorBlue",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/colors.ts",
+    "line": 133,
+    "raw_tail": "[STRING, NUMBER], setColorBlue)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "setColorBlue",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/colors.ts",
+    "line": 134,
+    "raw_tail": "[COLOR, NUMBER], setColorBlue)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "rgb",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/colors.ts",
+    "line": 136,
+    "raw_tail": "[NUMBER, NUMBER, NUMBER], rgb)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "argb",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/colors.ts",
+    "line": 137,
+    "raw_tail": "[NUMBER, NUMBER, NUMBER, NUMBER], argb)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "alphaBlend",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/colors.ts",
+    "line": 139,
+    "raw_tail": "[COLOR, COLOR], alphaBlend)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "parseUnixTime",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/datetime.ts",
+    "line": 213,
+    "raw_tail": "[INTEGER], parseUnixTime)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "parseUnixTimeAsLocal",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/datetime.ts",
+    "line": 214,
+    "raw_tail": "[INTEGER], parseUnixTimeAsLocal)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "nowLocal",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/datetime.ts",
+    "line": 215,
+    "raw_tail": "[], nowLocal)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "addMillis",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/datetime.ts",
+    "line": 216,
+    "raw_tail": "[DATETIME, INTEGER], addMillis)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "setYear",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/datetime.ts",
+    "line": 218,
+    "raw_tail": "[DATETIME, INTEGER], setYear)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "setMonth",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/datetime.ts",
+    "line": 219,
+    "raw_tail": "[DATETIME, INTEGER], setMonth)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "setDay",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/datetime.ts",
+    "line": 220,
+    "raw_tail": "[DATETIME, INTEGER], setDay)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "setHours",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/datetime.ts",
+    "line": 221,
+    "raw_tail": "[DATETIME, INTEGER], setHours)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "setMinutes",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/datetime.ts",
+    "line": 222,
+    "raw_tail": "[DATETIME, INTEGER], setMinutes)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "setSeconds",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/datetime.ts",
+    "line": 223,
+    "raw_tail": "[DATETIME, INTEGER], setSeconds)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "setMillis",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/datetime.ts",
+    "line": 224,
+    "raw_tail": "[DATETIME, INTEGER], setMillis)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "getYear",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/datetime.ts",
+    "line": 226,
+    "raw_tail": "[DATETIME], getYear)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "getMonth",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/datetime.ts",
+    "line": 227,
+    "raw_tail": "[DATETIME], getMonth)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "getDay",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/datetime.ts",
+    "line": 228,
+    "raw_tail": "[DATETIME], getDay)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "getDayOfWeek",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/datetime.ts",
+    "line": 229,
+    "raw_tail": "[DATETIME], getDayOfWeek)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "getHours",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/datetime.ts",
+    "line": 230,
+    "raw_tail": "[DATETIME], getHours)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "getMinutes",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/datetime.ts",
+    "line": 231,
+    "raw_tail": "[DATETIME], getMinutes)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "getSeconds",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/datetime.ts",
+    "line": 232,
+    "raw_tail": "[DATETIME], getSeconds)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "getMillis",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/datetime.ts",
+    "line": 233,
+    "raw_tail": "[DATETIME], getMillis)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "formatDateAsLocal",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/datetime.ts",
+    "line": 235,
+    "raw_tail": "[DATETIME, STRING], formatAsLocal)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "formatDateAsUTC",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/datetime.ts",
+    "line": 236,
+    "raw_tail": "[DATETIME, STRING], formatAsUTC)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "formatDateAsLocalWithLocale",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/datetime.ts",
+    "line": 237,
+    "raw_tail": "[DATETIME, STRING, STRING], formatAsLocal)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "formatDateAsUTCWithLocale",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/datetime.ts",
+    "line": 238,
+    "raw_tail": "[DATETIME, STRING, STRING], formatAsUTC)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "getTimestamp",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/datetime.ts",
+    "line": 240,
+    "raw_tail": "[DATETIME], getTimestamp)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "getDictString",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/dict.ts",
+    "line": 141,
+    "raw_tail": "[DICT, STRING_VARARG], getDictString)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "getStringFromDict",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/dict.ts",
+    "line": 142,
+    "raw_tail": "[DICT, STRING_VARARG], getDictString)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "getDictNumber",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/dict.ts",
+    "line": 144,
+    "raw_tail": "[DICT, STRING_VARARG], getDictNumber)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "getNumberFromDict",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/dict.ts",
+    "line": 145,
+    "raw_tail": "[DICT, STRING_VARARG], getDictNumber)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "getDictInteger",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/dict.ts",
+    "line": 147,
+    "raw_tail": "[DICT, STRING_VARARG], getDictInteger)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "getIntegerFromDict",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/dict.ts",
+    "line": 148,
+    "raw_tail": "[DICT, STRING_VARARG], getDictInteger)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "getDictBoolean",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/dict.ts",
+    "line": 150,
+    "raw_tail": "[DICT, STRING_VARARG], getDictBoolean)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "getBooleanFromDict",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/dict.ts",
+    "line": 151,
+    "raw_tail": "[DICT, STRING_VARARG], getDictBoolean)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "getDictColor",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/dict.ts",
+    "line": 153,
+    "raw_tail": "[DICT, STRING_VARARG], getDictColor)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "getColorFromDict",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/dict.ts",
+    "line": 154,
+    "raw_tail": "[DICT, STRING_VARARG], getDictColor)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "getDictUrl",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/dict.ts",
+    "line": 156,
+    "raw_tail": "[DICT, STRING_VARARG], getDictUrl)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "getUrlFromDict",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/dict.ts",
+    "line": 157,
+    "raw_tail": "[DICT, STRING_VARARG], getDictUrl)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "getDictOptString",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/dict.ts",
+    "line": 159,
+    "raw_tail": "[STRING, DICT, STRING_VARARG], getDictOptString)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "getOptStringFromDict",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/dict.ts",
+    "line": 160,
+    "raw_tail": "[STRING, DICT, STRING_VARARG], getDictOptString)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "getDictOptNumber",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/dict.ts",
+    "line": 162,
+    "raw_tail": "[NUMBER, DICT, STRING_VARARG], getDictOptNumber)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "getOptNumberFromDict",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/dict.ts",
+    "line": 163,
+    "raw_tail": "[NUMBER, DICT, STRING_VARARG], getDictOptNumber)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "getDictOptInteger",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/dict.ts",
+    "line": 165,
+    "raw_tail": "[INTEGER, DICT, STRING_VARARG], getDictOptInteger)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "getOptIntegerFromDict",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/dict.ts",
+    "line": 166,
+    "raw_tail": "[INTEGER, DICT, STRING_VARARG], getDictOptInteger)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "getDictOptBoolean",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/dict.ts",
+    "line": 168,
+    "raw_tail": "[BOOLEAN, DICT, STRING_VARARG], getDictOptBoolean)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "getOptBooleanFromDict",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/dict.ts",
+    "line": 169,
+    "raw_tail": "[BOOLEAN, DICT, STRING_VARARG], getDictOptBoolean)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "getDictOptColor",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/dict.ts",
+    "line": 171,
+    "raw_tail": "[COLOR, DICT, STRING_VARARG], getDictOptColor)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "getOptColorFromDict",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/dict.ts",
+    "line": 172,
+    "raw_tail": "[COLOR, DICT, STRING_VARARG], getDictOptColor)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "getDictOptColor",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/dict.ts",
+    "line": 174,
+    "raw_tail": "[STRING, DICT, STRING_VARARG], getDictOptColor)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "getOptColorFromDict",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/dict.ts",
+    "line": 175,
+    "raw_tail": "[STRING, DICT, STRING_VARARG], getDictOptColor)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "getDictOptUrl",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/dict.ts",
+    "line": 177,
+    "raw_tail": "[STRING, DICT, STRING_VARARG], getDictOptUrl)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "getOptUrlFromDict",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/dict.ts",
+    "line": 178,
+    "raw_tail": "[STRING, DICT, STRING_VARARG], getDictOptUrl)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "getDictOptUrl",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/dict.ts",
+    "line": 180,
+    "raw_tail": "[URL, DICT, STRING_VARARG], getDictOptUrl)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "getOptUrlFromDict",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/dict.ts",
+    "line": 181,
+    "raw_tail": "[URL, DICT, STRING_VARARG], getDictOptUrl)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "getDictFromDict",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/dict.ts",
+    "line": 183,
+    "raw_tail": "[DICT, STRING_VARARG], getDictDict)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "getArrayFromDict",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/dict.ts",
+    "line": 185,
+    "raw_tail": "[DICT, STRING_VARARG], getDictArray)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "getOptArrayFromDict",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/dict.ts",
+    "line": 187,
+    "raw_tail": "[DICT, STRING_VARARG], getDictOptArray)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "getOptDictFromDict",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/dict.ts",
+    "line": 189,
+    "raw_tail": "[DICT, STRING_VARARG], getDictOptDict)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "len",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/dict.ts",
+    "line": 191,
+    "raw_tail": "[DICT], len)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "getDictKeys",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/dict.ts",
+    "line": 192,
+    "raw_tail": "[DICT], getDictKeys)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "getDictValues",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/dict.ts",
+    "line": 193,
+    "raw_tail": "[DICT], getDictValues)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "getString",
+    "kind": "registerMethod",
+    "file": "expressions/funcs/dict.ts",
+    "line": 195,
+    "raw_tail": "[DICT, STRING_VARARG], getDictString)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "getBoolean",
+    "kind": "registerMethod",
+    "file": "expressions/funcs/dict.ts",
+    "line": 196,
+    "raw_tail": "[DICT, STRING_VARARG], getDictBoolean)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "getInteger",
+    "kind": "registerMethod",
+    "file": "expressions/funcs/dict.ts",
+    "line": 197,
+    "raw_tail": "[DICT, STRING_VARARG], getDictInteger)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "getNumber",
+    "kind": "registerMethod",
+    "file": "expressions/funcs/dict.ts",
+    "line": 198,
+    "raw_tail": "[DICT, STRING_VARARG], getDictNumber)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "getUrl",
+    "kind": "registerMethod",
+    "file": "expressions/funcs/dict.ts",
+    "line": 199,
+    "raw_tail": "[DICT, STRING_VARARG], getDictUrl)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "getColor",
+    "kind": "registerMethod",
+    "file": "expressions/funcs/dict.ts",
+    "line": 200,
+    "raw_tail": "[DICT, STRING_VARARG], getDictColor)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "getArray",
+    "kind": "registerMethod",
+    "file": "expressions/funcs/dict.ts",
+    "line": 201,
+    "raw_tail": "[DICT, STRING_VARARG], getDictArray)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "getDict",
+    "kind": "registerMethod",
+    "file": "expressions/funcs/dict.ts",
+    "line": 202,
+    "raw_tail": "[DICT, STRING_VARARG], getDictDict)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "containsKey",
+    "kind": "registerMethod",
+    "file": "expressions/funcs/dict.ts",
+    "line": 203,
+    "raw_tail": "[DICT, STRING], containsKey)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "isEmpty",
+    "kind": "registerMethod",
+    "file": "expressions/funcs/dict.ts",
+    "line": 204,
+    "raw_tail": "[DICT], isEmpty)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "getKeys",
+    "kind": "registerMethod",
+    "file": "expressions/funcs/dict.ts",
+    "line": 205,
+    "raw_tail": "[DICT], getDictKeys)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "getValues",
+    "kind": "registerMethod",
+    "file": "expressions/funcs/dict.ts",
+    "line": 206,
+    "raw_tail": "[DICT], getDictValues)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "getIntervalSeconds",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/interval.ts",
+    "line": 68,
+    "raw_tail": "[INTEGER], getIntervalSeconds)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "getIntervalTotalSeconds",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/interval.ts",
+    "line": 69,
+    "raw_tail": "[INTEGER], getIntervalTotalSeconds)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "getIntervalMinutes",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/interval.ts",
+    "line": 70,
+    "raw_tail": "[INTEGER], getIntervalMinutes)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "getIntervalTotalMinutes",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/interval.ts",
+    "line": 71,
+    "raw_tail": "[INTEGER], getIntervalTotalMinutes)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "getIntervalHours",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/interval.ts",
+    "line": 72,
+    "raw_tail": "[INTEGER], getIntervalHours)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "getIntervalTotalHours",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/interval.ts",
+    "line": 73,
+    "raw_tail": "[INTEGER], getIntervalTotalHours)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "getIntervalTotalDays",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/interval.ts",
+    "line": 74,
+    "raw_tail": "[INTEGER], getIntervalTotalDays)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "getIntervalTotalWeeks",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/interval.ts",
+    "line": 75,
+    "raw_tail": "[INTEGER], getIntervalTotalWeeks)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "div",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/math.ts",
+    "line": 326,
+    "raw_tail": "[INTEGER, INTEGER], divInteger)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "div",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/math.ts",
+    "line": 327,
+    "raw_tail": "[NUMBER, NUMBER], divNumber)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "mod",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/math.ts",
+    "line": 329,
+    "raw_tail": "[INTEGER, INTEGER], modInteger)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "mod",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/math.ts",
+    "line": 330,
+    "raw_tail": "[NUMBER, NUMBER], modNumber)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "mul",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/math.ts",
+    "line": 332,
+    "raw_tail": "[{\n        type: INTEGER,\n        isVararg: true\n    }], mulInteger)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "mul",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/math.ts",
+    "line": 336,
+    "raw_tail": "[{\n        type: NUMBER,\n        isVararg: true\n    }], mulNumber)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "sub",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/math.ts",
+    "line": 341,
+    "raw_tail": "[{\n        type: INTEGER,\n        isVararg: true\n    }], subInteger)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "sub",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/math.ts",
+    "line": 345,
+    "raw_tail": "[{\n        type: NUMBER,\n        isVararg: true\n    }], subNumber)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "sum",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/math.ts",
+    "line": 350,
+    "raw_tail": "[{\n        type: INTEGER,\n        isVararg: true\n    }], sumInteger)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "sum",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/math.ts",
+    "line": 354,
+    "raw_tail": "[{\n        type: NUMBER,\n        isVararg: true\n    }], sumNumber)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "abs",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/math.ts",
+    "line": 359,
+    "raw_tail": "[INTEGER], absInteger)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "abs",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/math.ts",
+    "line": 360,
+    "raw_tail": "[NUMBER], absNumber)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "max",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/math.ts",
+    "line": 362,
+    "raw_tail": "[{\n        type: INTEGER,\n        isVararg: true\n    }], maxInt)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "max",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/math.ts",
+    "line": 366,
+    "raw_tail": "[{\n        type: NUMBER,\n        isVararg: true\n    }], maxNum)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "min",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/math.ts",
+    "line": 371,
+    "raw_tail": "[{\n        type: INTEGER,\n        isVararg: true\n    }], minInt)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "min",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/math.ts",
+    "line": 375,
+    "raw_tail": "[{\n        type: NUMBER,\n        isVararg: true\n    }], minNum)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "maxNumber",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/math.ts",
+    "line": 380,
+    "raw_tail": "[], maxNumber)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "minNumber",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/math.ts",
+    "line": 381,
+    "raw_tail": "[], minNumber)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "maxInteger",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/math.ts",
+    "line": 383,
+    "raw_tail": "[], maxInteger)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "minInteger",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/math.ts",
+    "line": 384,
+    "raw_tail": "[], minInteger)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "round",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/math.ts",
+    "line": 386,
+    "raw_tail": "[NUMBER], round)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "floor",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/math.ts",
+    "line": 387,
+    "raw_tail": "[NUMBER], floor)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "ceil",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/math.ts",
+    "line": 388,
+    "raw_tail": "[NUMBER], ceil)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "signum",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/math.ts",
+    "line": 390,
+    "raw_tail": "[INTEGER], signumInteger)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "signum",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/math.ts",
+    "line": 391,
+    "raw_tail": "[NUMBER], signumNumber)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "copySign",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/math.ts",
+    "line": 393,
+    "raw_tail": "[INTEGER, INTEGER], copySignInteger)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "copySign",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/math.ts",
+    "line": 394,
+    "raw_tail": "[NUMBER, NUMBER], copySignNumber)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "toString",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/std.ts",
+    "line": 339,
+    "raw_tail": "[INTEGER], toString)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "toString",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/std.ts",
+    "line": 340,
+    "raw_tail": "[NUMBER], toString)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "toString",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/std.ts",
+    "line": 341,
+    "raw_tail": "[BOOLEAN], toString)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "toString",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/std.ts",
+    "line": 342,
+    "raw_tail": "[COLOR], toString)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "toString",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/std.ts",
+    "line": 343,
+    "raw_tail": "[URL], toString)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "toString",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/std.ts",
+    "line": 344,
+    "raw_tail": "[STRING], toString)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "toString",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/std.ts",
+    "line": 345,
+    "raw_tail": "[ARRAY], toString)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "toString",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/std.ts",
+    "line": 346,
+    "raw_tail": "[DICT], toString)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "toNumber",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/std.ts",
+    "line": 348,
+    "raw_tail": "[INTEGER], toNumber)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "toNumber",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/std.ts",
+    "line": 349,
+    "raw_tail": "[STRING], toNumber)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "toInteger",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/std.ts",
+    "line": 351,
+    "raw_tail": "[NUMBER], toIntegerNumber)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "toInteger",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/std.ts",
+    "line": 352,
+    "raw_tail": "[STRING], toIntegerString)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "toInteger",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/std.ts",
+    "line": 353,
+    "raw_tail": "[BOOLEAN], toIntegerBoolean)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "toBoolean",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/std.ts",
+    "line": 355,
+    "raw_tail": "[INTEGER], toBooleanInteger)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "toBoolean",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/std.ts",
+    "line": 356,
+    "raw_tail": "[STRING], toBooleanString)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "toColor",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/std.ts",
+    "line": 358,
+    "raw_tail": "[STRING], toColor)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "toUrl",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/std.ts",
+    "line": 360,
+    "raw_tail": "[STRING], toUrl)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "encodeUri",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/std.ts",
+    "line": 362,
+    "raw_tail": "[STRING], encodeUri)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "decodeUri",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/std.ts",
+    "line": 363,
+    "raw_tail": "[STRING], decodeUri)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "getIntegerValue",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/std.ts",
+    "line": 365,
+    "raw_tail": "[STRING, INTEGER], getValue)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "getNumberValue",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/std.ts",
+    "line": 366,
+    "raw_tail": "[STRING, NUMBER], getValue)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "getBooleanValue",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/std.ts",
+    "line": 367,
+    "raw_tail": "[STRING, BOOLEAN], getValue)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "getStringValue",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/std.ts",
+    "line": 368,
+    "raw_tail": "[STRING, STRING], getValue)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "getColorValue",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/std.ts",
+    "line": 369,
+    "raw_tail": "[STRING, COLOR], getColorValue)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "getColorValue",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/std.ts",
+    "line": 370,
+    "raw_tail": "[STRING, STRING], getColorValue)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "getUrlValue",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/std.ts",
+    "line": 371,
+    "raw_tail": "[STRING, URL], getUrlValue)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "getUrlValue",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/std.ts",
+    "line": 372,
+    "raw_tail": "[STRING, STRING], getUrlValue)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "toString",
+    "kind": "registerMethod",
+    "file": "expressions/funcs/std.ts",
+    "line": 374,
+    "raw_tail": "[INTEGER], toString)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "toString",
+    "kind": "registerMethod",
+    "file": "expressions/funcs/std.ts",
+    "line": 375,
+    "raw_tail": "[NUMBER], toString)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "toString",
+    "kind": "registerMethod",
+    "file": "expressions/funcs/std.ts",
+    "line": 376,
+    "raw_tail": "[BOOLEAN], toString)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "toString",
+    "kind": "registerMethod",
+    "file": "expressions/funcs/std.ts",
+    "line": 377,
+    "raw_tail": "[COLOR], toString)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "toString",
+    "kind": "registerMethod",
+    "file": "expressions/funcs/std.ts",
+    "line": 378,
+    "raw_tail": "[URL], toString)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "toString",
+    "kind": "registerMethod",
+    "file": "expressions/funcs/std.ts",
+    "line": 379,
+    "raw_tail": "[STRING], toString)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "toString",
+    "kind": "registerMethod",
+    "file": "expressions/funcs/std.ts",
+    "line": 380,
+    "raw_tail": "[ARRAY], toString)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "toString",
+    "kind": "registerMethod",
+    "file": "expressions/funcs/std.ts",
+    "line": 381,
+    "raw_tail": "[DICT], toString)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "decimalFormat",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/std.ts",
+    "line": 383,
+    "raw_tail": "[INTEGER, STRING], decimalFormat)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "decimalFormat",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/std.ts",
+    "line": 384,
+    "raw_tail": "[NUMBER, STRING], decimalFormat)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "decimalFormat",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/std.ts",
+    "line": 385,
+    "raw_tail": "[INTEGER, STRING, STRING], decimalFormat)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "decimalFormat",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/std.ts",
+    "line": 386,
+    "raw_tail": "[NUMBER, STRING, STRING], decimalFormat)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "decimalFormat",
+    "kind": "registerMethod",
+    "file": "expressions/funcs/std.ts",
+    "line": 388,
+    "raw_tail": "[INTEGER, STRING], decimalFormat)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "decimalFormat",
+    "kind": "registerMethod",
+    "file": "expressions/funcs/std.ts",
+    "line": 389,
+    "raw_tail": "[NUMBER, STRING], decimalFormat)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "decimalFormat",
+    "kind": "registerMethod",
+    "file": "expressions/funcs/std.ts",
+    "line": 390,
+    "raw_tail": "[INTEGER, STRING, STRING], decimalFormat)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "decimalFormat",
+    "kind": "registerMethod",
+    "file": "expressions/funcs/std.ts",
+    "line": 391,
+    "raw_tail": "[NUMBER, STRING, STRING], decimalFormat)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "getStoredIntegerValue",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/stored.ts",
+    "line": 67,
+    "raw_tail": "[STRING, INTEGER], getStored(INTEGER))",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "getStoredIntegerValue",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/stored.ts",
+    "line": 68,
+    "raw_tail": "[STRING, STRING, INTEGER], getStored(INTEGER))",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "getStoredNumberValue",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/stored.ts",
+    "line": 69,
+    "raw_tail": "[STRING, NUMBER], getStored(NUMBER))",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "getStoredNumberValue",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/stored.ts",
+    "line": 70,
+    "raw_tail": "[STRING, STRING, NUMBER], getStored(NUMBER))",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "getStoredStringValue",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/stored.ts",
+    "line": 71,
+    "raw_tail": "[STRING, STRING], getStored(STRING))",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "getStoredStringValue",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/stored.ts",
+    "line": 72,
+    "raw_tail": "[STRING, STRING, STRING], getStored(STRING))",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "getStoredUrlValue",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/stored.ts",
+    "line": 73,
+    "raw_tail": "[STRING, URL], getStored(URL))",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "getStoredUrlValue",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/stored.ts",
+    "line": 74,
+    "raw_tail": "[STRING, STRING, URL], getStored(URL))",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "getStoredUrlValue",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/stored.ts",
+    "line": 75,
+    "raw_tail": "[STRING, STRING], getStored(URL))",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "getStoredUrlValue",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/stored.ts",
+    "line": 76,
+    "raw_tail": "[STRING, STRING, STRING], getStored(URL))",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "getStoredColorValue",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/stored.ts",
+    "line": 77,
+    "raw_tail": "[STRING, COLOR], getStored(COLOR))",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "getStoredColorValue",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/stored.ts",
+    "line": 78,
+    "raw_tail": "[STRING, STRING, COLOR], getStored(COLOR))",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "getStoredColorValue",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/stored.ts",
+    "line": 79,
+    "raw_tail": "[STRING, STRING], getStored(COLOR))",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "getStoredColorValue",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/stored.ts",
+    "line": 80,
+    "raw_tail": "[STRING, STRING, STRING], getStored(COLOR))",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "getStoredBooleanValue",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/stored.ts",
+    "line": 81,
+    "raw_tail": "[STRING, BOOLEAN], getStored(BOOLEAN))",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "getStoredBooleanValue",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/stored.ts",
+    "line": 82,
+    "raw_tail": "[STRING, STRING, BOOLEAN], getStored(BOOLEAN))",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "getStoredArrayValue",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/stored.ts",
+    "line": 83,
+    "raw_tail": "[STRING], getStored(ARRAY))",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "getStoredArrayValue",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/stored.ts",
+    "line": 84,
+    "raw_tail": "[STRING, STRING], getStored(ARRAY))",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "getStoredDictValue",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/stored.ts",
+    "line": 85,
+    "raw_tail": "[STRING], getStored(DICT))",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "getStoredDictValue",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/stored.ts",
+    "line": 86,
+    "raw_tail": "[STRING, STRING], getStored(DICT))",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "len",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/strings.ts",
+    "line": 183,
+    "raw_tail": "[STRING], len)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "contains",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/strings.ts",
+    "line": 184,
+    "raw_tail": "[STRING, STRING], contains)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "substring",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/strings.ts",
+    "line": 185,
+    "raw_tail": "[STRING, INTEGER, INTEGER], substring)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "replaceAll",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/strings.ts",
+    "line": 186,
+    "raw_tail": "[STRING, STRING, STRING], replaceAll)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "index",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/strings.ts",
+    "line": 187,
+    "raw_tail": "[STRING, STRING], index)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "lastIndex",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/strings.ts",
+    "line": 188,
+    "raw_tail": "[STRING, STRING], lastIndex)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "trim",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/strings.ts",
+    "line": 189,
+    "raw_tail": "[STRING], trim)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "trimLeft",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/strings.ts",
+    "line": 190,
+    "raw_tail": "[STRING], trimLeft)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "trimRight",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/strings.ts",
+    "line": 191,
+    "raw_tail": "[STRING], trimRight)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "toUpperCase",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/strings.ts",
+    "line": 192,
+    "raw_tail": "[STRING], toUpperCase)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "toLowerCase",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/strings.ts",
+    "line": 193,
+    "raw_tail": "[STRING], toLowerCase)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "padStart",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/strings.ts",
+    "line": 194,
+    "raw_tail": "[STRING, INTEGER, STRING], padStart)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "padStart",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/strings.ts",
+    "line": 195,
+    "raw_tail": "[INTEGER, INTEGER, STRING], padStart)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "padEnd",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/strings.ts",
+    "line": 196,
+    "raw_tail": "[STRING, INTEGER, STRING], padEnd)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "padEnd",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/strings.ts",
+    "line": 197,
+    "raw_tail": "[INTEGER, INTEGER, STRING], padEnd)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "testRegex",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/strings.ts",
+    "line": 198,
+    "raw_tail": "[STRING, STRING], testRegex)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "encodeRegex",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/strings.ts",
+    "line": 199,
+    "raw_tail": "[STRING], encodeRegex)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "pi",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/trigonometry.ts",
+    "line": 97,
+    "raw_tail": "[], pi)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "toRadians",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/trigonometry.ts",
+    "line": 98,
+    "raw_tail": "[NUMBER], toRadians)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "toDegrees",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/trigonometry.ts",
+    "line": 99,
+    "raw_tail": "[NUMBER], toDegrees)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "sin",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/trigonometry.ts",
+    "line": 100,
+    "raw_tail": "[NUMBER], sin)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "cos",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/trigonometry.ts",
+    "line": 101,
+    "raw_tail": "[NUMBER], cos)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "tan",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/trigonometry.ts",
+    "line": 102,
+    "raw_tail": "[NUMBER], tan)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "cot",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/trigonometry.ts",
+    "line": 103,
+    "raw_tail": "[NUMBER], cot)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "atan",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/trigonometry.ts",
+    "line": 104,
+    "raw_tail": "[NUMBER], atan)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "atan2",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/trigonometry.ts",
+    "line": 105,
+    "raw_tail": "[NUMBER, NUMBER], atan2)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "asin",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/trigonometry.ts",
+    "line": 106,
+    "raw_tail": "[NUMBER], asin)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  },
+  {
+    "name": "acos",
+    "kind": "registerFunc",
+    "file": "expressions/funcs/trigonometry.ts",
+    "line": 107,
+    "raw_tail": "[NUMBER], acos)",
+    "platform": "web",
+    "signature_status": "raw_source"
+  }
+]

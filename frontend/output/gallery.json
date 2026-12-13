@@ -1,0 +1,351 @@
+{
+  "card": {
+    "log_id": "coursework_gallery",
+    "states": [
+      {
+        "state_id": 0,
+        "div": {
+          "type": "container",
+          "orientation": "vertical",
+          "height": {
+            "type": "wrap_content"
+          },
+          "items": [
+            {
+              "type": "text",
+              "text": "Доступные смены",
+              "font_size": 24,
+              "text_color": "#172D37",
+              "height": {
+                "type": "wrap_content"
+              },
+              "font_weight": "bold",
+              "margins": {
+                "bottom": 8
+              }
+            },
+            {
+              "type": "text",
+              "text": "Пример для приложения исполнителя",
+              "font_size": 13,
+              "text_color": "#64756D",
+              "height": {
+                "type": "wrap_content"
+              },
+              "margins": {
+                "bottom": 24
+              }
+            },
+            {
+              "type": "gallery",
+              "orientation": "horizontal",
+              "height": {
+                "type": "wrap_content"
+              },
+              "item_spacing": 12,
+              "items": [
+                {
+                  "type": "container",
+                  "orientation": "vertical",
+                  "height": {
+                    "type": "wrap_content"
+                  },
+                  "items": [
+                    {
+                      "type": "text",
+                      "text": "▦",
+                      "font_size": 42,
+                      "text_color": "#28795F",
+                      "height": {
+                        "type": "wrap_content"
+                      },
+                      "paddings": {
+                        "top": 18,
+                        "bottom": 18
+                      },
+                      "background": [
+                        {
+                          "type": "solid",
+                          "color": "#E2F0EA"
+                        }
+                      ],
+                      "border": {
+                        "corner_radius": 12
+                      }
+                    },
+                    {
+                      "type": "text",
+                      "text": "Утренняя смена",
+                      "font_size": 20,
+                      "text_color": "#172D37",
+                      "height": {
+                        "type": "wrap_content"
+                      },
+                      "font_weight": "bold",
+                      "margins": {
+                        "top": 16,
+                        "bottom": 6
+                      }
+                    },
+                    {
+                      "type": "text",
+                      "text": "Склад Северный",
+                      "font_size": 14,
+                      "text_color": "#64756D",
+                      "height": {
+                        "type": "wrap_content"
+                      }
+                    },
+                    {
+                      "type": "text",
+                      "text": "09:00–18:00 · Комплектация",
+                      "font_size": 13,
+                      "text_color": "#64756D",
+                      "height": {
+                        "type": "wrap_content"
+                      },
+                      "margins": {
+                        "top": 8
+                      }
+                    },
+                    {
+                      "type": "text",
+                      "text": "Подробнее →",
+                      "font_size": 15,
+                      "text_color": "#17694F",
+                      "height": {
+                        "type": "wrap_content"
+                      },
+                      "margins": {
+                        "top": 20
+                      }
+                    }
+                  ],
+                  "paddings": {
+                    "left": 16,
+                    "right": 16,
+                    "top": 16,
+                    "bottom": 20
+                  },
+                  "background": [
+                    {
+                      "type": "solid",
+                      "color": "#FFFFFF"
+                    }
+                  ],
+                  "border": {
+                    "corner_radius": 18
+                  },
+                  "width": {
+                    "type": "fixed",
+                    "value": 282
+                  }
+                },
+                {
+                  "type": "container",
+                  "orientation": "vertical",
+                  "height": {
+                    "type": "wrap_content"
+                  },
+                  "items": [
+                    {
+                      "type": "text",
+                      "text": "▦",
+                      "font_size": 42,
+                      "text_color": "#28795F",
+                      "height": {
+                        "type": "wrap_content"
+                      },
+                      "paddings": {
+                        "top": 18,
+                        "bottom": 18
+                      },
+                      "background": [
+                        {
+                          "type": "solid",
+                          "color": "#E8EDF9"
+                        }
+                      ],
+                      "border": {
+                        "corner_radius": 12
+                      }
+                    },
+                    {
+                      "type": "text",
+                      "text": "Дневная смена",
+                      "font_size": 20,
+                      "text_color": "#172D37",
+                      "height": {
+                        "type": "wrap_content"
+                      },
+                      "font_weight": "bold",
+                      "margins": {
+                        "top": 16,
+                        "bottom": 6
+                      }
+                    },
+                    {
+                      "type": "text",
+                      "text": "Склад Центральный",
+                      "font_size": 14,
+                      "text_color": "#64756D",
+                      "height": {
+                        "type": "wrap_content"
+                      }
+                    },
+                    {
+                      "type": "text",
+                      "text": "09:00–18:00 · Комплектация",
+                      "font_size": 13,
+                      "text_color": "#64756D",
+                      "height": {
+                        "type": "wrap_content"
+                      },
+                      "margins": {
+                        "top": 8
+                      }
+                    },
+                    {
+                      "type": "text",
+                      "text": "Подробнее →",
+                      "font_size": 15,
+                      "text_color": "#17694F",
+                      "height": {
+                        "type": "wrap_content"
+                      },
+                      "margins": {
+                        "top": 20
+                      }
+                    }
+                  ],
+                  "paddings": {
+                    "left": 16,
+                    "right": 16,
+                    "top": 16,
+                    "bottom": 20
+                  },
+                  "background": [
+                    {
+                      "type": "solid",
+                      "color": "#FFFFFF"
+                    }
+                  ],
+                  "border": {
+                    "corner_radius": 18
+                  },
+                  "width": {
+                    "type": "fixed",
+                    "value": 282
+                  }
+                },
+                {
+                  "type": "container",
+                  "orientation": "vertical",
+                  "height": {
+                    "type": "wrap_content"
+                  },
+                  "items": [
+                    {
+                      "type": "text",
+                      "text": "▦",
+                      "font_size": 42,
+                      "text_color": "#28795F",
+                      "height": {
+                        "type": "wrap_content"
+                      },
+                      "paddings": {
+                        "top": 18,
+                        "bottom": 18
+                      },
+                      "background": [
+                        {
+                          "type": "solid",
+                          "color": "#F7EBDD"
+                        }
+                      ],
+                      "border": {
+                        "corner_radius": 12
+                      }
+                    },
+                    {
+                      "type": "text",
+                      "text": "Вечерняя смена",
+                      "font_size": 20,
+                      "text_color": "#172D37",
+                      "height": {
+                        "type": "wrap_content"
+                      },
+                      "font_weight": "bold",
+                      "margins": {
+                        "top": 16,
+                        "bottom": 6
+                      }
+                    },
+                    {
+                      "type": "text",
+                      "text": "Склад Южный",
+                      "font_size": 14,
+                      "text_color": "#64756D",
+                      "height": {
+                        "type": "wrap_content"
+                      }
+                    },
+                    {
+                      "type": "text",
+                      "text": "09:00–18:00 · Комплектация",
+                      "font_size": 13,
+                      "text_color": "#64756D",
+                      "height": {
+                        "type": "wrap_content"
+                      },
+                      "margins": {
+                        "top": 8
+                      }
+                    },
+                    {
+                      "type": "text",
+                      "text": "Подробнее →",
+                      "font_size": 15,
+                      "text_color": "#17694F",
+                      "height": {
+                        "type": "wrap_content"
+                      },
+                      "margins": {
+                        "top": 20
+                      }
+                    }
+                  ],
+                  "paddings": {
+                    "left": 16,
+                    "right": 16,
+                    "top": 16,
+                    "bottom": 20
+                  },
+                  "background": [
+                    {
+                      "type": "solid",
+                      "color": "#FFFFFF"
+                    }
+                  ],
+                  "border": {
+                    "corner_radius": 18
+                  },
+                  "width": {
+                    "type": "fixed",
+                    "value": 282
+                  }
+                }
+              ]
+            }
+          ],
+          "paddings": {
+            "left": 20,
+            "right": 20,
+            "top": 24,
+            "bottom": 24
+          }
+        }
+      }
+    ]
+  }
+}

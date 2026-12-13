@@ -1,0 +1,70 @@
+{
+  "revision": "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7",
+  "document_kind": "component",
+  "requested_levels": [
+    "structure",
+    "semantics"
+  ],
+  "executed_levels": [
+    "structure",
+    "variable_bindings"
+  ],
+  "variable_analysis": {
+    "context_sha256": "7b24133d02c373fdff874c624f97d4c297c2ec24eb1452eed92ad6f163abe628",
+    "profile": "web-static-bindings-v1",
+    "errors": [],
+    "skipped": [],
+    "scopes": [
+      {
+        "scope_id": "global",
+        "owner_pointer": null,
+        "parent_id": null,
+        "declarations": [
+          {
+            "name": "comment",
+            "type": "string",
+            "value_type": null,
+            "pointer": "context/variables/0",
+            "scope_id": "global"
+          }
+        ]
+      },
+      {
+        "scope_id": "local:",
+        "owner_pointer": "",
+        "parent_id": "global",
+        "declarations": []
+      }
+    ],
+    "bindings": [
+      {
+        "component_pointer": "",
+        "field_pointer": "/text_variable",
+        "name": "comment",
+        "expected_type": "string",
+        "status": "resolved",
+        "resolved_declaration": {
+          "name": "comment",
+          "type": "string",
+          "value_type": null,
+          "pointer": "context/variables/0",
+          "scope_id": "global"
+        },
+        "reason": "nearest_string_declaration"
+      }
+    ]
+  },
+  "input_sha256": "56606fc60df7b96a56eeecec1f71887eae123e22db571f57a6ce19f566cada23",
+  "status": "incomplete",
+  "complete": false,
+  "errors": [],
+  "skipped": [
+    {
+      "code": "SEMANTIC_CHECKS_PENDING",
+      "instance_pointer": "",
+      "schema_file": "",
+      "schema_pointer": "",
+      "message": "Проверены статические привязки input/select; выражения, прочие привязки, платформы и SDK ещё не проверены"
+    }
+  ]
+}

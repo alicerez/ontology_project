@@ -1,0 +1,22 @@
+{
+  "outputs": {
+    "METHOD.md": "60b83154afff29d61fd5c6332a20a273bfdc3bef21d515c8a684b943667ae52a",
+    "REPORT.md": "47e46d2859fc0bfcd77d1304fe750ecb8869aff47210931d30de406409dd1a99",
+    "evaluation.json": "71ee8b6e3f6ec72c65dc1719553f8e9d87ac11515430d72a29a916dbb4fd777b",
+    "verification.json": "bd738aa7b9afd27ace7df1422119c8758453aff81df52843bc1db714530ab141"
+  },
+  "inputs_and_code": {
+    "experiments/evaluate_development.py": "3e6b9632f788bcf315d1a7265233357c1816c066be12453cda323f3c402e2e5c",
+    "experiments/metrics.py": "454e9cc875a2bab1b566b7b46e14de1b10919e0d164140a179b21baf592dc59d",
+    "experiments/ncd.py": "4089b597147d8815c0c0651eabf38726b113635366bb1a48915f800721b3252a",
+    "experiments/EVALUATION-METHOD.md": "60b83154afff29d61fd5c6332a20a273bfdc3bef21d515c8a684b943667ae52a",
+    "search_service/ranking.py": "fe7aff7d61e13d5c420d860246c2be48f8c119132633f341b30f39585aa786e8",
+    "search_service/service.py": "fffcd7909322611ff961441a33364c218fb9eddd6e8d3d5c2853fb9f3169e262",
+    "ontology_project/applicability.py": "2895fb25f6232bda9e80c8399c38260cd7364210cbabe8f8f462886df50a6634",
+    "design/openapi.json": "2e5811ba83c7d2452ce056654e70724d7cbc73f323d6478df80842abc3e3205d",
+    "experiments/references.json": "ecd6270448b3150555a21ed70ef3e66fd6066d2e55065a9b1eefb31a23da4e55",
+    "experiments/datasets/warehouse-scenarios-v2.json": "fa9ad2d955e6abc57bf3bee7929ce0f33a5b13c84d3ac7e91d29eab39469affe",
+    "experiments/datasets/warehouse-judgments-reviewed-v2.json": "d25ee8308239f3c9be0a9f072d91ae659a7310b5b2fafc89328a646d11821ecf",
+    "experiments/datasets/AUTHOR-REVIEW-FILLED-2026-11-28.md": "0067a32688ce96eec1731e3bfe3eed0fdc1e9ce30505b30705a0a0d8ec8dbb15"
+  }
+}

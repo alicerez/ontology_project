@@ -1,0 +1,21 @@
+{
+  "templates": {
+    "a": {
+      "type": "b"
+    },
+    "b": {
+      "type": "a"
+    }
+  },
+  "card": {
+    "log_id": "template_cycle",
+    "states": [
+      {
+        "state_id": 0,
+        "div": {
+          "type": "a"
+        }
+      }
+    ]
+  }
+}

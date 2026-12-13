@@ -1,0 +1,73 @@
+{
+  "version": "0.7.0",
+  "revision": "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7",
+  "profile": "web-static-expression-types-v1",
+  "tests_passed": 141,
+  "expression_tests": 36,
+  "reference_cases": 17,
+  "reference_kind": "synthetic fixtures; pinned eval.ts and utils.ts; operator-only harness",
+  "node_version": "v25.2.1",
+  "demonstrations": {
+    "expression-types": {
+      "status": "incomplete",
+      "types": {
+        "/alpha": "number",
+        "/text": "string"
+      },
+      "operator_conflicts": 0,
+      "rdf_expressions": 2,
+      "resolved_dependency_links": 2,
+      "json_roundtrip": true
+    },
+    "expression-type-error": {
+      "status": "fail",
+      "types": {
+        "/alpha": null,
+        "/text": "string"
+      },
+      "operator_conflicts": 1,
+      "rdf_expressions": 2,
+      "resolved_dependency_links": 2,
+      "json_roundtrip": true
+    },
+    "expression-unknown": {
+      "status": "incomplete",
+      "types": {
+        "/alpha": null,
+        "/text": "string"
+      },
+      "operator_conflicts": 0,
+      "rdf_expressions": 2,
+      "resolved_dependency_links": 1,
+      "json_roundtrip": true
+    },
+    "expression-short-circuit": {
+      "status": "incomplete",
+      "types": {
+        "/text": "boolean"
+      },
+      "operator_conflicts": 0,
+      "rdf_expressions": 1,
+      "resolved_dependency_links": 0,
+      "json_roundtrip": true
+    },
+    "expression-template": {
+      "status": "incomplete",
+      "types": {
+        "/card/states/0/div/alpha": "number",
+        "/card/states/0/div/text": "string"
+      },
+      "operator_conflicts": 0,
+      "rdf_expressions": 2,
+      "resolved_dependency_links": 2,
+      "json_roundtrip": true
+    }
+  },
+  "combined_graph_triples": 83675,
+  "combined_graph_union_verified": true,
+  "full_sdk_executed": false,
+  "full_expression_parser": false,
+  "runtime_values_verified": false,
+  "function_overloads_verified": false,
+  "full_semantic_validation": false
+}

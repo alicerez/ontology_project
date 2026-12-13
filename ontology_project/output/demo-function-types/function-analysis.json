@@ -1,0 +1,84 @@
+{
+  "profile": "web-static-functions-v1",
+  "revision": "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7",
+  "context_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+  "definitions": [
+    {
+      "id": "/functions/0",
+      "kind": "custom",
+      "scope_id": "local:",
+      "pointer": "/functions/0",
+      "name": "normalize",
+      "signature_issues": [],
+      "args": [
+        {
+          "type": "number",
+          "name": "x"
+        }
+      ],
+      "return_type": "number",
+      "body": "@{abs(x) / 2}",
+      "body_analysis": {
+        "status": "typed",
+        "scope_id": "local:",
+        "inferred_type": "number",
+        "declared_return_type": "number",
+        "dependencies": [
+          {
+            "name": "x",
+            "argument_pointer": "/functions/0/arguments/0",
+            "status": "resolved_argument"
+          }
+        ],
+        "calls": [
+          {
+            "name": "abs",
+            "ast_pointer": "/left",
+            "argument_count": 1,
+            "argument_types": [
+              "number"
+            ],
+            "conditional": false,
+            "resolution": {
+              "status": "resolved",
+              "definition_id": "builtin:math:360",
+              "kind": "builtin",
+              "conversions": 0,
+              "argument_types": [
+                "number"
+              ],
+              "parameter_types": [
+                "number"
+              ],
+              "return_type": "number"
+            }
+          }
+        ],
+        "ast": {
+          "kind": "binary",
+          "operator": "/",
+          "left": {
+            "kind": "call",
+            "name": "abs",
+            "arguments": [
+              {
+                "kind": "variable",
+                "name": "x"
+              }
+            ]
+          },
+          "right": {
+            "kind": "literal",
+            "lexical": "2"
+          }
+        },
+        "conflicts": [],
+        "unknown": []
+      }
+    }
+  ],
+  "body_analysis_context": "definition scope; call results use caller function environment",
+  "builtin_signatures": 225,
+  "builtin_return_types_modeled": 44,
+  "full_function_semantics": false
+}

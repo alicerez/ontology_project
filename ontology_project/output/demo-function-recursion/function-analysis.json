@@ -1,0 +1,86 @@
+{
+  "profile": "web-static-functions-v1",
+  "revision": "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7",
+  "context_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+  "definitions": [
+    {
+      "id": "/functions/0",
+      "kind": "custom",
+      "scope_id": "local:",
+      "pointer": "/functions/0",
+      "name": "normalize",
+      "signature_issues": [],
+      "args": [
+        {
+          "type": "number",
+          "name": "x"
+        }
+      ],
+      "return_type": "number",
+      "body": "@{normalize(x)}",
+      "body_analysis": {
+        "status": "undetermined",
+        "scope_id": "local:",
+        "inferred_type": null,
+        "declared_return_type": "number",
+        "dependencies": [
+          {
+            "name": "x",
+            "argument_pointer": "/functions/0/arguments/0",
+            "status": "resolved_argument"
+          }
+        ],
+        "calls": [
+          {
+            "name": "normalize",
+            "ast_pointer": "",
+            "argument_count": 1,
+            "argument_types": [
+              "number"
+            ],
+            "conditional": false,
+            "resolution": {
+              "status": "resolved",
+              "definition_id": "/functions/0",
+              "kind": "custom",
+              "conversions": 0,
+              "argument_types": [
+                "number"
+              ],
+              "parameter_types": [
+                "number"
+              ],
+              "return_type": null,
+              "body_status": "undetermined",
+              "body_reason": "recursive_function_dependency",
+              "reason": "custom_function_body_unverified"
+            }
+          }
+        ],
+        "ast": {
+          "kind": "call",
+          "name": "normalize",
+          "arguments": [
+            {
+              "kind": "variable",
+              "name": "x"
+            }
+          ]
+        },
+        "conflicts": [],
+        "unknown": [
+          {
+            "code": "FUNCTION_OVERLOAD_NOT_CHECKED",
+            "ast_pointer": "",
+            "conditional": false
+          }
+        ],
+        "reason": "body_type_not_fully_known"
+      }
+    }
+  ],
+  "body_analysis_context": "definition scope; call results use caller function environment",
+  "builtin_signatures": 225,
+  "builtin_return_types_modeled": 44,
+  "full_function_semantics": false
+}

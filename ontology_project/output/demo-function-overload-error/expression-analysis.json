@@ -1,0 +1,242 @@
+{
+  "profile": "web-static-expression-types-v1",
+  "revision": "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7",
+  "context_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+  "expressions": [
+    {
+      "instance_pointer": "/alpha",
+      "source": "@{normalize(1)}",
+      "schema_locations": [
+        {
+          "file": "div-base.json",
+          "pointer": "/properties/alpha"
+        }
+      ],
+      "expected_schema_types": [
+        "number"
+      ],
+      "scope_id": "local:",
+      "dependencies": [],
+      "calls": [
+        {
+          "name": "normalize",
+          "ast_pointer": "",
+          "argument_count": 1,
+          "argument_types": [
+            "integer"
+          ],
+          "conditional": false,
+          "resolution": {
+            "status": "resolved",
+            "definition_id": "/functions/0",
+            "kind": "custom",
+            "conversions": 1,
+            "argument_types": [
+              "integer"
+            ],
+            "parameter_types": [
+              "number"
+            ],
+            "return_type": "number",
+            "body_status": "typed",
+            "body_reason": null
+          }
+        }
+      ],
+      "inferred_type": "number",
+      "type_status": "inferred",
+      "schema_type_relation": "compatible",
+      "not_checked": [
+        "runtime_values",
+        "value_constraints",
+        "sdk_equivalence"
+      ],
+      "ast": {
+        "kind": "call",
+        "name": "normalize",
+        "arguments": [
+          {
+            "kind": "literal",
+            "lexical": "1"
+          }
+        ]
+      },
+      "function_names": [
+        "normalize"
+      ],
+      "conflicts": [],
+      "unknown": []
+    },
+    {
+      "instance_pointer": "/text",
+      "source": "@{toUpperCase(1)}",
+      "schema_locations": [
+        {
+          "file": "div-text.json",
+          "pointer": "/allOf/3/properties/text"
+        }
+      ],
+      "expected_schema_types": [
+        "string"
+      ],
+      "scope_id": "local:",
+      "dependencies": [],
+      "calls": [
+        {
+          "name": "toUpperCase",
+          "ast_pointer": "",
+          "argument_count": 1,
+          "argument_types": [
+            "integer"
+          ],
+          "conditional": false,
+          "resolution": {
+            "status": "conflict",
+            "reason": "no_matching_overload",
+            "argument_types": [
+              "integer"
+            ]
+          }
+        }
+      ],
+      "inferred_type": null,
+      "type_status": "conflict",
+      "schema_type_relation": "undetermined",
+      "not_checked": [
+        "runtime_values",
+        "value_constraints",
+        "sdk_equivalence"
+      ],
+      "ast": {
+        "kind": "call",
+        "name": "toUpperCase",
+        "arguments": [
+          {
+            "kind": "literal",
+            "lexical": "1"
+          }
+        ]
+      },
+      "function_names": [
+        "toUpperCase"
+      ],
+      "conflicts": [
+        {
+          "code": "FUNCTION_CALL_CONFLICT",
+          "ast_pointer": "",
+          "conditional": false
+        }
+      ],
+      "unknown": []
+    }
+  ],
+  "excluded_fields": [
+    {
+      "instance_pointer": "/functions/0/body",
+      "reason": "literal_schema_field"
+    }
+  ],
+  "functions": {
+    "profile": "web-static-functions-v1",
+    "revision": "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7",
+    "context_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+    "definitions": [
+      {
+        "id": "/functions/0",
+        "kind": "custom",
+        "scope_id": "local:",
+        "pointer": "/functions/0",
+        "name": "normalize",
+        "signature_issues": [],
+        "args": [
+          {
+            "type": "number",
+            "name": "x"
+          }
+        ],
+        "return_type": "number",
+        "body": "@{abs(x) / 2}",
+        "body_analysis": {
+          "status": "typed",
+          "scope_id": "local:",
+          "inferred_type": "number",
+          "declared_return_type": "number",
+          "dependencies": [
+            {
+              "name": "x",
+              "argument_pointer": "/functions/0/arguments/0",
+              "status": "resolved_argument"
+            }
+          ],
+          "calls": [
+            {
+              "name": "abs",
+              "ast_pointer": "/left",
+              "argument_count": 1,
+              "argument_types": [
+                "number"
+              ],
+              "conditional": false,
+              "resolution": {
+                "status": "resolved",
+                "definition_id": "builtin:math:360",
+                "kind": "builtin",
+                "conversions": 0,
+                "argument_types": [
+                  "number"
+                ],
+                "parameter_types": [
+                  "number"
+                ],
+                "return_type": "number"
+              }
+            }
+          ],
+          "ast": {
+            "kind": "binary",
+            "operator": "/",
+            "left": {
+              "kind": "call",
+              "name": "abs",
+              "arguments": [
+                {
+                  "kind": "variable",
+                  "name": "x"
+                }
+              ]
+            },
+            "right": {
+              "kind": "literal",
+              "lexical": "2"
+            }
+          },
+          "conflicts": [],
+          "unknown": []
+        }
+      }
+    ],
+    "body_analysis_context": "definition scope; call results use caller function environment",
+    "builtin_signatures": 225,
+    "builtin_return_types_modeled": 44,
+    "full_function_semantics": false
+  },
+  "errors": [
+    {
+      "code": "EXPRESSION_FUNCTION_CALL",
+      "instance_pointer": "/text",
+      "schema_file": "div-text.json",
+      "schema_pointer": "/allOf/3/properties/text",
+      "message": "FUNCTION_CALL_CONFLICT",
+      "ast_pointer": ""
+    }
+  ],
+  "skipped": [
+    {
+      "code": "EXPRESSION_RUNTIME_NOT_CHECKED",
+      "instance_pointer": "/alpha",
+      "schema_file": "",
+      "schema_pointer": "",
+      "message": "Тип выведен условно; значения и ограничения не вычислены"
+    }
+  ]
+}

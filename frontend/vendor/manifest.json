@@ -1,0 +1,12 @@
+{
+  "package": "@divkitframework/divkit",
+  "version": "33.14.0",
+  "source": "https://registry.npmjs.org/@divkitframework/divkit/-/divkit-33.14.0.tgz",
+  "tarball_sha512": "0e69c3a9fbd8d66631b296566252426ffb4f17febc316aa24fff2d50b00d6d95f20e71a22ce062193642926cabdd72fefda20add38d044c1b2a863e396be5fe6",
+  "files": {
+    "divkit.css": "d576e9c29946136126c06339899e1ea356b258462a98e1e7d3b6f633af9ec86e",
+    "DIVKIT-README.md": "bb17cbe3fa05385f6392775982e7f8dc3196bb6e6da408952bc6141fc6a24d93",
+    "divkit.js": "c7e4274926c6a22a9fece16f8e37be7dd4c641c4591f6071223f27c341364851",
+    "DIVKIT-LICENSE": "d8b11fa86fb8fb5c1037be69f8abd53a3da905e2b4b7e74f091c0464a6f4e7cb"
+  }
+}

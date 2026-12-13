@@ -1,0 +1,8 @@
+# Template for Caddy installed on the SAME server as Docker.
+# Supply LAB_DOMAIN and LAB_PASSWORD_HASH through the Caddy service environment.
+{$LAB_DOMAIN} {
+    basic_auth {
+        demo {$LAB_PASSWORD_HASH}
+    }
+    reverse_proxy 127.0.0.1:8080
+}

@@ -1,0 +1,302 @@
+@prefix inst: <https://example.org/divkit-instance#> .
+@prefix ns1: <https://example.org/divkit-ui#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix sem: <https://example.org/divkit-semantics#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+inst:Null a owl:Class .
+
+inst:describedBy a owl:ObjectProperty .
+
+inst:documentKind a owl:DatatypeProperty .
+
+inst:hasRoot a owl:ObjectProperty .
+
+inst:jsonLexical a owl:DatatypeProperty .
+
+inst:key a owl:DatatypeProperty .
+
+inst:member a owl:ObjectProperty .
+
+inst:owner a owl:ObjectProperty .
+
+inst:pointer a owl:DatatypeProperty .
+
+inst:position a owl:DatatypeProperty .
+
+inst:value a owl:ObjectProperty .
+
+inst:variableReference a owl:ObjectProperty .
+
+<https://example.org/divkit-instance/c0cf4d459818c9676e64ec9b4c17345562aface0d931167d48f9a5fb90475124#document> a inst:Document ;
+    inst:documentKind "card" ;
+    inst:hasRoot <https://example.org/divkit-instance/c0cf4d459818c9676e64ec9b4c17345562aface0d931167d48f9a5fb90475124#> .
+
+<https://example.org/divkit-instance/c0cf4d459818c9676e64ec9b4c17345562aface0d931167d48f9a5fb90475124#semantic/44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a/scope/local%3A%2Fstates%2F0%2Fdiv%2Fitems%2F0> a sem:ElementScope ;
+    inst:owner <https://example.org/divkit-instance/c0cf4d459818c9676e64ec9b4c17345562aface0d931167d48f9a5fb90475124#%2Fstates%2F0%2Fdiv%2Fitems%2F0> ;
+    sem:parentScope <https://example.org/divkit-instance/c0cf4d459818c9676e64ec9b4c17345562aface0d931167d48f9a5fb90475124#semantic/44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a/scope/local%3A%2Fstates%2F0%2Fdiv> .
+
+<https://example.org/divkit-instance/c0cf4d459818c9676e64ec9b4c17345562aface0d931167d48f9a5fb90475124#semantic/44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a/scope/local%3A%2Fstates%2F0%2Fdiv%2Fitems%2F1> a sem:ElementScope ;
+    inst:owner <https://example.org/divkit-instance/c0cf4d459818c9676e64ec9b4c17345562aface0d931167d48f9a5fb90475124#%2Fstates%2F0%2Fdiv%2Fitems%2F1> ;
+    sem:parentScope <https://example.org/divkit-instance/c0cf4d459818c9676e64ec9b4c17345562aface0d931167d48f9a5fb90475124#semantic/44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a/scope/local%3A%2Fstates%2F0%2Fdiv> .
+
+inst:Document a owl:Class .
+
+<https://example.org/divkit-instance/c0cf4d459818c9676e64ec9b4c17345562aface0d931167d48f9a5fb90475124#%2Flog_id> a inst:Scalar ;
+    inst:describedBy <https://example.org/divkit-schema/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/common.json#%2Fid>,
+        <https://example.org/divkit-schema/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/div-data.json#%2Fproperties%2Flog_id> ;
+    inst:jsonLexical "\"coursework_demo\"" ;
+    inst:pointer "/log_id" .
+
+<https://example.org/divkit-instance/c0cf4d459818c9676e64ec9b4c17345562aface0d931167d48f9a5fb90475124#%2Fstates> a inst:Array ;
+    inst:describedBy <https://example.org/divkit-schema/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/div-data.json#%2Fproperties%2Fstates> ;
+    inst:member <https://example.org/divkit-instance/c0cf4d459818c9676e64ec9b4c17345562aface0d931167d48f9a5fb90475124#member/%2Fstates%2F0> ;
+    inst:pointer "/states" .
+
+<https://example.org/divkit-instance/c0cf4d459818c9676e64ec9b4c17345562aface0d931167d48f9a5fb90475124#%2Fstates%2F0> a inst:Object ;
+    inst:describedBy <https://example.org/divkit-schema/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/div-data.json#%2Fdefinitions%2Fstate>,
+        <https://example.org/divkit-schema/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/div-data.json#%2Fproperties%2Fstates%2Fitems> ;
+    inst:member <https://example.org/divkit-instance/c0cf4d459818c9676e64ec9b4c17345562aface0d931167d48f9a5fb90475124#member/%2Fstates%2F0%2Fdiv>,
+        <https://example.org/divkit-instance/c0cf4d459818c9676e64ec9b4c17345562aface0d931167d48f9a5fb90475124#member/%2Fstates%2F0%2Fstate_id> ;
+    inst:pointer "/states/0" .
+
+<https://example.org/divkit-instance/c0cf4d459818c9676e64ec9b4c17345562aface0d931167d48f9a5fb90475124#%2Fstates%2F0%2Fdiv%2Fitems> a inst:Array ;
+    inst:describedBy <https://example.org/divkit-schema/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/div-container.json#%2FallOf%2F2%2Fproperties%2Fitems> ;
+    inst:member <https://example.org/divkit-instance/c0cf4d459818c9676e64ec9b4c17345562aface0d931167d48f9a5fb90475124#member/%2Fstates%2F0%2Fdiv%2Fitems%2F0>,
+        <https://example.org/divkit-instance/c0cf4d459818c9676e64ec9b4c17345562aface0d931167d48f9a5fb90475124#member/%2Fstates%2F0%2Fdiv%2Fitems%2F1> ;
+    inst:pointer "/states/0/div/items" .
+
+<https://example.org/divkit-instance/c0cf4d459818c9676e64ec9b4c17345562aface0d931167d48f9a5fb90475124#%2Fstates%2F0%2Fdiv%2Fitems%2F0%2Ftext> a inst:Scalar ;
+    inst:describedBy <https://example.org/divkit-schema/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/div-text.json#%2FallOf%2F3%2Fproperties%2Ftext> ;
+    inst:jsonLexical "\"Комментарий\"" ;
+    inst:pointer "/states/0/div/items/0/text" .
+
+<https://example.org/divkit-instance/c0cf4d459818c9676e64ec9b4c17345562aface0d931167d48f9a5fb90475124#%2Fstates%2F0%2Fdiv%2Fitems%2F0%2Ftype> a inst:Scalar ;
+    inst:describedBy <https://example.org/divkit-schema/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/div-text.json#%2FallOf%2F3%2Fproperties%2Ftype> ;
+    inst:jsonLexical "\"text\"" ;
+    inst:pointer "/states/0/div/items/0/type" .
+
+<https://example.org/divkit-instance/c0cf4d459818c9676e64ec9b4c17345562aface0d931167d48f9a5fb90475124#%2Fstates%2F0%2Fdiv%2Fitems%2F1%2Ftext_variable> a inst:Scalar ;
+    inst:describedBy <https://example.org/divkit-schema/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/div-input.json#%2FallOf%2F2%2Fproperties%2Ftext_variable>,
+        <https://example.org/divkit-schema/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/div-variable-name.json#> ;
+    inst:jsonLexical "\"comment\"" ;
+    inst:pointer "/states/0/div/items/1/text_variable" .
+
+<https://example.org/divkit-instance/c0cf4d459818c9676e64ec9b4c17345562aface0d931167d48f9a5fb90475124#%2Fstates%2F0%2Fdiv%2Fitems%2F1%2Ftype> a inst:Scalar ;
+    inst:describedBy <https://example.org/divkit-schema/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/div-input.json#%2FallOf%2F2%2Fproperties%2Ftype> ;
+    inst:jsonLexical "\"input\"" ;
+    inst:pointer "/states/0/div/items/1/type" .
+
+<https://example.org/divkit-instance/c0cf4d459818c9676e64ec9b4c17345562aface0d931167d48f9a5fb90475124#%2Fstates%2F0%2Fdiv%2Ftype> a inst:Scalar ;
+    inst:describedBy <https://example.org/divkit-schema/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/div-container.json#%2FallOf%2F2%2Fproperties%2Ftype> ;
+    inst:jsonLexical "\"container\"" ;
+    inst:pointer "/states/0/div/type" .
+
+<https://example.org/divkit-instance/c0cf4d459818c9676e64ec9b4c17345562aface0d931167d48f9a5fb90475124#%2Fstates%2F0%2Fdiv%2Fvariables> a inst:Array ;
+    inst:describedBy <https://example.org/divkit-schema/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/div-base.json#%2Fproperties%2Fvariables> ;
+    inst:member <https://example.org/divkit-instance/c0cf4d459818c9676e64ec9b4c17345562aface0d931167d48f9a5fb90475124#member/%2Fstates%2F0%2Fdiv%2Fvariables%2F0> ;
+    inst:pointer "/states/0/div/variables" .
+
+<https://example.org/divkit-instance/c0cf4d459818c9676e64ec9b4c17345562aface0d931167d48f9a5fb90475124#%2Fstates%2F0%2Fdiv%2Fvariables%2F0> a inst:Object ;
+    inst:describedBy <https://example.org/divkit-schema/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/div-base.json#%2Fproperties%2Fvariables%2Fitems>,
+        <https://example.org/divkit-schema/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/div-variable.json#>,
+        <https://example.org/divkit-schema/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/div-variable.json#%2FanyOf%2F0>,
+        <https://example.org/divkit-schema/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/div-variable.json#%2Fdefinitions%2Fstring_variable> ;
+    inst:member <https://example.org/divkit-instance/c0cf4d459818c9676e64ec9b4c17345562aface0d931167d48f9a5fb90475124#member/%2Fstates%2F0%2Fdiv%2Fvariables%2F0%2Fname>,
+        <https://example.org/divkit-instance/c0cf4d459818c9676e64ec9b4c17345562aface0d931167d48f9a5fb90475124#member/%2Fstates%2F0%2Fdiv%2Fvariables%2F0%2Ftype>,
+        <https://example.org/divkit-instance/c0cf4d459818c9676e64ec9b4c17345562aface0d931167d48f9a5fb90475124#member/%2Fstates%2F0%2Fdiv%2Fvariables%2F0%2Fvalue> ;
+    inst:pointer "/states/0/div/variables/0" .
+
+<https://example.org/divkit-instance/c0cf4d459818c9676e64ec9b4c17345562aface0d931167d48f9a5fb90475124#%2Fstates%2F0%2Fdiv%2Fvariables%2F0%2Fname> a inst:Scalar ;
+    inst:describedBy <https://example.org/divkit-schema/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/div-variable-name.json#>,
+        <https://example.org/divkit-schema/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/div-variable.json#%2Fdefinitions%2Fstring_variable%2Fproperties%2Fname> ;
+    inst:jsonLexical "\"comment\"" ;
+    inst:pointer "/states/0/div/variables/0/name" .
+
+<https://example.org/divkit-instance/c0cf4d459818c9676e64ec9b4c17345562aface0d931167d48f9a5fb90475124#%2Fstates%2F0%2Fdiv%2Fvariables%2F0%2Ftype> a inst:Scalar ;
+    inst:describedBy <https://example.org/divkit-schema/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/div-variable.json#%2Fdefinitions%2Fstring_variable%2Fproperties%2Ftype> ;
+    inst:jsonLexical "\"string\"" ;
+    inst:pointer "/states/0/div/variables/0/type" .
+
+<https://example.org/divkit-instance/c0cf4d459818c9676e64ec9b4c17345562aface0d931167d48f9a5fb90475124#%2Fstates%2F0%2Fdiv%2Fvariables%2F0%2Fvalue> a inst:Scalar ;
+    inst:describedBy <https://example.org/divkit-schema/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/div-variable.json#%2Fdefinitions%2Fstring_variable%2Fproperties%2Fvalue> ;
+    inst:jsonLexical "\"\"" ;
+    inst:pointer "/states/0/div/variables/0/value" .
+
+<https://example.org/divkit-instance/c0cf4d459818c9676e64ec9b4c17345562aface0d931167d48f9a5fb90475124#%2Fstates%2F0%2Fstate_id> a inst:Scalar ;
+    inst:describedBy <https://example.org/divkit-schema/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/div-data.json#%2Fdefinitions%2Fstate%2Fproperties%2Fstate_id> ;
+    inst:jsonLexical "0" ;
+    inst:pointer "/states/0/state_id" .
+
+<https://example.org/divkit-instance/c0cf4d459818c9676e64ec9b4c17345562aface0d931167d48f9a5fb90475124#member/%2Flog_id> a inst:Member ;
+    inst:key "log_id" ;
+    inst:position 0 ;
+    inst:value <https://example.org/divkit-instance/c0cf4d459818c9676e64ec9b4c17345562aface0d931167d48f9a5fb90475124#%2Flog_id> .
+
+<https://example.org/divkit-instance/c0cf4d459818c9676e64ec9b4c17345562aface0d931167d48f9a5fb90475124#member/%2Fstates> a inst:Member ;
+    inst:key "states" ;
+    inst:position 1 ;
+    inst:value <https://example.org/divkit-instance/c0cf4d459818c9676e64ec9b4c17345562aface0d931167d48f9a5fb90475124#%2Fstates> .
+
+<https://example.org/divkit-instance/c0cf4d459818c9676e64ec9b4c17345562aface0d931167d48f9a5fb90475124#member/%2Fstates%2F0> a inst:Member ;
+    inst:position 0 ;
+    inst:value <https://example.org/divkit-instance/c0cf4d459818c9676e64ec9b4c17345562aface0d931167d48f9a5fb90475124#%2Fstates%2F0> .
+
+<https://example.org/divkit-instance/c0cf4d459818c9676e64ec9b4c17345562aface0d931167d48f9a5fb90475124#member/%2Fstates%2F0%2Fdiv> a inst:Member ;
+    inst:key "div" ;
+    inst:position 1 ;
+    inst:value <https://example.org/divkit-instance/c0cf4d459818c9676e64ec9b4c17345562aface0d931167d48f9a5fb90475124#%2Fstates%2F0%2Fdiv> .
+
+<https://example.org/divkit-instance/c0cf4d459818c9676e64ec9b4c17345562aface0d931167d48f9a5fb90475124#member/%2Fstates%2F0%2Fdiv%2Fitems> a inst:Member ;
+    inst:key "items" ;
+    inst:position 1 ;
+    inst:value <https://example.org/divkit-instance/c0cf4d459818c9676e64ec9b4c17345562aface0d931167d48f9a5fb90475124#%2Fstates%2F0%2Fdiv%2Fitems> .
+
+<https://example.org/divkit-instance/c0cf4d459818c9676e64ec9b4c17345562aface0d931167d48f9a5fb90475124#member/%2Fstates%2F0%2Fdiv%2Fitems%2F0> a inst:Member ;
+    inst:position 0 ;
+    inst:value <https://example.org/divkit-instance/c0cf4d459818c9676e64ec9b4c17345562aface0d931167d48f9a5fb90475124#%2Fstates%2F0%2Fdiv%2Fitems%2F0> .
+
+<https://example.org/divkit-instance/c0cf4d459818c9676e64ec9b4c17345562aface0d931167d48f9a5fb90475124#member/%2Fstates%2F0%2Fdiv%2Fitems%2F0%2Ftext> a inst:Member ;
+    inst:key "text" ;
+    inst:position 1 ;
+    inst:value <https://example.org/divkit-instance/c0cf4d459818c9676e64ec9b4c17345562aface0d931167d48f9a5fb90475124#%2Fstates%2F0%2Fdiv%2Fitems%2F0%2Ftext> .
+
+<https://example.org/divkit-instance/c0cf4d459818c9676e64ec9b4c17345562aface0d931167d48f9a5fb90475124#member/%2Fstates%2F0%2Fdiv%2Fitems%2F0%2Ftype> a inst:Member ;
+    inst:key "type" ;
+    inst:position 0 ;
+    inst:value <https://example.org/divkit-instance/c0cf4d459818c9676e64ec9b4c17345562aface0d931167d48f9a5fb90475124#%2Fstates%2F0%2Fdiv%2Fitems%2F0%2Ftype> .
+
+<https://example.org/divkit-instance/c0cf4d459818c9676e64ec9b4c17345562aface0d931167d48f9a5fb90475124#member/%2Fstates%2F0%2Fdiv%2Fitems%2F1> a inst:Member ;
+    inst:position 1 ;
+    inst:value <https://example.org/divkit-instance/c0cf4d459818c9676e64ec9b4c17345562aface0d931167d48f9a5fb90475124#%2Fstates%2F0%2Fdiv%2Fitems%2F1> .
+
+<https://example.org/divkit-instance/c0cf4d459818c9676e64ec9b4c17345562aface0d931167d48f9a5fb90475124#member/%2Fstates%2F0%2Fdiv%2Fitems%2F1%2Ftext_variable> a inst:Member ;
+    inst:key "text_variable" ;
+    inst:position 1 ;
+    inst:value <https://example.org/divkit-instance/c0cf4d459818c9676e64ec9b4c17345562aface0d931167d48f9a5fb90475124#%2Fstates%2F0%2Fdiv%2Fitems%2F1%2Ftext_variable> .
+
+<https://example.org/divkit-instance/c0cf4d459818c9676e64ec9b4c17345562aface0d931167d48f9a5fb90475124#member/%2Fstates%2F0%2Fdiv%2Fitems%2F1%2Ftype> a inst:Member ;
+    inst:key "type" ;
+    inst:position 0 ;
+    inst:value <https://example.org/divkit-instance/c0cf4d459818c9676e64ec9b4c17345562aface0d931167d48f9a5fb90475124#%2Fstates%2F0%2Fdiv%2Fitems%2F1%2Ftype> .
+
+<https://example.org/divkit-instance/c0cf4d459818c9676e64ec9b4c17345562aface0d931167d48f9a5fb90475124#member/%2Fstates%2F0%2Fdiv%2Ftype> a inst:Member ;
+    inst:key "type" ;
+    inst:position 0 ;
+    inst:value <https://example.org/divkit-instance/c0cf4d459818c9676e64ec9b4c17345562aface0d931167d48f9a5fb90475124#%2Fstates%2F0%2Fdiv%2Ftype> .
+
+<https://example.org/divkit-instance/c0cf4d459818c9676e64ec9b4c17345562aface0d931167d48f9a5fb90475124#member/%2Fstates%2F0%2Fdiv%2Fvariables> a inst:Member ;
+    inst:key "variables" ;
+    inst:position 2 ;
+    inst:value <https://example.org/divkit-instance/c0cf4d459818c9676e64ec9b4c17345562aface0d931167d48f9a5fb90475124#%2Fstates%2F0%2Fdiv%2Fvariables> .
+
+<https://example.org/divkit-instance/c0cf4d459818c9676e64ec9b4c17345562aface0d931167d48f9a5fb90475124#member/%2Fstates%2F0%2Fdiv%2Fvariables%2F0> a inst:Member ;
+    inst:position 0 ;
+    inst:value <https://example.org/divkit-instance/c0cf4d459818c9676e64ec9b4c17345562aface0d931167d48f9a5fb90475124#%2Fstates%2F0%2Fdiv%2Fvariables%2F0> .
+
+<https://example.org/divkit-instance/c0cf4d459818c9676e64ec9b4c17345562aface0d931167d48f9a5fb90475124#member/%2Fstates%2F0%2Fdiv%2Fvariables%2F0%2Fname> a inst:Member ;
+    inst:key "name" ;
+    inst:position 0 ;
+    inst:value <https://example.org/divkit-instance/c0cf4d459818c9676e64ec9b4c17345562aface0d931167d48f9a5fb90475124#%2Fstates%2F0%2Fdiv%2Fvariables%2F0%2Fname> .
+
+<https://example.org/divkit-instance/c0cf4d459818c9676e64ec9b4c17345562aface0d931167d48f9a5fb90475124#member/%2Fstates%2F0%2Fdiv%2Fvariables%2F0%2Ftype> a inst:Member ;
+    inst:key "type" ;
+    inst:position 1 ;
+    inst:value <https://example.org/divkit-instance/c0cf4d459818c9676e64ec9b4c17345562aface0d931167d48f9a5fb90475124#%2Fstates%2F0%2Fdiv%2Fvariables%2F0%2Ftype> .
+
+<https://example.org/divkit-instance/c0cf4d459818c9676e64ec9b4c17345562aface0d931167d48f9a5fb90475124#member/%2Fstates%2F0%2Fdiv%2Fvariables%2F0%2Fvalue> a inst:Member ;
+    inst:key "value" ;
+    inst:position 2 ;
+    inst:value <https://example.org/divkit-instance/c0cf4d459818c9676e64ec9b4c17345562aface0d931167d48f9a5fb90475124#%2Fstates%2F0%2Fdiv%2Fvariables%2F0%2Fvalue> .
+
+<https://example.org/divkit-instance/c0cf4d459818c9676e64ec9b4c17345562aface0d931167d48f9a5fb90475124#member/%2Fstates%2F0%2Fstate_id> a inst:Member ;
+    inst:key "state_id" ;
+    inst:position 0 ;
+    inst:value <https://example.org/divkit-instance/c0cf4d459818c9676e64ec9b4c17345562aface0d931167d48f9a5fb90475124#%2Fstates%2F0%2Fstate_id> .
+
+<https://example.org/divkit-instance/c0cf4d459818c9676e64ec9b4c17345562aface0d931167d48f9a5fb90475124#semantic/44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a/binding/%2Fstates%2F0%2Fdiv%2Fitems%2F1%2Ftext_variable> a sem:VariableReference ;
+    sem:name "comment" ;
+    sem:resolvesTo <https://example.org/divkit-instance/c0cf4d459818c9676e64ec9b4c17345562aface0d931167d48f9a5fb90475124#semantic/44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a/declaration/%2Fstates%2F0%2Fdiv%2Fvariables%2F0> ;
+    sem:supportStatus "resolved" .
+
+<https://example.org/divkit-instance/c0cf4d459818c9676e64ec9b4c17345562aface0d931167d48f9a5fb90475124#semantic/44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a/scope/global> a sem:GlobalScope .
+
+<https://example.org/divkit-instance/c0cf4d459818c9676e64ec9b4c17345562aface0d931167d48f9a5fb90475124#semantic/44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a/scope/local%3A> a sem:ElementScope ;
+    inst:owner <https://example.org/divkit-instance/c0cf4d459818c9676e64ec9b4c17345562aface0d931167d48f9a5fb90475124#> ;
+    sem:parentScope <https://example.org/divkit-instance/c0cf4d459818c9676e64ec9b4c17345562aface0d931167d48f9a5fb90475124#semantic/44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a/scope/global> .
+
+<https://example.org/divkit-instance/c0cf4d459818c9676e64ec9b4c17345562aface0d931167d48f9a5fb90475124#> a inst:Object ;
+    inst:describedBy <https://example.org/divkit-schema/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/div-data.json#> ;
+    inst:member <https://example.org/divkit-instance/c0cf4d459818c9676e64ec9b4c17345562aface0d931167d48f9a5fb90475124#member/%2Flog_id>,
+        <https://example.org/divkit-instance/c0cf4d459818c9676e64ec9b4c17345562aface0d931167d48f9a5fb90475124#member/%2Fstates> ;
+    inst:pointer "" .
+
+<https://example.org/divkit-instance/c0cf4d459818c9676e64ec9b4c17345562aface0d931167d48f9a5fb90475124#%2Fstates%2F0%2Fdiv> a inst:Object,
+        ns1:UIComponent ;
+    inst:describedBy <https://example.org/divkit-schema/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/div-actionable.json#>,
+        <https://example.org/divkit-schema/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/div-base.json#>,
+        <https://example.org/divkit-schema/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/div-container.json#>,
+        <https://example.org/divkit-schema/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/div-container.json#%2FallOf%2F0>,
+        <https://example.org/divkit-schema/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/div-container.json#%2FallOf%2F1>,
+        <https://example.org/divkit-schema/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/div-container.json#%2FallOf%2F2>,
+        <https://example.org/divkit-schema/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/div-data.json#%2Fdefinitions%2Fstate%2Fproperties%2Fdiv>,
+        <https://example.org/divkit-schema/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/div.json#>,
+        <https://example.org/divkit-schema/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/div.json#%2FanyOf%2F4> ;
+    inst:member <https://example.org/divkit-instance/c0cf4d459818c9676e64ec9b4c17345562aface0d931167d48f9a5fb90475124#member/%2Fstates%2F0%2Fdiv%2Fitems>,
+        <https://example.org/divkit-instance/c0cf4d459818c9676e64ec9b4c17345562aface0d931167d48f9a5fb90475124#member/%2Fstates%2F0%2Fdiv%2Ftype>,
+        <https://example.org/divkit-instance/c0cf4d459818c9676e64ec9b4c17345562aface0d931167d48f9a5fb90475124#member/%2Fstates%2F0%2Fdiv%2Fvariables> ;
+    inst:pointer "/states/0/div" ;
+    ns1:hasDefinition <https://example.org/divkit-schema/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/div-container.json#> .
+
+<https://example.org/divkit-instance/c0cf4d459818c9676e64ec9b4c17345562aface0d931167d48f9a5fb90475124#%2Fstates%2F0%2Fdiv%2Fitems%2F0> a inst:Object,
+        ns1:UIComponent ;
+    inst:describedBy <https://example.org/divkit-schema/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/div-actionable.json#>,
+        <https://example.org/divkit-schema/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/div-base.json#>,
+        <https://example.org/divkit-schema/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/div-container.json#%2FallOf%2F2%2Fproperties%2Fitems%2Fitems>,
+        <https://example.org/divkit-schema/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/div-font-base.json#>,
+        <https://example.org/divkit-schema/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/div-text.json#>,
+        <https://example.org/divkit-schema/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/div-text.json#%2FallOf%2F0>,
+        <https://example.org/divkit-schema/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/div-text.json#%2FallOf%2F1>,
+        <https://example.org/divkit-schema/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/div-text.json#%2FallOf%2F2>,
+        <https://example.org/divkit-schema/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/div-text.json#%2FallOf%2F3>,
+        <https://example.org/divkit-schema/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/div.json#>,
+        <https://example.org/divkit-schema/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/div.json#%2FanyOf%2F2> ;
+    inst:member <https://example.org/divkit-instance/c0cf4d459818c9676e64ec9b4c17345562aface0d931167d48f9a5fb90475124#member/%2Fstates%2F0%2Fdiv%2Fitems%2F0%2Ftext>,
+        <https://example.org/divkit-instance/c0cf4d459818c9676e64ec9b4c17345562aface0d931167d48f9a5fb90475124#member/%2Fstates%2F0%2Fdiv%2Fitems%2F0%2Ftype> ;
+    inst:pointer "/states/0/div/items/0" ;
+    ns1:hasDefinition <https://example.org/divkit-schema/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/div-text.json#> .
+
+<https://example.org/divkit-instance/c0cf4d459818c9676e64ec9b4c17345562aface0d931167d48f9a5fb90475124#%2Fstates%2F0%2Fdiv%2Fitems%2F1> a inst:Object,
+        ns1:UIComponent ;
+    inst:describedBy <https://example.org/divkit-schema/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/div-base.json#>,
+        <https://example.org/divkit-schema/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/div-container.json#%2FallOf%2F2%2Fproperties%2Fitems%2Fitems>,
+        <https://example.org/divkit-schema/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/div-font-base.json#>,
+        <https://example.org/divkit-schema/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/div-input.json#>,
+        <https://example.org/divkit-schema/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/div-input.json#%2FallOf%2F0>,
+        <https://example.org/divkit-schema/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/div-input.json#%2FallOf%2F1>,
+        <https://example.org/divkit-schema/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/div-input.json#%2FallOf%2F2>,
+        <https://example.org/divkit-schema/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/div.json#>,
+        <https://example.org/divkit-schema/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/div.json#%2FanyOf%2F14> ;
+    inst:member <https://example.org/divkit-instance/c0cf4d459818c9676e64ec9b4c17345562aface0d931167d48f9a5fb90475124#member/%2Fstates%2F0%2Fdiv%2Fitems%2F1%2Ftext_variable>,
+        <https://example.org/divkit-instance/c0cf4d459818c9676e64ec9b4c17345562aface0d931167d48f9a5fb90475124#member/%2Fstates%2F0%2Fdiv%2Fitems%2F1%2Ftype> ;
+    inst:pointer "/states/0/div/items/1" ;
+    inst:variableReference <https://example.org/divkit-instance/c0cf4d459818c9676e64ec9b4c17345562aface0d931167d48f9a5fb90475124#semantic/44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a/binding/%2Fstates%2F0%2Fdiv%2Fitems%2F1%2Ftext_variable> ;
+    ns1:hasDefinition <https://example.org/divkit-schema/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/div-input.json#> .
+
+<https://example.org/divkit-instance/c0cf4d459818c9676e64ec9b4c17345562aface0d931167d48f9a5fb90475124#semantic/44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a/declaration/%2Fstates%2F0%2Fdiv%2Fvariables%2F0> a sem:VariableDeclaration ;
+    sem:declaredType "string" ;
+    sem:name "comment" .
+
+<https://example.org/divkit-instance/c0cf4d459818c9676e64ec9b4c17345562aface0d931167d48f9a5fb90475124#semantic/44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a/scope/local%3A%2Fstates%2F0%2Fdiv> a sem:ElementScope ;
+    inst:owner <https://example.org/divkit-instance/c0cf4d459818c9676e64ec9b4c17345562aface0d931167d48f9a5fb90475124#%2Fstates%2F0%2Fdiv> ;
+    sem:declaresVariable <https://example.org/divkit-instance/c0cf4d459818c9676e64ec9b4c17345562aface0d931167d48f9a5fb90475124#semantic/44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a/declaration/%2Fstates%2F0%2Fdiv%2Fvariables%2F0> ;
+    sem:parentScope <https://example.org/divkit-instance/c0cf4d459818c9676e64ec9b4c17345562aface0d931167d48f9a5fb90475124#semantic/44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a/scope/local%3A> .
+
+inst:Array a owl:Class .
+
+inst:Object a owl:Class .
+
+inst:Scalar a owl:Class .
+
+inst:Member a owl:Class .
+

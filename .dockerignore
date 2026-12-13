@@ -1,0 +1,15 @@
+.git
+.env
+.env.*
+!.env.example
+.venv
+.runtime
+**/__pycache__
+**/*.pyc
+.DS_Store
+frontend/output/*.jpg
+frontend/output/*.png
+verification_service/data
+knowledge_service/data
+search_service/data
+models

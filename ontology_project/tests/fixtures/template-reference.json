@@ -1,0 +1,268 @@
+[
+  {
+    "name": "simple",
+    "source_test": "client/web/divkit/tests/utils/applyTemplate.test.ts#simple",
+    "usage": {
+      "type": "hello"
+    },
+    "templates": {
+      "hello": {
+        "type": "text",
+        "text": "hello"
+      }
+    }
+  },
+  {
+    "name": "param",
+    "source_test": "client/web/divkit/tests/utils/applyTemplate.test.ts#param",
+    "usage": {
+      "type": "hello",
+      "text": "abc"
+    },
+    "templates": {
+      "hello": {
+        "type": "text",
+        "$text": "text"
+      }
+    }
+  },
+  {
+    "name": "not found",
+    "source_test": "client/web/divkit/tests/utils/applyTemplate.test.ts#not found",
+    "usage": {
+      "type": "hello",
+      "text2": "abc"
+    },
+    "templates": {
+      "hello": {
+        "type": "text",
+        "$text": "text"
+      }
+    }
+  },
+  {
+    "name": "templateContext",
+    "source_test": "client/web/divkit/tests/utils/applyTemplate.test.ts#templateContext",
+    "usage": {
+      "type": "hello"
+    },
+    "templates": {
+      "hello": {
+        "type": "text",
+        "$text": "text"
+      }
+    },
+    "context_values": {
+      "text": "abc"
+    }
+  },
+  {
+    "name": "override",
+    "source_test": "client/web/divkit/tests/utils/applyTemplate.test.ts#override",
+    "usage": {
+      "type": "hello",
+      "text": "def"
+    },
+    "templates": {
+      "hello": {
+        "type": "text",
+        "$text": "text"
+      }
+    },
+    "context_values": {
+      "text": "abc"
+    }
+  },
+  {
+    "name": "override 2",
+    "source_test": "client/web/divkit/tests/utils/applyTemplate.test.ts#override 2",
+    "usage": {
+      "type": "hello",
+      "text": "def"
+    },
+    "templates": {
+      "hello": {
+        "type": "text",
+        "text": "text"
+      }
+    },
+    "context_values": {
+      "text": "abc"
+    }
+  },
+  {
+    "name": "inner object",
+    "source_test": "client/web/divkit/tests/utils/applyTemplate.test.ts#inner object",
+    "usage": {
+      "type": "hello",
+      "val": "abc"
+    },
+    "templates": {
+      "hello": {
+        "type": "text",
+        "text": "text",
+        "smth": {
+          "$val": "val"
+        }
+      }
+    }
+  },
+  {
+    "name": "inner object 2",
+    "source_test": "client/web/divkit/tests/utils/applyTemplate.test.ts#inner object 2",
+    "usage": {
+      "type": "hello"
+    },
+    "templates": {
+      "hello": {
+        "type": "text",
+        "text": "text",
+        "smth": {
+          "$val": "val"
+        }
+      }
+    },
+    "context_values": {
+      "val": "def"
+    }
+  },
+  {
+    "name": "inner object 3",
+    "source_test": "client/web/divkit/tests/utils/applyTemplate.test.ts#inner object 3",
+    "usage": {
+      "type": "hello",
+      "val": "abc"
+    },
+    "templates": {
+      "hello": {
+        "type": "text",
+        "text": "text",
+        "smth": {
+          "$val": "val"
+        }
+      }
+    },
+    "context_values": {
+      "val": "def"
+    }
+  },
+  {
+    "name": "body_cascade",
+    "synthetic": true,
+    "nested": true,
+    "usage": {
+      "type": "parent",
+      "caption": "outer"
+    },
+    "templates": {
+      "parent": {
+        "type": "container",
+        "items": [
+          {
+            "type": "label",
+            "caption": "inner"
+          }
+        ]
+      },
+      "label": {
+        "type": "text",
+        "$text": "caption"
+      }
+    }
+  },
+  {
+    "name": "instance_isolation",
+    "synthetic": true,
+    "nested": true,
+    "usage": {
+      "type": "parent",
+      "caption": "outer",
+      "children": [
+        {
+          "type": "label",
+          "caption": "inner"
+        }
+      ]
+    },
+    "templates": {
+      "parent": {
+        "type": "container",
+        "$items": "children"
+      },
+      "label": {
+        "type": "text",
+        "$text": "caption"
+      }
+    }
+  },
+  {
+    "name": "inheritance",
+    "synthetic": true,
+    "nested": true,
+    "usage": {
+      "type": "child",
+      "caption": "actual"
+    },
+    "templates": {
+      "child": {
+        "type": "base",
+        "caption": "default"
+      },
+      "base": {
+        "type": "text",
+        "$text": "caption"
+      }
+    }
+  },
+  {
+    "name": "siblings",
+    "synthetic": true,
+    "nested": true,
+    "usage": {
+      "type": "parent"
+    },
+    "templates": {
+      "parent": {
+        "type": "container",
+        "items": [
+          {
+            "type": "label",
+            "caption": "one"
+          },
+          {
+            "type": "label",
+            "caption": "two"
+          }
+        ]
+      },
+      "label": {
+        "type": "text",
+        "$text": "caption"
+      }
+    }
+  },
+  {
+    "name": "null_and_array",
+    "synthetic": true,
+    "nested": true,
+    "usage": {
+      "type": "t",
+      "v": null,
+      "xs": [
+        true,
+        1,
+        "x"
+      ]
+    },
+    "templates": {
+      "t": {
+        "type": "custom",
+        "custom_type": "demo",
+        "custom_props": {
+          "$v": "v",
+          "$xs": "xs"
+        }
+      }
+    }
+  }
+]

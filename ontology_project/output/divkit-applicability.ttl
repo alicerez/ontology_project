@@ -1,0 +1,23 @@
+@prefix applicability: <https://example.org/divkit-applicability#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<https://example.org/divkit-schema/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/div-input.json#> applicability:supportsNativeCapability <https://example.org/divkit-capability#text-input> .
+
+<https://example.org/divkit-schema/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/div-select.json#> applicability:excludesNativeCapability <https://example.org/divkit-capability#multiple-selection> ;
+    applicability:supportsNativeCapability <https://example.org/divkit-capability#single-selection> .
+
+<https://example.org/divkit-capability#multiple-selection> a applicability:NativeCapability ;
+    rdfs:label "multiple-selection" ;
+    applicability:evidenceSource <https://example.org/divkit-schema/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/translations.json#%2Fdiv_select> ;
+    applicability:profile "native-component-requirements-v1" .
+
+<https://example.org/divkit-capability#single-selection> a applicability:NativeCapability ;
+    rdfs:label "single-selection" ;
+    applicability:evidenceSource <https://example.org/divkit-schema/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/translations.json#%2Fdiv_select> ;
+    applicability:profile "native-component-requirements-v1" .
+
+<https://example.org/divkit-capability#text-input> a applicability:NativeCapability ;
+    rdfs:label "text-input" ;
+    applicability:evidenceSource <https://example.org/divkit-schema/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/translations.json#%2Fdiv_input> ;
+    applicability:profile "native-component-requirements-v1" .
+

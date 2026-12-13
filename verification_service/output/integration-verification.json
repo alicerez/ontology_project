@@ -1,0 +1,84 @@
+{
+  "version": "0.11.0",
+  "verified_at": "2026-11-28T10:54:58.775723+00:00",
+  "transport": "two independent service processes, HTTP only, separate SQLite databases",
+  "source_revision": "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7",
+  "release_id": "kr-3ac155cd6e444c65fa487708070091f55483ccb3ad9172897476976895b8dac7",
+  "draft_http_status": 409,
+  "cases": [
+    {
+      "case": "structure-pass",
+      "http_status": 200,
+      "report": {
+        "checked_rules": [
+          "divkit-phase:structure"
+        ],
+        "complete": true,
+        "findings": [],
+        "input_sha256": "02b7827c41ba10712a7a002afed81cc9fd51206ad0ec4b5c3a3e36eff729351d",
+        "release_id": "kr-3ac155cd6e444c65fa487708070091f55483ccb3ad9172897476976895b8dac7",
+        "report_id": "vr-2d6e6edf0bf743acb01b38ffbdfeb0c5",
+        "rules_digest": "1d688ce48862c7e37a0c38586fb941092e93eb8949084d90c4293c3ed0eff641",
+        "skipped_rules": [],
+        "status": "pass"
+      }
+    },
+    {
+      "case": "structure-fail",
+      "http_status": 200,
+      "report": {
+        "checked_rules": [
+          "divkit-phase:structure"
+        ],
+        "complete": true,
+        "findings": [
+          {
+            "code": "REQUIRED",
+            "message": "Отсутствует обязательное поле",
+            "rule_id": "divkit-check:REQUIRED",
+            "severity": "error",
+            "source_pointer": "/text"
+          }
+        ],
+        "input_sha256": "33a990b7aa93cab13eb6a396845f735f3dcb5cdab42405894ab98ce4851e45cf",
+        "release_id": "kr-3ac155cd6e444c65fa487708070091f55483ccb3ad9172897476976895b8dac7",
+        "report_id": "vr-36a56b44233946bd8a82135dc9b160d0",
+        "rules_digest": "1d688ce48862c7e37a0c38586fb941092e93eb8949084d90c4293c3ed0eff641",
+        "skipped_rules": [],
+        "status": "fail"
+      }
+    },
+    {
+      "case": "semantics-incomplete",
+      "http_status": 200,
+      "report": {
+        "checked_rules": [
+          "divkit-phase:structure",
+          "divkit-phase:variable_bindings",
+          "divkit-phase:expression_types"
+        ],
+        "complete": false,
+        "findings": [
+          {
+            "code": "SEMANTIC_CHECKS_PENDING",
+            "message": "Проверены привязки, поднабор типов выражений и функций; значения, остальные конструкции, платформы и SDK не проверены",
+            "rule_id": "divkit-check:SEMANTIC_CHECKS_PENDING",
+            "severity": "unknown",
+            "source_pointer": ""
+          }
+        ],
+        "input_sha256": "9781ec673221fb988e6b050c559005ce0f24697132f555c1ef7ff8e14f82ec19",
+        "release_id": "kr-3ac155cd6e444c65fa487708070091f55483ccb3ad9172897476976895b8dac7",
+        "report_id": "vr-2e84a4b6130b48b4ae155ce31fc1abda",
+        "rules_digest": "1d688ce48862c7e37a0c38586fb941092e93eb8949084d90c4293c3ed0eff641",
+        "skipped_rules": [
+          "divkit-check:SEMANTIC_CHECKS_PENDING"
+        ],
+        "status": "incomplete"
+      }
+    }
+  ],
+  "historical_report_equal_after_restart_without_knowledge": true,
+  "knowledge_unavailable_http_status": 503,
+  "external_services_used": false
+}

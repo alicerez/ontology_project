@@ -1,0 +1,12 @@
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+.env
+verification_service/data/
+knowledge_service/data/
+search_service/data/
+.runtime/
+/nirs/
+/coursework/
+/*.rtf

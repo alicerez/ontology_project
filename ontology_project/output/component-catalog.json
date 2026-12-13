@@ -1,0 +1,155 @@
+[
+  {
+    "definition_iri": "https://example.org/divkit-schema/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/div-image.json#",
+    "divkit_type": "image",
+    "description": {
+      "en": "Image.",
+      "ru": "Изображение."
+    },
+    "source_file": "div-image.json"
+  },
+  {
+    "definition_iri": "https://example.org/divkit-schema/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/div-gif-image.json#",
+    "divkit_type": "gif",
+    "description": {
+      "en": "Animated GIF image.",
+      "ru": "Анимированное gif-изображение."
+    },
+    "source_file": "div-gif-image.json"
+  },
+  {
+    "definition_iri": "https://example.org/divkit-schema/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/div-text.json#",
+    "divkit_type": "text",
+    "description": {
+      "en": "Text.",
+      "ru": "Текст."
+    },
+    "source_file": "div-text.json"
+  },
+  {
+    "definition_iri": "https://example.org/divkit-schema/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/div-separator.json#",
+    "divkit_type": "separator",
+    "description": {
+      "en": "A separating line between elements.",
+      "ru": "Разделительная линия между элементами."
+    },
+    "source_file": "div-separator.json"
+  },
+  {
+    "definition_iri": "https://example.org/divkit-schema/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/div-container.json#",
+    "divkit_type": "container",
+    "description": {
+      "en": "Container. It contains other elements and is responsible for their location. It is used to arrange elements vertically, horizontally, and with an overlay in a certain order, simulating the third dimension.",
+      "ru": "Контейнер. Содержит в себе другие элементы и отвечает за их расположение. Позволяет располагать элементы по вертикали, горизонтали и с наложением в определенном порядке, имитируя третье измерение."
+    },
+    "source_file": "div-container.json"
+  },
+  {
+    "definition_iri": "https://example.org/divkit-schema/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/div-grid.json#",
+    "divkit_type": "grid",
+    "description": {
+      "en": "A grid with an option to merge cells vertically and horizontally.",
+      "ru": "Сетка с возможностью объединения ячеек по вертикали и горизонтали."
+    },
+    "source_file": "div-grid.json"
+  },
+  {
+    "definition_iri": "https://example.org/divkit-schema/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/div-gallery.json#",
+    "divkit_type": "gallery",
+    "description": {
+      "en": "Gallery. It contains a horizontal or vertical set of cards that can be scrolled.",
+      "ru": "Галерея. Содержит горизонтальный или вертикальный набор карточек, которые можно скроллить."
+    },
+    "source_file": "div-gallery.json"
+  },
+  {
+    "definition_iri": "https://example.org/divkit-schema/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/div-pager.json#",
+    "divkit_type": "pager",
+    "description": {
+      "en": "Pager. It contains a horizontal set of cards that can be scrolled page by page. It shows the main page and the beginning of the next one.",
+      "ru": "Пейджер. Содержит горизонтальный набор карточек, которые можно скроллить постранично. Показывает основную страницу и начало следующей."
+    },
+    "source_file": "div-pager.json"
+  },
+  {
+    "definition_iri": "https://example.org/divkit-schema/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/div-tabs.json#",
+    "divkit_type": "tabs",
+    "description": {
+      "en": "Tabs. Height of the first tab is determined by its contents, and height of the remaining [depends on the platform](../../location#tabs).",
+      "ru": "Табы. Высота первого таба определяется его содержимым, а высота остальных [зависит от платформы](../../location#tabs)."
+    },
+    "source_file": "div-tabs.json"
+  },
+  {
+    "definition_iri": "https://example.org/divkit-schema/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/div-state.json#",
+    "divkit_type": "state",
+    "description": {
+      "en": "It contains sets of states for visual elements and switches between them.",
+      "ru": "Содержит наборы состояний для визуальных элементов и переключается между ними."
+    },
+    "source_file": "div-state.json"
+  },
+  {
+    "definition_iri": "https://example.org/divkit-schema/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/div-custom.json#",
+    "divkit_type": "custom",
+    "description": {
+      "en": "Custom element. It is delegated to a host application to create native elements depending on the platform.",
+      "ru": "Кастомный элемент. Делегируется хост-приложению для создания нативных элементов в зависимости от платформы."
+    },
+    "source_file": "div-custom.json"
+  },
+  {
+    "definition_iri": "https://example.org/divkit-schema/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/div-indicator.json#",
+    "divkit_type": "indicator",
+    "description": {
+      "en": "Progress indicator for [pager](div-pager.md).",
+      "ru": "Индикатор прогресса для [пейджера](div-pager.md)."
+    },
+    "source_file": "div-indicator.json"
+  },
+  {
+    "definition_iri": "https://example.org/divkit-schema/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/div-slider.json#",
+    "divkit_type": "slider",
+    "description": {
+      "en": "Slider for selecting a value in the range.",
+      "ru": "Слайдер для выбора значения в диапазоне."
+    },
+    "source_file": "div-slider.json"
+  },
+  {
+    "definition_iri": "https://example.org/divkit-schema/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/div-switch.json#",
+    "divkit_type": "switch",
+    "description": {
+      "en": "Two-state toggle that allows the user to control a Boolean variable. The element's look-and-feel varies by platform. The toggle has a fixed size in iOS.",
+      "ru": "Переключатель с двумя состояниями, который позволяет пользователю использовать булевую переменную. Элемент имеет разный вид в зависимости от платформы. На iOS размер переключателя фиксированный."
+    },
+    "source_file": "div-switch.json"
+  },
+  {
+    "definition_iri": "https://example.org/divkit-schema/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/div-input.json#",
+    "divkit_type": "input",
+    "description": {
+      "en": "Text input element.",
+      "ru": "Элемент для ввода текста."
+    },
+    "source_file": "div-input.json"
+  },
+  {
+    "definition_iri": "https://example.org/divkit-schema/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/div-select.json#",
+    "divkit_type": "select",
+    "description": {
+      "en": "List of options with only one to be selected.",
+      "ru": "Список вариантов, из которых можно выбрать одно значение."
+    },
+    "source_file": "div-select.json"
+  },
+  {
+    "definition_iri": "https://example.org/divkit-schema/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/div-video.json#",
+    "divkit_type": "video",
+    "description": {
+      "en": "Video.",
+      "ru": "Видеоролик."
+    },
+    "source_file": "div-video.json"
+  }
+]

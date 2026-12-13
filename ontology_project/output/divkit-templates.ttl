@@ -1,0 +1,39 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix tpl: <https://example.org/divkit-templates#> .
+
+<https://example.org/divkit-templates> a owl:Ontology ;
+    owl:versionInfo "0.6.0" .
+
+tpl:Expansion a owl:Class .
+
+tpl:ExpansionStep a owl:Class ;
+    rdfs:subClassOf <https://example.org/divkit-semantics#TemplateUse> .
+
+tpl:FieldDerivation a owl:Class .
+
+tpl:componentPointer a owl:DatatypeProperty .
+
+tpl:derivesField a owl:ObjectProperty .
+
+tpl:hasDerivation a owl:ObjectProperty .
+
+tpl:hasStep a owl:ObjectProperty .
+
+tpl:order a owl:DatatypeProperty .
+
+tpl:outputPointer a owl:DatatypeProperty .
+
+tpl:parameterSource a owl:ObjectProperty .
+
+tpl:profile a owl:DatatypeProperty .
+
+tpl:sourceRevision a owl:DatatypeProperty .
+
+tpl:sourceValue a owl:ObjectProperty .
+
+tpl:templateSource a owl:ObjectProperty ;
+    rdfs:subPropertyOf <https://example.org/divkit-semantics#usesTemplate> .
+
+tpl:usageSource a owl:ObjectProperty .
+

@@ -1,0 +1,26 @@
+{
+  "version": "0.11.0",
+  "verified_at": "2026-11-28T10:54:58.775723+00:00",
+  "source_revision": "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7",
+  "release_id": "kr-3ac155cd6e444c65fa487708070091f55483ccb3ad9172897476976895b8dac7",
+  "targeted_tests_passed": 36,
+  "new_tests": 5,
+  "test_log": "integration-tests.txt",
+  "end_to_end_demo": "integration-verification.json",
+  "draft_rejected": true,
+  "knowledge_outage_rejected": true,
+  "historical_report_available_after_restart_without_knowledge": true,
+  "full_suite_rerun": false,
+  "unchanged_suites_not_rerun": [
+    "ontology_project/tests (178)",
+    "knowledge_service/tests (25)"
+  ],
+  "github_ci_executed": false,
+  "remaining": [
+    "applicability_requirement_dictionary",
+    "applicability_checks",
+    "search_service",
+    "experimental_evaluation",
+    "coursework_report_and_defense"
+  ]
+}

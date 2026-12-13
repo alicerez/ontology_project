@@ -1,0 +1,30 @@
+{
+  "revision": "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7",
+  "document_kind": "component",
+  "requested_levels": [
+    "structure"
+  ],
+  "executed_levels": [
+    "structure"
+  ],
+  "input_sha256": "1733e6886255a03cca0393e3e758396176f007c181d0e14a0b3e9cbbaad33e81",
+  "status": "fail",
+  "complete": true,
+  "errors": [
+    {
+      "code": "REQUIRED",
+      "instance_pointer": "/text",
+      "schema_file": "div-text.json",
+      "schema_pointer": "",
+      "message": "Отсутствует обязательное поле"
+    },
+    {
+      "code": "NUMERIC_CONSTRAINT",
+      "instance_pointer": "/alpha",
+      "schema_file": "div-base.json",
+      "schema_pointer": "/properties/alpha",
+      "message": "Нарушено ограничение number >= 0.0 && number <= 1.0"
+    }
+  ],
+  "skipped": []
+}

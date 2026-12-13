@@ -1,0 +1,33 @@
+{
+  "card": {
+    "log_id": "template_demo",
+    "states": [
+      {
+        "state_id": 0,
+        "div": {
+          "type": "container",
+          "items": [
+            {
+              "type": "text",
+              "text": "Внутренний текст",
+              "font_size": 18,
+              "caption": "Внутренний текст"
+            },
+            {
+              "type": "input",
+              "text_variable": "comment"
+            }
+          ],
+          "variables": [
+            {
+              "name": "comment",
+              "type": "string",
+              "value": ""
+            }
+          ],
+          "caption": "Комментарий"
+        }
+      }
+    ]
+  }
+}

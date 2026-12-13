@@ -1,0 +1,17 @@
+{
+  "type": "text",
+  "text": "@{caption + '!'}",
+  "alpha": "@{caption - 1}",
+  "variables": [
+    {
+      "name": "caption",
+      "type": "string",
+      "value": "Комментарий"
+    },
+    {
+      "name": "opacity",
+      "type": "number",
+      "value": 1
+    }
+  ]
+}

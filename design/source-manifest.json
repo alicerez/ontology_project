@@ -1,0 +1,1361 @@
+{
+  "repository": "divkit/divkit",
+  "revision": "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7",
+  "selected_at": "2026-11-15",
+  "selection": "Последний коммит до 2026-11-15T00:00:00Z; не номер стабильного релиза",
+  "files": [
+    {
+      "path": "schema/common.json",
+      "git_blob_sha": "6bc4cb94ea791c82ee7a906462eb041903dfa527",
+      "size": 716,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/common.json",
+      "local_sha256": "b984c0aa493822b208088ed9082fd3410685340efc93dbd5d73ba45a2acca611"
+    },
+    {
+      "path": "schema/div-absolute-edge-insets.json",
+      "git_blob_sha": "6ab8d0670acf1a8f58ed1f56e73271e7df16082b",
+      "size": 770,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-absolute-edge-insets.json",
+      "local_sha256": "d9e84fa285876752e4d0deaa296592730d95a215020d6628ed655572a8226bc0"
+    },
+    {
+      "path": "schema/div-accessibility-menu-item.json",
+      "git_blob_sha": "d9a4e222c412248f09c5e515fbbaf86a5cdd73ae",
+      "size": 517,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-accessibility-menu-item.json",
+      "local_sha256": "d0453eb942278e123069c7017cd42f93dba7143729e051c395d9b9f8da8ddf9d"
+    },
+    {
+      "path": "schema/div-accessibility.json",
+      "git_blob_sha": "998d22453be4ba74e90426619cefb9abdf3d044a",
+      "size": 1906,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-accessibility.json",
+      "local_sha256": "a1a2e23d4bc7e81521ca66551e7a5acb9f1f9a0a20b32aa4e4a033a076160ee2"
+    },
+    {
+      "path": "schema/div-action-animator-start.json",
+      "git_blob_sha": "b551927309118a4e0dfa9673d3a765e2e10d9bff",
+      "size": 1441,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-action-animator-start.json",
+      "local_sha256": "cf710f3b24c957395eda199505ec24d1164965fd783b81c862e7479c26fef587"
+    },
+    {
+      "path": "schema/div-action-animator-stop.json",
+      "git_blob_sha": "3d7f5b768ba3a1735fc655cb692b6276cd35326e",
+      "size": 395,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-action-animator-stop.json",
+      "local_sha256": "a0eacf21dc70481cff1221eaf61ad04fb42cb7fd773ca6db5902fbad4e14ca26"
+    },
+    {
+      "path": "schema/div-action-array-insert-value.json",
+      "git_blob_sha": "c642fb7e1856753b9cdef17ee023fc9e1781a28b",
+      "size": 437,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-action-array-insert-value.json",
+      "local_sha256": "184d997dffe74476e30e12d339119fee8b362547a716a09f7686c9453cb3ef61"
+    },
+    {
+      "path": "schema/div-action-array-remove-value.json",
+      "git_blob_sha": "3c9284ad42531b979cdc378a45055423563d6817",
+      "size": 378,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-action-array-remove-value.json",
+      "local_sha256": "9260a9e5913bfabe8293f846ad4898cdfacc19d7136a956de2bfc9a92957041e"
+    },
+    {
+      "path": "schema/div-action-array-set-value.json",
+      "git_blob_sha": "a90821baacce4e0f90869b62b5fc08e5c5a2fa99",
+      "size": 444,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-action-array-set-value.json",
+      "local_sha256": "0adc071334a3fe4277513f761ee87f98f8cb41f7f32731ceadb245598867098d"
+    },
+    {
+      "path": "schema/div-action-base.json",
+      "git_blob_sha": "05b0ef878b883574118a9ad1a66b01a9c73eb494",
+      "size": 1222,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-action-base.json",
+      "local_sha256": "3adcf0c1983a0e2c9c6719769be4e7fada24f1777c25c45f17c9e566b92de947"
+    },
+    {
+      "path": "schema/div-action-clear-focus.json",
+      "git_blob_sha": "932bd4e19491a0528139f2b404f64bb03456d16e",
+      "size": 231,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-action-clear-focus.json",
+      "local_sha256": "062a656d53fbd9322b1ede1ed7db9ff498ea92a299cb800c8e88757347b42683"
+    },
+    {
+      "path": "schema/div-action-copy-to-clipboard-content.json",
+      "git_blob_sha": "8527d162d553f7ec8e5c73bfb8d276c2bf825082",
+      "size": 778,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-action-copy-to-clipboard-content.json",
+      "local_sha256": "c8fd9db3640d006e7687b5a09036414f50a788f4f8733bad5d3c5df91fe7a8b4"
+    },
+    {
+      "path": "schema/div-action-copy-to-clipboard.json",
+      "git_blob_sha": "7a999d035f7e07a9c9e9d1b14119f71634f4944f",
+      "size": 340,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-action-copy-to-clipboard.json",
+      "local_sha256": "c906cf4808803f527f987ea02fc47901dfa5e58ee97e44f993c41656025c67b7"
+    },
+    {
+      "path": "schema/div-action-custom.json",
+      "git_blob_sha": "9e76c3f005ab34e7ac58164eb646d730eebc6963",
+      "size": 221,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-action-custom.json",
+      "local_sha256": "98dd770ffd95dcfdfc093d6c2364677098d96b553f131ddf86567bfe95673367"
+    },
+    {
+      "path": "schema/div-action-dict-set-value.json",
+      "git_blob_sha": "7da42c525bdb3eada40c93b8a4823fcdfbab2c25",
+      "size": 424,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-action-dict-set-value.json",
+      "local_sha256": "e2ebb9810d9564b9f34cc5f3cd7a3df0612f444e3c45e9b201187b6bcc2a30f9"
+    },
+    {
+      "path": "schema/div-action-download.json",
+      "git_blob_sha": "1b474ee52fac6b9aa6915cadad9600acc1e00536",
+      "size": 757,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-action-download.json",
+      "local_sha256": "e3e161d008dadf396044ba33665b6dd5eeea8f0420afeaf3a62c105e6a988fd8"
+    },
+    {
+      "path": "schema/div-action-extension-action.json",
+      "git_blob_sha": "d944dd16b6177540afa476dc9dc67e911a689fd5",
+      "size": 636,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-action-extension-action.json",
+      "local_sha256": "13b7162f713971adf4c7e1b6d4db1b4c496420a5c15fc5650c96ffac67e86cb2"
+    },
+    {
+      "path": "schema/div-action-focus-element.json",
+      "git_blob_sha": "100a8ecb7a24fab0363745ce213eccabc653eb8b",
+      "size": 303,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-action-focus-element.json",
+      "local_sha256": "5caea34ad982e3a3c877307864a7ef4d5898e59adf26ffedb6a2ee9bc0cccabd"
+    },
+    {
+      "path": "schema/div-action-haptic.json",
+      "git_blob_sha": "05c6f96678de2d23d47af919ec6474c6bcb67dc1",
+      "size": 531,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-action-haptic.json",
+      "local_sha256": "f34f293508fac5113265de94a9dbc4895f2e5cc5449ae92d6cb8bc7bc128e873"
+    },
+    {
+      "path": "schema/div-action-hide-tooltip.json",
+      "git_blob_sha": "c2b753aff76ef0950b8acded58b95cab211be0fe",
+      "size": 351,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-action-hide-tooltip.json",
+      "local_sha256": "01a8483aedcff4c502742a0d4d7ee273e46086d1b1402471a8dac66c2da3228d"
+    },
+    {
+      "path": "schema/div-action-scroll-base.json",
+      "git_blob_sha": "11c362bfabb049c7f0a84499b2cc52ab0509876d",
+      "size": 429,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-action-scroll-base.json",
+      "local_sha256": "d2ad7fa6f7e0e432cae341a36b503f5ffb396a3fbc6dfebfaa368c5e15eaec39"
+    },
+    {
+      "path": "schema/div-action-scroll-by.json",
+      "git_blob_sha": "6507edb371d08ca0e333fe62246bb217cd0fa973",
+      "size": 965,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-action-scroll-by.json",
+      "local_sha256": "1323ae7e068b497860d10906cf1df387b763eecd4729b643f9383d051a3604f9"
+    },
+    {
+      "path": "schema/div-action-scroll-destination.json",
+      "git_blob_sha": "595aafb65a1f912498a92b1ea52a32933bc10272",
+      "size": 2634,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-action-scroll-destination.json",
+      "local_sha256": "cf8af302232b8a2aa9614f993b4c7eb8caafe0b4b549704f0ea611009e7dd9d2"
+    },
+    {
+      "path": "schema/div-action-scroll-to.json",
+      "git_blob_sha": "6d42d70a8bc71297e1b7fea9cb2278e514bebb4c",
+      "size": 574,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-action-scroll-to.json",
+      "local_sha256": "5524473da4a6fd262f5fceccfcfa2d44841a66bc662fa26445ea756d28e63126"
+    },
+    {
+      "path": "schema/div-action-set-cursor-position.json",
+      "git_blob_sha": "129397a1b86c6777863b36db0dfe433d4f631979",
+      "size": 929,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-action-set-cursor-position.json",
+      "local_sha256": "0afd75c8d283ecdcfa4cfc4bf1d591a7cdf68a37a2cd5da439a591488ef26cd3"
+    },
+    {
+      "path": "schema/div-action-set-state.json",
+      "git_blob_sha": "2ae73beeb06b81fbf7825310d5845becad14b8dc",
+      "size": 584,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-action-set-state.json",
+      "local_sha256": "3050dbc93131f913a1b59fd9b12ec45fad0fc499272467a05cb3e4b1e040f058"
+    },
+    {
+      "path": "schema/div-action-set-stored-value.json",
+      "git_blob_sha": "d423e47484a7f2530438eb6222cc268d43cab72a",
+      "size": 851,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-action-set-stored-value.json",
+      "local_sha256": "757122e62c0f19bcdf8ca62b9368f8ed2018c4abf3ef2160c0334179c44f0c93"
+    },
+    {
+      "path": "schema/div-action-set-variable.json",
+      "git_blob_sha": "de62a3993553bf9978d972653aca9627120b322e",
+      "size": 379,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-action-set-variable.json",
+      "local_sha256": "8ba6af535e7a0ced2285a59f9f53fe1efc4b911c20ccefaf8f1ee88132a8a9f3"
+    },
+    {
+      "path": "schema/div-action-show-tooltip.json",
+      "git_blob_sha": "fa3af1a06c38a8e6d62e905c761fe5e9da065902",
+      "size": 477,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-action-show-tooltip.json",
+      "local_sha256": "0bbaad92be56dc5085b30d4cb67407be4c4f1bd24ef2577024ea71382c527226"
+    },
+    {
+      "path": "schema/div-action-submit.json",
+      "git_blob_sha": "245b1bd7f36aa260c937cecb3ba4d869fc0c9818",
+      "size": 2008,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-action-submit.json",
+      "local_sha256": "de058dac1174ef6d9b769cc998397487342e61fd7529e064c346bf2354fb0938"
+    },
+    {
+      "path": "schema/div-action-timer.json",
+      "git_blob_sha": "b0726eb2ebfaea7e9d7e8635efd24da442607313",
+      "size": 590,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-action-timer.json",
+      "local_sha256": "c7e5626532abe4fc0cf6dea0e7758830c4ed63bef307458c299ca22ab0769e63"
+    },
+    {
+      "path": "schema/div-action-typed.json",
+      "git_blob_sha": "0899e0fede433ed86f3ef12d528d69cd129bb369",
+      "size": 1469,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-action-typed.json",
+      "local_sha256": "78125e78d24f54f1458f12f7b624e5b48036ae5509fc6de06d5e06df581a8492"
+    },
+    {
+      "path": "schema/div-action-update-structure.json",
+      "git_blob_sha": "f607b8df771471ed66ff27d60b8ee146bc144cf1",
+      "size": 724,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-action-update-structure.json",
+      "local_sha256": "968b87837118d82b2e5957abcfa613500836ed2eef659f8f4186479d65bd5a99"
+    },
+    {
+      "path": "schema/div-action-video.json",
+      "git_blob_sha": "382e93ebfa6be8ec6a0e85c96eb76eaff27ad3d5",
+      "size": 521,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-action-video.json",
+      "local_sha256": "03c16703c3c270081bb0d7e881866aac0d0ada4229eae2d3305d9afe4aaffa31"
+    },
+    {
+      "path": "schema/div-action.json",
+      "git_blob_sha": "1ce67656d50623dc3c0c630c635ec7d9c1aabf13",
+      "size": 1646,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-action.json",
+      "local_sha256": "876a651ec50282c9715146d6617c64d56276c69294c7fa62061c7ec3ea644e0b"
+    },
+    {
+      "path": "schema/div-actionable.json",
+      "git_blob_sha": "2ed464229b260e7b7d90d8ff8fa60799cc9ae39b",
+      "size": 1910,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-actionable.json",
+      "local_sha256": "35d2e46fd7e123f5b6f69dbc97bece19783f9ea8bd68b610c59c480e444c8ba1"
+    },
+    {
+      "path": "schema/div-alignment-horizontal.json",
+      "git_blob_sha": "bac97bb9633f35a3be54ff3fabc2f6d46803bc48",
+      "size": 102,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-alignment-horizontal.json",
+      "local_sha256": "745365584fa5a39adad447d44eee0e6c14e9fff652e46346338e3d057b7f9fda"
+    },
+    {
+      "path": "schema/div-alignment-vertical.json",
+      "git_blob_sha": "5259d588136f25997e81d3034ce48d96a623285f",
+      "size": 94,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-alignment-vertical.json",
+      "local_sha256": "69ad68a54b5b62588c24a5016594c8c364c1f9d5d8d4a24085476139c36fbaf1"
+    },
+    {
+      "path": "schema/div-animated-text-gradient.json",
+      "git_blob_sha": "a98f0a9fabcbe8cf1f7beaf606ececb62fe0b952",
+      "size": 585,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-animated-text-gradient.json",
+      "local_sha256": "735e57ea0faf352a873ef2f5e2f5912f42f7a29a201ae3b1cdb59ab6f17e13ce"
+    },
+    {
+      "path": "schema/div-animation-direction.json",
+      "git_blob_sha": "b74fbe979098908d55b3fb4aa72b61235e802ab0",
+      "size": 110,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-animation-direction.json",
+      "local_sha256": "28f2277af0b1bfdca9d5b8b5321fe115ec186aa5733db6682f1cbf9a2972b6e1"
+    },
+    {
+      "path": "schema/div-animation-interpolator.json",
+      "git_blob_sha": "b58ac23840c9c216fc1051b8fc42b5753b6afcc9",
+      "size": 196,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-animation-interpolator.json",
+      "local_sha256": "2cd6d5a4d69ba3a99af4fb1000e3517e071386830fa576cf1cab95a9faf0dd9a"
+    },
+    {
+      "path": "schema/div-animation.json",
+      "git_blob_sha": "3b4cb936d690da9e04e59bf6cd8115c6f5dfd406",
+      "size": 1525,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-animation.json",
+      "local_sha256": "865bbc290cd0d63fe649d22d8bf7db45b782678cccbf0fa7dbfb4d54f95dbb8c"
+    },
+    {
+      "path": "schema/div-animator-base.json",
+      "git_blob_sha": "9f242b5a84fe03b513a870004e1ab957cbd72da3",
+      "size": 1696,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-animator-base.json",
+      "local_sha256": "7f4f98ecba4e837e8fd367c49de9a3e076aa478d7e2eecc06eb184e7f27c1674"
+    },
+    {
+      "path": "schema/div-animator.json",
+      "git_blob_sha": "f376f34d8333ff1a040d15c293356c8fe719b6f6",
+      "size": 254,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-animator.json",
+      "local_sha256": "7f8e0d95eff624303db886ece203feaff99321e7d8eced20636ca3fcbf07cd8a"
+    },
+    {
+      "path": "schema/div-appearance-set-transition.json",
+      "git_blob_sha": "083b96eccf6cbcc7013f3a12e50db1c6dab32c99",
+      "size": 463,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-appearance-set-transition.json",
+      "local_sha256": "4f2a18f1a2c14cb14935955b2c0f4e3a2b4a2c80638e2a5b481aa25cd9591478"
+    },
+    {
+      "path": "schema/div-appearance-transition.json",
+      "git_blob_sha": "3087a16c10d8364c237ea130129a70c203125cba",
+      "size": 615,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-appearance-transition.json",
+      "local_sha256": "3895b618939843786cd753471c23b0d493eaf98e7e0aca37cae7c63ecd462e2e"
+    },
+    {
+      "path": "schema/div-aspect.json",
+      "git_blob_sha": "a4595a908aa17a1732a8ac5304a2134a92211931",
+      "size": 257,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-aspect.json",
+      "local_sha256": "efe19ad35ed9f12ffac0e939aad37e32e6a001abfa6ed237fb1157360b821b38"
+    },
+    {
+      "path": "schema/div-background.json",
+      "git_blob_sha": "a1c4ef4c9f562ea75656e72816569f6ed89acd2a",
+      "size": 626,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-background.json",
+      "local_sha256": "17d94ea6c166ca99e9c4d2bfd57562960556e96821a2c9d190ddba4012813654"
+    },
+    {
+      "path": "schema/div-base.json",
+      "git_blob_sha": "1e0046ef5b6ba63ff81b15b7dd3e2c340ee4adf0",
+      "size": 5617,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-base.json",
+      "local_sha256": "ddf392510e098b4de10eb0f78adc408e99949643d26e7313084e8154c12c19bb"
+    },
+    {
+      "path": "schema/div-blend-mode.json",
+      "git_blob_sha": "ecc14c45a8ec1cc6f61a20538a068234b255c02b",
+      "size": 189,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-blend-mode.json",
+      "local_sha256": "267ffc73987ad8af12ccd38af865c0404e5f63690ea362593cf7945b18b00964"
+    },
+    {
+      "path": "schema/div-blur.json",
+      "git_blob_sha": "a494876e4b56a940e23ba8fbc24c6f17ad0f5e74",
+      "size": 357,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-blur.json",
+      "local_sha256": "5db2f9f24318064e843f631a403e8cc6ebdabfe7f8594f0367c05f7045f0eaac"
+    },
+    {
+      "path": "schema/div-border.json",
+      "git_blob_sha": "89d7b965205025e1f993ae7ee52a34edda7c9ff9",
+      "size": 786,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-border.json",
+      "local_sha256": "a7fa59eb6a2e43c4c2d3d57362905f7469e75e2d10de7dabfb4af728cd44933d"
+    },
+    {
+      "path": "schema/div-change-bounds-transition.json",
+      "git_blob_sha": "55478ebfbf59b8098b6bbe2e50607ebb89eefed0",
+      "size": 334,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-change-bounds-transition.json",
+      "local_sha256": "b8d6207a28a75bfd1685548fbda5172ed98597847cc9bbb4b9affd0595b27c2b"
+    },
+    {
+      "path": "schema/div-change-set-transition.json",
+      "git_blob_sha": "069307bfc1c834fc3d7154096291c45a67de80d2",
+      "size": 451,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-change-set-transition.json",
+      "local_sha256": "3dca5b29c43464f4586ddeee1b7f30a6bfc8bc3b2fe76f89bd31d96c8b9f8596"
+    },
+    {
+      "path": "schema/div-change-transition.json",
+      "git_blob_sha": "4684b54610bde2ae6b51c264aeeabbed61cfdbcf",
+      "size": 348,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-change-transition.json",
+      "local_sha256": "1cc19e7fc4ad07fc7b3f6ccd71a793a3e6ff445ffe7bb9fce80d5e7213fe612f"
+    },
+    {
+      "path": "schema/div-circle-shape.json",
+      "git_blob_sha": "e9bc7736442519c00ac8f28d96537bb69ffa3888",
+      "size": 541,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-circle-shape.json",
+      "local_sha256": "95b6fe962dd93b5031297fac104fae8f7e82734aec82958f1003ff0d86db154a"
+    },
+    {
+      "path": "schema/div-cloud-background.json",
+      "git_blob_sha": "ac5caf283f23dba10a66216d46d080f6dc730729",
+      "size": 680,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-cloud-background.json",
+      "local_sha256": "e90f045c7cffeb1b772c53190085d7b6265e2a93e82953ca51a1a390232730dd"
+    },
+    {
+      "path": "schema/div-collection-item-builder.json",
+      "git_blob_sha": "b7a63416761099a7af5acf01ac189788e754b600",
+      "size": 1253,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-collection-item-builder.json",
+      "local_sha256": "e1800607608c96ef225d0ac00135c7114306d69f3616215ae22a9b5875f9e53f"
+    },
+    {
+      "path": "schema/div-color-animator.json",
+      "git_blob_sha": "f049a8dde4e71a474e9712a3910984afad0b9d25",
+      "size": 648,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-color-animator.json",
+      "local_sha256": "b1409553cd6c7233b08f9de138c6806a41d8f343b4c5dd41965b15b25d1b65fc"
+    },
+    {
+      "path": "schema/div-container.json",
+      "git_blob_sha": "73f37962738b794304b6946d0af581b0b85e54aa",
+      "size": 4634,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-container.json",
+      "local_sha256": "182eb5db222f3e5b5d4566514a56bd2226978b9bcff0ec1ea5464fdcb903c54a"
+    },
+    {
+      "path": "schema/div-content-alignment-horizontal.json",
+      "git_blob_sha": "7cecb4cdae25477a733a9340f960b142303dce39",
+      "size": 163,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-content-alignment-horizontal.json",
+      "local_sha256": "8bde0f48ecba0770ed6e858001f6e49069e0e314d253596abeb35dfb4373ac68"
+    },
+    {
+      "path": "schema/div-content-alignment-vertical.json",
+      "git_blob_sha": "62bc3d6a7133d48ed1c6f19624a184580b4c950d",
+      "size": 155,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-content-alignment-vertical.json",
+      "local_sha256": "bd67aa030cccdebf1a225a1ebd49220c9bedc77ce8a665021876daafe2b64f07"
+    },
+    {
+      "path": "schema/div-corners-radius.json",
+      "git_blob_sha": "045a7390435b3ff036590bfe77548ff1a7c90c34",
+      "size": 708,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-corners-radius.json",
+      "local_sha256": "f139dc0d4470ce32526f0c948bc7fdd10445d5d259a5b75f8e60a9042948306b"
+    },
+    {
+      "path": "schema/div-count.json",
+      "git_blob_sha": "3d19e0e0eee5916fee8a2a0bac7ab7179326c7f6",
+      "size": 246,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-count.json",
+      "local_sha256": "87ed4434c989861bf26d413334d57cac6a87c91a87661aadaad1684ce430aa42"
+    },
+    {
+      "path": "schema/div-currency-input-mask.json",
+      "git_blob_sha": "b5b76722437dce27d74630a62dbf802822adb425",
+      "size": 461,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-currency-input-mask.json",
+      "local_sha256": "519bce6e8190e29a3951c7bdbc54005d68557debbacdaeb4f283ae887e8effaa"
+    },
+    {
+      "path": "schema/div-custom.json",
+      "git_blob_sha": "151f61942f8865b70618253e7a1d09cc6fa3ee81",
+      "size": 895,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-custom.json",
+      "local_sha256": "36cd41eff58649622e57b9dc31e6f06bc11992998581a92e4d1eaf5cce561da3"
+    },
+    {
+      "path": "schema/div-data.json",
+      "git_blob_sha": "ec87dc96ea090f667586231d2bb1d0f179943f42",
+      "size": 2626,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-data.json",
+      "local_sha256": "e1e7709de9a49c2a601af2383f96dd372820c529b1d15b2589848dd066cf3b5f"
+    },
+    {
+      "path": "schema/div-default-indicator-item-placement.json",
+      "git_blob_sha": "b1ba511bf1ff540c569afd295d41716f77e69c85",
+      "size": 441,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-default-indicator-item-placement.json",
+      "local_sha256": "8fb0f04737b800c8c19f5ecb43021126ac422b812fdc2995b94cedf7557ac212"
+    },
+    {
+      "path": "schema/div-dimension.json",
+      "git_blob_sha": "231253b11dac37ff595059e0edc1a33f425ff7dd",
+      "size": 426,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-dimension.json",
+      "local_sha256": "1baef700d5178f19b8fbf80e9764fb23f9330439fddf213f0f69d3748022fe8d"
+    },
+    {
+      "path": "schema/div-disappear-action.json",
+      "git_blob_sha": "e339f624d1863eed56f55dde9bd88cd18b05a47a",
+      "size": 645,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-disappear-action.json",
+      "local_sha256": "281acb7c7fdae5c517e05ab58e0dd8a94fbaf4531045b23facb3da6b631945fb"
+    },
+    {
+      "path": "schema/div-download-callbacks.json",
+      "git_blob_sha": "0e55cc003c4e677613458f05d482f4ec2ee42b9b",
+      "size": 508,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-download-callbacks.json",
+      "local_sha256": "ed8ba1b496b1e7a097caf83248234f6745b729087e2a2c5309a3052322853c1d"
+    },
+    {
+      "path": "schema/div-drawable.json",
+      "git_blob_sha": "9978f7524c46f28155a0d0a5fecf54aea58e231f",
+      "size": 136,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-drawable.json",
+      "local_sha256": "2b3fcc40e62b7054157d146a41e1234ef9e2b9cc12ee9f14cfde244c9c66c8ee"
+    },
+    {
+      "path": "schema/div-edge-insets.json",
+      "git_blob_sha": "8c11a907033f11479c228b3a82ddf8cb514408bc",
+      "size": 1118,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-edge-insets.json",
+      "local_sha256": "089b72b3dd52d5225cc525a76c95d3cd8ecf98f737ef3d68b70e63021ffcab9d"
+    },
+    {
+      "path": "schema/div-evaluable-type.json",
+      "git_blob_sha": "2c528d903a5156fddfd51ad2e6b38b14842cb41f",
+      "size": 221,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-evaluable-type.json",
+      "local_sha256": "cc3a7b66d3815ff528fa242fe26fa3fddfe93bcb95e116fc1d4d3a8cd8cce9de"
+    },
+    {
+      "path": "schema/div-extension.json",
+      "git_blob_sha": "8994151ae7b771fd7024820b81b6fee3315ef1fc",
+      "size": 593,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-extension.json",
+      "local_sha256": "8f74b8f57cbba234dacdcbb0d025eb55d8b8b5e36bf29169180380969e3ea6f2"
+    },
+    {
+      "path": "schema/div-fade-transition.json",
+      "git_blob_sha": "2565450a212e4921e673571c14c10024747e56e7",
+      "size": 539,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-fade-transition.json",
+      "local_sha256": "a49982453a4af6217f0f9f344aa444d9aa32549616a7d971595d4e9ef6f4f5de"
+    },
+    {
+      "path": "schema/div-filter-rtl-mirror.json",
+      "git_blob_sha": "9e0f700d9a0fa3487f47decb216a97ffb1375764",
+      "size": 276,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-filter-rtl-mirror.json",
+      "local_sha256": "d96dc157f216d4b08463dc48dddfd1eff77d127e2eed15f4cb898096912710d4"
+    },
+    {
+      "path": "schema/div-filter.json",
+      "git_blob_sha": "02a64bbf2eb83566694b7558a33ad904e38e633f",
+      "size": 240,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-filter.json",
+      "local_sha256": "ad013a77b51f1461b0b20a4b104e8f68de9627bacba451d94a05a7f919a95609"
+    },
+    {
+      "path": "schema/div-fixed-count.json",
+      "git_blob_sha": "4094c54048830ac6d69ca40f9570b1ae2df01920",
+      "size": 369,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-fixed-count.json",
+      "local_sha256": "8041d0a4613c22f39af702c82123b3ebb8e15cb79fb94a235551338bd9bf129e"
+    },
+    {
+      "path": "schema/div-fixed-length-input-mask.json",
+      "git_blob_sha": "673c9a3351130a85d45c62dd70e8048258cb1195",
+      "size": 1885,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-fixed-length-input-mask.json",
+      "local_sha256": "bf2b679d0d28fa664bcb4e0c57f38b4be7b8be0da288d529bf3e2cd9ec6b14bf"
+    },
+    {
+      "path": "schema/div-fixed-size.json",
+      "git_blob_sha": "6d2cf4c31e44575f755ecf8002f76f5198dd2b26",
+      "size": 616,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-fixed-size.json",
+      "local_sha256": "8af81aca1adfbf271eb498e6506ae3ae47bfd3a4961298e542ad04da86fa19c7"
+    },
+    {
+      "path": "schema/div-fixed-translation.json",
+      "git_blob_sha": "04a0759fde1ab42fb4fd45f07b48a71af8db7b76",
+      "size": 584,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-fixed-translation.json",
+      "local_sha256": "e6e34acda241f389546d1561ab3c0b682c4ea83f9a97ce9011a3f44f8bb10e35"
+    },
+    {
+      "path": "schema/div-focus.json",
+      "git_blob_sha": "fb0b68a27a4a50d1a46fc767f799316bf9b53ff0",
+      "size": 2437,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-focus.json",
+      "local_sha256": "1642e577b1b1527d0a1809d1bc2a6e440b5620ab862488e95e9b90de072ef530"
+    },
+    {
+      "path": "schema/div-font-base.json",
+      "git_blob_sha": "19cabc9ca83231d8f6145037fb3d8cd0f71ec525",
+      "size": 1168,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-font-base.json",
+      "local_sha256": "7c7dec055943d1f61c8a204b62930262b3b4d56286b9733ea82a2e4f70a31d4a"
+    },
+    {
+      "path": "schema/div-font-weight.json",
+      "git_blob_sha": "c1751a2cc90e2762fd7b8335162f7938d8f286b8",
+      "size": 93,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-font-weight.json",
+      "local_sha256": "4f5c641229b1e5867961c13f2c219b9a446add04dbcd6a3bd040d392dcba056e"
+    },
+    {
+      "path": "schema/div-function-argument.json",
+      "git_blob_sha": "aa2ff0549ad65a62ee879978f1bac57d5da500a9",
+      "size": 472,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-function-argument.json",
+      "local_sha256": "46f4471638f679d1ec590966b7ff732a901b6d377ed52ee0b8f58edff4b9f409"
+    },
+    {
+      "path": "schema/div-function.json",
+      "git_blob_sha": "a1e892f53ff8894472dc2b9a563a0d8ee6441e32",
+      "size": 868,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-function.json",
+      "local_sha256": "b72388685610f2a8a6568835b5b215b8212ca0ae6d97bfe7f31eff0fa3e59a2e"
+    },
+    {
+      "path": "schema/div-gallery.json",
+      "git_blob_sha": "48cbff72055b110d3e7e9490c2b9e9a0af1e1643",
+      "size": 3576,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-gallery.json",
+      "local_sha256": "1aaadb111921aa322b89fd3dbb0c35e0e7f7483160d25121a4a4b07eb03bc02e"
+    },
+    {
+      "path": "schema/div-gif-image.json",
+      "git_blob_sha": "88cfcb298f5756b4851391317937e4add7b5a756",
+      "size": 682,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-gif-image.json",
+      "local_sha256": "5de5a412daacd708d2753582bd2ab3c682a06e3f2236565acab96892208d95d2"
+    },
+    {
+      "path": "schema/div-grid.json",
+      "git_blob_sha": "34784e214814c3a098ecbf08de344496c4a1d954",
+      "size": 1234,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-grid.json",
+      "local_sha256": "981ddc7a67160077f86c66f469028535b98f1ac433f34c00e2237b95dde25baf"
+    },
+    {
+      "path": "schema/div-image-background.json",
+      "git_blob_sha": "1ec80a0861d4434de6a4b21937d701621d1ba09d",
+      "size": 1603,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-image-background.json",
+      "local_sha256": "be6afa28994175be0cd44bafaf0940ef224a6fc6dc90ad1f4c8070f1a9003e38"
+    },
+    {
+      "path": "schema/div-image-base.json",
+      "git_blob_sha": "4c2593446ce973cb3676c5a985a5f3b1c6091119",
+      "size": 1212,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-image-base.json",
+      "local_sha256": "7cb3b47345a2bcd2f7136eef63e2f73f86bf6c1762c35803ef51f0b3a4c61d06"
+    },
+    {
+      "path": "schema/div-image-scale.json",
+      "git_blob_sha": "97b250828a81a8192158c0442fcee08f3fd2c73c",
+      "size": 93,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-image-scale.json",
+      "local_sha256": "2ed4a2af584727092e0f8c57368c02557f6070dfe3c479cd5f04c9c0e1ebb2e2"
+    },
+    {
+      "path": "schema/div-image.json",
+      "git_blob_sha": "28730760fc3103d4c155aed03f18fcf7e95af445",
+      "size": 1537,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-image.json",
+      "local_sha256": "9a6dc03a166f3b436f10f6dc7e022a1a3747f8f604c2331d3acbfcb3f28c318b"
+    },
+    {
+      "path": "schema/div-indicator-item-placement.json",
+      "git_blob_sha": "f09ab23062ddeb7f2f83722394882418d6651805",
+      "size": 324,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-indicator-item-placement.json",
+      "local_sha256": "f7ede455e7bbd490738c8ddba0b8c1a6da7283d35b0dd205b9408a0d4d7f12cf"
+    },
+    {
+      "path": "schema/div-indicator.json",
+      "git_blob_sha": "4e8f469704c4d4f2a09a9b48dee53a9857b489d7",
+      "size": 3058,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-indicator.json",
+      "local_sha256": "b910c36c374c7bd81dd50649ec40dbab14e1ee7c387daa37e06eb99e9194e076"
+    },
+    {
+      "path": "schema/div-infinity-count.json",
+      "git_blob_sha": "289bb2488c5dcbb471090c9f47c61b75dd15da47",
+      "size": 224,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-infinity-count.json",
+      "local_sha256": "73ee2d33e4a99cbd665158e8814efbf8bb523d97ae4b7e08a3c941f50baf673d"
+    },
+    {
+      "path": "schema/div-input-filter-expression.json",
+      "git_blob_sha": "f60d4dab33c69660e47735b91a7838c485cc7b09",
+      "size": 403,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-input-filter-expression.json",
+      "local_sha256": "02905e0917f7ed73a663a60cd219d354f3eab53dd20b403394c140f17f97dc43"
+    },
+    {
+      "path": "schema/div-input-filter-regex.json",
+      "git_blob_sha": "755ed7b2007e05466bb04fdb9b22d720b7e76202",
+      "size": 364,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-input-filter-regex.json",
+      "local_sha256": "743401746f6a36a2b006d13977461a7b8ee757d5522856b7194c6727236449db"
+    },
+    {
+      "path": "schema/div-input-filter.json",
+      "git_blob_sha": "e08f84a03631042189468015b44e974fff9bc340",
+      "size": 280,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-input-filter.json",
+      "local_sha256": "55f804a8a98f63cc2a956db3ee7559564c12528b4fc1df8df70d032417d04fd0"
+    },
+    {
+      "path": "schema/div-input-mask-base.json",
+      "git_blob_sha": "cb1487ebca0898456c3d73779eda018b32133570",
+      "size": 360,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-input-mask-base.json",
+      "local_sha256": "5d4d40166204f2f11d13edcca7ca891074e1100a37d6d5c22583cab176b3969a"
+    },
+    {
+      "path": "schema/div-input-mask.json",
+      "git_blob_sha": "7938bdfa4025a6be0aa67d12d8b91e42c2eac0fa",
+      "size": 400,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-input-mask.json",
+      "local_sha256": "461d2f2a05898fdfb35e24dd255b8f4b3529e414ef13fadb001085379ad9a196"
+    },
+    {
+      "path": "schema/div-input-validator-base.json",
+      "git_blob_sha": "a1e450969a7f3b74a393d7a92108be2cc23ab68c",
+      "size": 483,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-input-validator-base.json",
+      "local_sha256": "19d7e1e3178496dc37aa5b2002959b22339cc91690cd33d215933b7a43571dfe"
+    },
+    {
+      "path": "schema/div-input-validator-expression.json",
+      "git_blob_sha": "043c6fda13d38efed606ccf8786f0cee1b11dbae",
+      "size": 557,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-input-validator-expression.json",
+      "local_sha256": "7985c57281acfa814c5f56d4e595100d6a89cfe0f3c6b1335b569a41940197cd"
+    },
+    {
+      "path": "schema/div-input-validator-regex.json",
+      "git_blob_sha": "9e47a1e54c577f1980abac875b8254650b9d499a",
+      "size": 518,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-input-validator-regex.json",
+      "local_sha256": "aa8578b70ce05044ad1c7889b0c3c300681fd4fb7c771ddbd997eb0d9cbefc16"
+    },
+    {
+      "path": "schema/div-input-validator.json",
+      "git_blob_sha": "a7a2797ec514681fd2611d78d403b3d733e3ec22",
+      "size": 292,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-input-validator.json",
+      "local_sha256": "a13a69d5bc2cf30161387ff8f1e74849512748cf740ef0b74627238899c4c248"
+    },
+    {
+      "path": "schema/div-input.json",
+      "git_blob_sha": "13ebfd42604b2ca811191dec29a5a605001fc129",
+      "size": 5011,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-input.json",
+      "local_sha256": "c63bf22c6cd68c6c9d3f7bd6887ac34048264fcd0ac49acf02e40237a04eeca3"
+    },
+    {
+      "path": "schema/div-layout-provider.json",
+      "git_blob_sha": "f48f3f87d3b9db1e69350d760172c344a447ecf7",
+      "size": 365,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-layout-provider.json",
+      "local_sha256": "cbc156248580533dd760cc294b562356d2fcf2eb8a32dc431889b808ac86f4de"
+    },
+    {
+      "path": "schema/div-line-style.json",
+      "git_blob_sha": "80e5a499e9a7ae4babfc82a4cb268197cf6f478d",
+      "size": 120,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-line-style.json",
+      "local_sha256": "617c251d761856ca623cae094f85e162ea2b62a32a72dd26b521543f187b948b"
+    },
+    {
+      "path": "schema/div-linear-gradient.json",
+      "git_blob_sha": "694b00075d7b8ed91bea966e46394e621932e69d",
+      "size": 1437,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-linear-gradient.json",
+      "local_sha256": "8b5790d62241696ed357190431d9eda0780cce8017598d0dbd6dbd562b36f662"
+    },
+    {
+      "path": "schema/div-match-parent-size.json",
+      "git_blob_sha": "52d9f2cc6fbce778601b2472d0731fcbd9d82310",
+      "size": 618,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-match-parent-size.json",
+      "local_sha256": "423c2dc9dcfbcf54e7782d964c04112f39fee3263b2951880e6648408572ea08"
+    },
+    {
+      "path": "schema/div-neighbour-page-size.json",
+      "git_blob_sha": "fb43c0625892e34b26ded5ae4b9286ca9a922a50",
+      "size": 416,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-neighbour-page-size.json",
+      "local_sha256": "a9560e61693d7f4b3ea0348a205aec51e93bc3054b742b19593ca8bf6b6370a0"
+    },
+    {
+      "path": "schema/div-nine-patch-background.json",
+      "git_blob_sha": "42306eba0a83785585a52f3c1618274243f9ae3d",
+      "size": 550,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-nine-patch-background.json",
+      "local_sha256": "94edbbdc513d2015201d942435d8090374d863e3af8242e94f7ac27e367e2f58"
+    },
+    {
+      "path": "schema/div-number-animator.json",
+      "git_blob_sha": "7f7c29fee3fc7d7d35536d5cf4eb3b3a7046d50a",
+      "size": 626,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-number-animator.json",
+      "local_sha256": "68bc0b23cba80f8097e3554f7a1c17966fe354dd00f02750881678a1b784b5ae"
+    },
+    {
+      "path": "schema/div-page-content-size.json",
+      "git_blob_sha": "f0472232b7e773d3d574b3ccd1efd768baa2a6ff",
+      "size": 231,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-page-content-size.json",
+      "local_sha256": "82a0d475d0bfb64c395be24f236bbc4d38d1e83fae6673cc2dba008e6ddeae22"
+    },
+    {
+      "path": "schema/div-page-size.json",
+      "git_blob_sha": "1a5f9ffb6081454b6df5817cb83451abdbda126a",
+      "size": 376,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-page-size.json",
+      "local_sha256": "4cccaaa3c71995b0368184dab8a845c10effcdc9227a9780361772d048b8a929"
+    },
+    {
+      "path": "schema/div-page-transformation-overlap.json",
+      "git_blob_sha": "cb939cc3ba3b1c76bf2be26039eef5707ac01002",
+      "size": 1481,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-page-transformation-overlap.json",
+      "local_sha256": "984d64e9bbb544c21302e498191c5b4e3e5f5fd54bd7fd3c7ef1262e0d3cd29c"
+    },
+    {
+      "path": "schema/div-page-transformation-slide.json",
+      "git_blob_sha": "2cc584be795851c827b8125ebc0ce676eb3eaefe",
+      "size": 1258,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-page-transformation-slide.json",
+      "local_sha256": "256dfadb003ab1e836d676f2ec6fd9e29bad027fb55dd5e58a39a78ee44a563b"
+    },
+    {
+      "path": "schema/div-page-transformation.json",
+      "git_blob_sha": "f53ab14a0aed5e0d223225d5e27bed8a9e90fb04",
+      "size": 312,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-page-transformation.json",
+      "local_sha256": "5824aa7b2d8422e93ee46cd8c14d647c814143ceb83bd393e45428c767165b49"
+    },
+    {
+      "path": "schema/div-pager-layout-mode.json",
+      "git_blob_sha": "59153f2fb936b6263a196be6c1f6a74080ae92a7",
+      "size": 410,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-pager-layout-mode.json",
+      "local_sha256": "f5d3b71f597dbefdcf4799906296b7ec300950f9e8401aa24a6ec071488470b9"
+    },
+    {
+      "path": "schema/div-pager.json",
+      "git_blob_sha": "95a953817ab491072d24ee74553a4817e7814272",
+      "size": 3393,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-pager.json",
+      "local_sha256": "bdd3d2278444a44f2cedd332abd91931ddbe9346d775ea366c153b50d0715438"
+    },
+    {
+      "path": "schema/div-patch.json",
+      "git_blob_sha": "61695ca032b3d1cd7302edd5dde8da6f0794a28e",
+      "size": 1522,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-patch.json",
+      "local_sha256": "5db1175ca994a6ad4f590e76c57814354e04494f57be97766f3a2e7d9cb55943"
+    },
+    {
+      "path": "schema/div-percentage-size.json",
+      "git_blob_sha": "117deec07ccb9b8c30543aa8810f34015ac54712",
+      "size": 377,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-percentage-size.json",
+      "local_sha256": "7dfe663273db982f9bd539ba0eefd97ba3d6cdac2133f521c954f1bd828ea8c8"
+    },
+    {
+      "path": "schema/div-percentage-translation.json",
+      "git_blob_sha": "2d294401f8a5b9483fe19b0f1a50c353a8bebacc",
+      "size": 419,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-percentage-translation.json",
+      "local_sha256": "ea13ce71ed68dcc2d43caa9fe6e18697bae1b36a1af6af98c42934e7e3829a67"
+    },
+    {
+      "path": "schema/div-phone-input-mask.json",
+      "git_blob_sha": "bb7e0c85b5dd945ece834c27afc33189dc230f29",
+      "size": 318,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-phone-input-mask.json",
+      "local_sha256": "6571282ec085596e4e106b01e99e38d8f768a71aef679600f02852437288afbf"
+    },
+    {
+      "path": "schema/div-pivot-fixed.json",
+      "git_blob_sha": "f69c493f74cd7ad96651c95e4633c82a118b2fc5",
+      "size": 505,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-pivot-fixed.json",
+      "local_sha256": "044f42f77d730e2252f3a6a5b529c7c9103f7f8fe3e3cd43d9a02383bf380035"
+    },
+    {
+      "path": "schema/div-pivot-percentage.json",
+      "git_blob_sha": "63daaf25e80bd6c6443bf3bc2f885b407cf25ebb",
+      "size": 369,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-pivot-percentage.json",
+      "local_sha256": "5f2505c62de2269c0637d9948d07936544422a15f5a635d324b159310e60c26a"
+    },
+    {
+      "path": "schema/div-pivot.json",
+      "git_blob_sha": "15da521800500054dd84f31ce41ef913ca52bc12",
+      "size": 250,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-pivot.json",
+      "local_sha256": "c3a6b7bb490df72969f7fbf82c0d224fea1985c0940a17aa920a23445def5b15"
+    },
+    {
+      "path": "schema/div-point.json",
+      "git_blob_sha": "63b8b06e70bb00d109981dde082d21fd1762c36e",
+      "size": 351,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-point.json",
+      "local_sha256": "f1d64392e4557c337ab6722ebd89546c1f3816b03096ce4160bfc23309e6dbe0"
+    },
+    {
+      "path": "schema/div-radial-gradient-center.json",
+      "git_blob_sha": "fd892d9e982bb1ea5ac969188e865b34c1b1d767",
+      "size": 314,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-radial-gradient-center.json",
+      "local_sha256": "9baddaad55c63358ff268c1d7cfe7f2b4f64273d9d7e93bf47a06524a28aadf1"
+    },
+    {
+      "path": "schema/div-radial-gradient-fixed-center.json",
+      "git_blob_sha": "7d9ee09416cf092a8bbec6f0a24ecb3619e614ca",
+      "size": 526,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-radial-gradient-fixed-center.json",
+      "local_sha256": "5db275ab4207eab4176e9c43cb50dfe3c2ad199e2ea7fa1f9b5a358c552f1a21"
+    },
+    {
+      "path": "schema/div-radial-gradient-radius.json",
+      "git_blob_sha": "6d602ed2a8891c8fedf1a165caad6b3805cf30a1",
+      "size": 278,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-radial-gradient-radius.json",
+      "local_sha256": "e09ce4b1d578ad798a4947cefd442b6a649ea8d9dcabead691f30c7875f2a1cc"
+    },
+    {
+      "path": "schema/div-radial-gradient-relative-center.json",
+      "git_blob_sha": "27727db2dedfa95055d4cb7ceefafeb7dcc2bf9f",
+      "size": 385,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-radial-gradient-relative-center.json",
+      "local_sha256": "72e739a43f2c735f0e45d2ae0167cdb9ca9931315fb6f80de6ae933f44dc54be"
+    },
+    {
+      "path": "schema/div-radial-gradient-relative-radius.json",
+      "git_blob_sha": "003dad30338161edea57f156bc87ddf83780f28c",
+      "size": 511,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-radial-gradient-relative-radius.json",
+      "local_sha256": "45644db5cee09f29ac407bf61bf11dc0e7c2966a359024da0a11a1f18de08f1f"
+    },
+    {
+      "path": "schema/div-radial-gradient.json",
+      "git_blob_sha": "5c6f8162af2bf6d5543ef917a5719985be332da1",
+      "size": 1902,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-radial-gradient.json",
+      "local_sha256": "27d5bdde1162f089b469260b5263fede21ffce87e0c59a115702ad7c2892ea4d"
+    },
+    {
+      "path": "schema/div-rotation-transformation.json",
+      "git_blob_sha": "4b108623ba57bd6c78296d10387fc2dd743ba622",
+      "size": 815,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-rotation-transformation.json",
+      "local_sha256": "83b94dfe5b987655c334dbcaecb586f8ac4b58d8a277f2b0dfa614c2282a217a"
+    },
+    {
+      "path": "schema/div-rounded-rectangle-shape.json",
+      "git_blob_sha": "0ac8c5adb7675d0a8a0e66bda1056fc59c411fff",
+      "size": 1041,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-rounded-rectangle-shape.json",
+      "local_sha256": "d7b3b44269c4ea882e97f5c28431230ddf05baf5900868dc33715b002e0279ae"
+    },
+    {
+      "path": "schema/div-scale-transition.json",
+      "git_blob_sha": "f394f208e83b8bc9bb59026dc9e7e2629db04eac",
+      "size": 981,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-scale-transition.json",
+      "local_sha256": "f01443e816b5e6a97e323eb56b89d3d65dfa732bfc5996ded40239d45b05b26b"
+    },
+    {
+      "path": "schema/div-select.json",
+      "git_blob_sha": "7a42278d13293dcd61b3f7cb7157da17e77f5821",
+      "size": 1703,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-select.json",
+      "local_sha256": "d9468ba2a9efed4fbd6c5d1ae7f90386f14cd89cc19e04cb2eddb8fb4bed9345"
+    },
+    {
+      "path": "schema/div-separator.json",
+      "git_blob_sha": "bea3ff6f46dced4431b3e706339d52309ac2b3eb",
+      "size": 1090,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-separator.json",
+      "local_sha256": "03a405cdf2fa8d2538ec7d46ee72b6701185a7b6923189ef7202ebc4dabcfc03"
+    },
+    {
+      "path": "schema/div-shadow.json",
+      "git_blob_sha": "04e84c1af5ee4f76440da926d0b2122c9cd595da",
+      "size": 748,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-shadow.json",
+      "local_sha256": "bb11d60cc7d7f1547412797dac5840bf8a047c6b1925deb4831a3227bd325901"
+    },
+    {
+      "path": "schema/div-shape-base.json",
+      "git_blob_sha": "6e267f1e0194536a9e44dc114b23c0590d21120a",
+      "size": 290,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-shape-base.json",
+      "local_sha256": "dec9cf2c3abc1dfe3ff2580efa86581b64fcbb8cafdf3fd5496c4bfa98f80172"
+    },
+    {
+      "path": "schema/div-shape-drawable.json",
+      "git_blob_sha": "b0d8bbe8c32340ce704fcdbf2fff1ac731ea523e",
+      "size": 668,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-shape-drawable.json",
+      "local_sha256": "b2c6d80313e0dfd0c9270e829eb0353b0d19501f43c2c1319b14fe4d75a1544e"
+    },
+    {
+      "path": "schema/div-shape.json",
+      "git_blob_sha": "ba5dcfb0468ea525abd406096cbb9439e75e947d",
+      "size": 266,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-shape.json",
+      "local_sha256": "6cf72c284454f4a2e6f268a630e22cbc608222c5c266aa20055bec19f39d603a"
+    },
+    {
+      "path": "schema/div-sight-action.json",
+      "git_blob_sha": "0238ad03ffed0779fa0d9fad26e091794df6a53e",
+      "size": 432,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-sight-action.json",
+      "local_sha256": "21253b2222ac9357a5bd1d9bbd9668a4e35df91221561761004513518a65329e"
+    },
+    {
+      "path": "schema/div-size-unit-value.json",
+      "git_blob_sha": "1c06571d2faa4fb7077fb08fe0babb856373651c",
+      "size": 358,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-size-unit-value.json",
+      "local_sha256": "9b1b18ff56cf289e98bd7efac92faf8daa3e5c9079f6e4c4f85a300f6b6954ec"
+    },
+    {
+      "path": "schema/div-size-unit.json",
+      "git_blob_sha": "e0208c2909c3f54c9e9ad3a5040f2061aff91987",
+      "size": 314,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-size-unit.json",
+      "local_sha256": "34a02ef53b79073bdd47fe4eaea6a5a28b3c7bae50f3948f9b75f4d6521a2198"
+    },
+    {
+      "path": "schema/div-size.json",
+      "git_blob_sha": "083fe41385a8196460c4a4151fc6159d264138f4",
+      "size": 372,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-size.json",
+      "local_sha256": "0eb9a65d9be4ebc5f715834e96e66c0a372f513d8c12f8d4529735c524233d26"
+    },
+    {
+      "path": "schema/div-slide-transition.json",
+      "git_blob_sha": "f35be68aa571dffdb9da6123d6fce632d9c20673",
+      "size": 749,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-slide-transition.json",
+      "local_sha256": "938a18900cc8939df5c91a345a46c390026219efd72623da9b975fce96473414"
+    },
+    {
+      "path": "schema/div-slider.json",
+      "git_blob_sha": "0b39444410eeea75f1f59ddee9ac00ef081727ee",
+      "size": 4790,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-slider.json",
+      "local_sha256": "58115a2ac22853f88ceadfac6f682d56b059c7d2c97215d13705c531b5db3862"
+    },
+    {
+      "path": "schema/div-solid-background.json",
+      "git_blob_sha": "9d7240d163ea5523fb666725deae5e18339b5101",
+      "size": 464,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-solid-background.json",
+      "local_sha256": "7a0449bbc6b9219e962d3e70fe6c8c275613071ec2d047490f39c7ccda454fbb"
+    },
+    {
+      "path": "schema/div-state.json",
+      "git_blob_sha": "a96a05459db4250e1363a1664671f30e300ae0c7",
+      "size": 3021,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-state.json",
+      "local_sha256": "24e5928c21a60bb9f55daba64d475b92572cd6f7a1903890667f206b59e824a5"
+    },
+    {
+      "path": "schema/div-static-text-gradient.json",
+      "git_blob_sha": "fd60af0adbf63dc1bbacdf03f5155e49b9c74e78",
+      "size": 256,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-static-text-gradient.json",
+      "local_sha256": "99a528e31092d7f5188c90c7aa3a1fb94cf44be77cc35752db18470ddd1ae08e"
+    },
+    {
+      "path": "schema/div-stretch-indicator-item-placement.json",
+      "git_blob_sha": "afb1054b229741aaacfc3f46af5f1436c8053a36",
+      "size": 616,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-stretch-indicator-item-placement.json",
+      "local_sha256": "b5016b95a8040e366f978ebc1bafa560d94b178a60ef14360f0ba69c6a0c8bcc"
+    },
+    {
+      "path": "schema/div-stroke-style-dashed.json",
+      "git_blob_sha": "24215f17120fafb2ba23ef7ea1d07088b273812a",
+      "size": 227,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-stroke-style-dashed.json",
+      "local_sha256": "908cec21b25f4458a93fb3c7480deb9c417cdac52034bd73fae953f2f7272d16"
+    },
+    {
+      "path": "schema/div-stroke-style-solid.json",
+      "git_blob_sha": "05d2a64c5d420926f8168c28eb76d2ba826efae7",
+      "size": 225,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-stroke-style-solid.json",
+      "local_sha256": "558c0217f55dc8f5b0479e402fa48264d920f618205761c23299869754a76c26"
+    },
+    {
+      "path": "schema/div-stroke-style.json",
+      "git_blob_sha": "e87dff95e9ab5bbd66a7a4f6b8cf63e9f9f60637",
+      "size": 192,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-stroke-style.json",
+      "local_sha256": "eda61e98a38b3ba6f43d62d73aae4522685f10b40f3ad22063e609404457daf9"
+    },
+    {
+      "path": "schema/div-stroke.json",
+      "git_blob_sha": "a2c9384fddcb47964091257e8c9c8b097c29df61",
+      "size": 661,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-stroke.json",
+      "local_sha256": "d84a27b73ba786be5c6a1012abbcf468e301fc021c16e03bb3f18800efe1c5f1"
+    },
+    {
+      "path": "schema/div-switch.json",
+      "git_blob_sha": "0054634c328844ed2a24ab00dbdee9558c24fea9",
+      "size": 801,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-switch.json",
+      "local_sha256": "13d137ced41652f42d97f1f62f69615b0f5bdd7562284cb6be3ad0e1f934111d"
+    },
+    {
+      "path": "schema/div-tabs.json",
+      "git_blob_sha": "d36a87b84579d100bf5d124b24d649864e4ab8f0",
+      "size": 9337,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-tabs.json",
+      "local_sha256": "d15d5efae311ea607b98534d48d15b1d0644990f076ea672da60a5f917f1e776"
+    },
+    {
+      "path": "schema/div-text-alignment-vertical.json",
+      "git_blob_sha": "5259d588136f25997e81d3034ce48d96a623285f",
+      "size": 94,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-text-alignment-vertical.json",
+      "local_sha256": "69ad68a54b5b62588c24a5016594c8c364c1f9d5d8d4a24085476139c36fbaf1"
+    },
+    {
+      "path": "schema/div-text-gradient.json",
+      "git_blob_sha": "ebfefe6bbcd4352aafd47233a845913514399f45",
+      "size": 388,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-text-gradient.json",
+      "local_sha256": "a3dbfdea899782c9c75c7b906d50dc5e5dcfcc7976e8df6af3742915141f0bec"
+    },
+    {
+      "path": "schema/div-text-range-background.json",
+      "git_blob_sha": "f1cbdd586c565ac617ef361cd50563f90efa6a06",
+      "size": 260,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-text-range-background.json",
+      "local_sha256": "296aa766bc243f8979e9c96d4609f5d8abf70bb597273f02508f7caff48fee60"
+    },
+    {
+      "path": "schema/div-text-range-border.json",
+      "git_blob_sha": "1db5ceae0f6d95eb67695059cea544ebe0b47e24",
+      "size": 373,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-text-range-border.json",
+      "local_sha256": "857286d93327d12b2ee18df6f71383eb01243f1c26e6715737bd351e876e9541"
+    },
+    {
+      "path": "schema/div-text-range-mask-base.json",
+      "git_blob_sha": "62f035228a443167db86fe07d75b0587f9de2958",
+      "size": 202,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-text-range-mask-base.json",
+      "local_sha256": "f30eaa690ee55892af052af3d0ca78aab0a6d9b7a68024c72d19927e91e06a58"
+    },
+    {
+      "path": "schema/div-text-range-mask-particles.json",
+      "git_blob_sha": "12973cff737b329c1e19e5267e2135705dfd1932",
+      "size": 1169,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-text-range-mask-particles.json",
+      "local_sha256": "f6d6155f12a4533eabb21b85711e08c2728e11ee9a55a4cea68d81e3e57e97e5"
+    },
+    {
+      "path": "schema/div-text-range-mask-solid.json",
+      "git_blob_sha": "462094b16d88c6b937f1a1b8a7ced39c8b54fbb2",
+      "size": 505,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-text-range-mask-solid.json",
+      "local_sha256": "eef233b8dbe9dfbaff805a20c339a096031667b652d743ac4cdbd9cfdfbde9a3"
+    },
+    {
+      "path": "schema/div-text-range-mask.json",
+      "git_blob_sha": "ad32828597652f14fe71257cc27edadadfe44eb7",
+      "size": 144,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-text-range-mask.json",
+      "local_sha256": "a5f7323a52d4e835650cce12cfee797fa5dc1bf7b16c6f3741af3b06a49a8d45"
+    },
+    {
+      "path": "schema/div-text.json",
+      "git_blob_sha": "e6fa65332209e5caba0ac89305eb221f0b14ff9e",
+      "size": 15615,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-text.json",
+      "local_sha256": "bcffc48fb71fdd1ecb65b622850aa66240a92dc1c2fbb4703577da2ad8214561"
+    },
+    {
+      "path": "schema/div-timer.json",
+      "git_blob_sha": "074fa81c4965662dfa722035ba09311dea9a37ef",
+      "size": 1086,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-timer.json",
+      "local_sha256": "67f09240da158f056acef3f88301183423bd31d4e85f04d0276bfb934a54f0b4"
+    },
+    {
+      "path": "schema/div-tooltip-mode-modal.json",
+      "git_blob_sha": "37a9aa11c2c975fb5f80eb1e736c610c43da603d",
+      "size": 225,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-tooltip-mode-modal.json",
+      "local_sha256": "51b7a77af46e3d472a587d0b5a31bfb9efa81dd13e3e1e81c2660121dcaa51dd"
+    },
+    {
+      "path": "schema/div-tooltip-mode-non-modal.json",
+      "git_blob_sha": "c968378fbcfe3ebfe76757bf3b82c8b5cb64a9fd",
+      "size": 233,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-tooltip-mode-non-modal.json",
+      "local_sha256": "6bd5e1d88dca44c7c1e528f33ffd48d327e6474c82d0f55ccd01bbe28ae1279e"
+    },
+    {
+      "path": "schema/div-tooltip-mode.json",
+      "git_blob_sha": "0c4d426a6e8fbe8609ff37cbaec7a8fb6f361145",
+      "size": 195,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-tooltip-mode.json",
+      "local_sha256": "bb799efd3c8483299de9b58ff1ad881daf4eacec3e3ae34d88fedfc720a7a303"
+    },
+    {
+      "path": "schema/div-tooltip.json",
+      "git_blob_sha": "9d2f69d7273ae8622ad820c32c2671848bf08b09",
+      "size": 2256,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-tooltip.json",
+      "local_sha256": "84e68bd6ce06b39841ab59d58e9c983c50ac4c6a7952f89bf7fa9212f597b068"
+    },
+    {
+      "path": "schema/div-transform.json",
+      "git_blob_sha": "81a670c9549e24d5e9c576e72547c27999bc44d2",
+      "size": 600,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-transform.json",
+      "local_sha256": "c1e4f98f8c5cff78eb79298a11b9c1a5b56b588010207a0a470ab1a7a31b5bbc"
+    },
+    {
+      "path": "schema/div-transformation.json",
+      "git_blob_sha": "74c5a7077ad14a3a303c6a130e78ab2c8c9b8231",
+      "size": 294,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-transformation.json",
+      "local_sha256": "c0044bb5d7f0c8da6aaad15f15615a1040a00dce60fa7da9864678694912395a"
+    },
+    {
+      "path": "schema/div-transition-base.json",
+      "git_blob_sha": "a163b0cab75bee2a72017150046dd49aec2fd8da",
+      "size": 717,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-transition-base.json",
+      "local_sha256": "f6f9b2d625557253842d3303141440c70906f9d1a56c821b789c9cb08420279f"
+    },
+    {
+      "path": "schema/div-transition-selector.json",
+      "git_blob_sha": "7e3fd64b254b86a09a3018a9876395d614518879",
+      "size": 194,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-transition-selector.json",
+      "local_sha256": "503de30db9a192506672508c97a66ea115098585039b258097ada1b8073248e5"
+    },
+    {
+      "path": "schema/div-transition-trigger.json",
+      "git_blob_sha": "e01abb9d53a8642eb0e734bba05067745bcc0f79",
+      "size": 166,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-transition-trigger.json",
+      "local_sha256": "0adef8c98ad590307a338520fdff71bd5a59e66dcfe3cc53a424f59d7abf4069"
+    },
+    {
+      "path": "schema/div-translation-transformation.json",
+      "git_blob_sha": "85e9d73f1fe3fa338586f71a85705e6289dde24f",
+      "size": 535,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-translation-transformation.json",
+      "local_sha256": "4e844fa9a0fe70408853d20d8807d871100d63f11c87d0b5326d351963f04787"
+    },
+    {
+      "path": "schema/div-translation.json",
+      "git_blob_sha": "3eb2c61717607496fa82ca1d490b030a9dfd7806",
+      "size": 274,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-translation.json",
+      "local_sha256": "0546fe20ac77d3cfec7bc5fb2ccddaa0c73dbb1008ad25d83dc6f14ad5721bb0"
+    },
+    {
+      "path": "schema/div-trigger.json",
+      "git_blob_sha": "e444e904cb7bc722b2f1d041538b176f6c2e7233",
+      "size": 724,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-trigger.json",
+      "local_sha256": "dcbb96c806933648442feb479c6129f4ced9da34ac18c2e2593ade0cbfd5786f"
+    },
+    {
+      "path": "schema/div-typed-value.json",
+      "git_blob_sha": "78df2a25d175a7e9b45b3950aa48ccf4d1c51aaa",
+      "size": 3048,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-typed-value.json",
+      "local_sha256": "5539db1fc7c8e5dfbd32206936d5c9bd3984099cfbd3dc8669fee5decfe8c4f0"
+    },
+    {
+      "path": "schema/div-variable-name.json",
+      "git_blob_sha": "f38b3cae9421606288cf993cc6a001fb69929e4d",
+      "size": 56,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-variable-name.json",
+      "local_sha256": "b15c73d2c0ac7226767e4e1960ea3ed2039772bcc4a6d2ec9418634fb704a2f3"
+    },
+    {
+      "path": "schema/div-variable.json",
+      "git_blob_sha": "d4a5fbcf2e8b6842512e4e69c7866f8caeb710cc",
+      "size": 6699,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-variable.json",
+      "local_sha256": "d16d15b6a67b9a6e4f8ba1c564826c266c6cd601d68c713f4f4d87df18f51988"
+    },
+    {
+      "path": "schema/div-video-scale.json",
+      "git_blob_sha": "0d62f80c55db68a0acb5573a2851456736dbfebe",
+      "size": 78,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-video-scale.json",
+      "local_sha256": "a3ab6f09bc3705d5ed62ba2eea47ca5b0458db6dd080c58c22f2ddf508a206e2"
+    },
+    {
+      "path": "schema/div-video-source.json",
+      "git_blob_sha": "55c01448cd173d24c20c4f74ce635fca3850c7fd",
+      "size": 1371,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-video-source.json",
+      "local_sha256": "ed7c618a2f0163ca4f83cf9fbccaa5cfca6f283b4a19c075e59e344145585c27"
+    },
+    {
+      "path": "schema/div-video.json",
+      "git_blob_sha": "d6ce6d462e2643236508d4ef8606bae20ee8eafa",
+      "size": 3301,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-video.json",
+      "local_sha256": "c4ab18f47c33616c00de814b2fe3215b308998908c0bbdfedea1527195768b15"
+    },
+    {
+      "path": "schema/div-visibility-action.json",
+      "git_blob_sha": "9ee2e02bb683971654641cfd7c1bcc2a42d247a8",
+      "size": 651,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-visibility-action.json",
+      "local_sha256": "27d7c12c7078d26e1c79e61de2e740976f41decce1d5ff5c7c5eceaf7ae21212"
+    },
+    {
+      "path": "schema/div-visibility.json",
+      "git_blob_sha": "de12ef4267c737836d38829eeaafcfd25044d5ae",
+      "size": 138,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-visibility.json",
+      "local_sha256": "06478e8482ba131312abe4c2dd2afe1782dec6de4729eb1871900998a3623a91"
+    },
+    {
+      "path": "schema/div-wrap-content-size.json",
+      "git_blob_sha": "e8383222a047521e35740ecf0111ae10e364f512",
+      "size": 624,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div-wrap-content-size.json",
+      "local_sha256": "94b35440cc2ce736c0c84ac1b961f7209e655bc61fb42d9cf91c12aa42b01c23"
+    },
+    {
+      "path": "schema/div.json",
+      "git_blob_sha": "ad774a29da09f6ef14b12b78a20b541734f5b7ec",
+      "size": 1913,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/div.json",
+      "local_sha256": "7537eaf2a57f090aa0694d2ca22707200bcef6c275e83d8b4ab4184391e3df36"
+    },
+    {
+      "path": "schema/translations.json",
+      "git_blob_sha": "bcd43e11218debca31491f906e1008b9e4cb3a7e",
+      "size": 224191,
+      "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/schema/translations.json",
+      "local_sha256": "e468baad3dc8b33bfa462f49604a4b6c4827ce25d05a8b05f26ea3813f5f6aa0"
+    }
+  ],
+  "complete_download": true,
+  "note": "local_sha256 вычислен для сохранённого UTF-8 текста; git_blob_sha относится к оригинальным байтам GitHub."
+}

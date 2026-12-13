@@ -1,0 +1,76 @@
+[
+  {
+    "expression": "@{1 + 2 * 3}",
+    "synthetic": true
+  },
+  {
+    "expression": "@{1 + 2.5}",
+    "synthetic": true
+  },
+  {
+    "expression": "@{5 / 2}",
+    "synthetic": true
+  },
+  {
+    "expression": "@{'a' + 'b'}",
+    "synthetic": true
+  },
+  {
+    "expression": "@{1 < 2.0}",
+    "synthetic": true
+  },
+  {
+    "expression": "@{1 == 1.0}",
+    "synthetic": true
+  },
+  {
+    "expression": "@{!false}",
+    "synthetic": true
+  },
+  {
+    "expression": "@{-2}",
+    "synthetic": true
+  },
+  {
+    "expression": "@{'a' - 'b'}",
+    "synthetic": true
+  },
+  {
+    "expression": "@{true + false}",
+    "synthetic": true
+  },
+  {
+    "expression": "@{1 == '1'}",
+    "synthetic": true
+  },
+  {
+    "expression": "@{!1}",
+    "synthetic": true
+  },
+  {
+    "expression": "@{'a' < 'b'}",
+    "synthetic": true
+  },
+  {
+    "expression": "@{false && (1 + true)}",
+    "synthetic": true
+  },
+  {
+    "expression": "@{true || missing}",
+    "synthetic": true
+  },
+  {
+    "expression": "@{true && 1}",
+    "synthetic": true
+  },
+  {
+    "expression": "@{x * 2}",
+    "variables": {
+      "x": {
+        "type": "number",
+        "value": 0.5
+      }
+    },
+    "synthetic": true
+  }
+]

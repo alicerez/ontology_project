@@ -1,0 +1,53 @@
+{
+  "revision": "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7",
+  "document_kind": "envelope",
+  "requested_levels": [
+    "structure",
+    "semantics"
+  ],
+  "executed_levels": [
+    "template_expansion"
+  ],
+  "variable_analysis": null,
+  "input_sha256": "2270712f48b2c9cbf8af197180e7f0326196bd05608b592a27caaa063ded2485",
+  "status": "incomplete",
+  "complete": false,
+  "diagnostic_document": "original",
+  "errors": [],
+  "skipped": [
+    {
+      "code": "UNKNOWN_TEMPLATE_TYPE",
+      "instance_pointer": "/card/states/0/div/type",
+      "schema_file": "",
+      "schema_pointer": "",
+      "message": "Неизвестный конечный тип: external_template"
+    },
+    {
+      "code": "VALIDATION_REQUIRES_EXPANSION",
+      "instance_pointer": "",
+      "schema_file": "",
+      "schema_pointer": "",
+      "message": "Проверка структуры и привязок отложена до полного раскрытия"
+    }
+  ],
+  "template_expansion": {
+    "profile": "web-static-component-templates-v1",
+    "revision": "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7",
+    "status": "incomplete",
+    "complete": false,
+    "errors": [],
+    "skipped": [
+      {
+        "code": "UNKNOWN_TEMPLATE_TYPE",
+        "instance_pointer": "/card/states/0/div/type",
+        "schema_file": "",
+        "schema_pointer": "",
+        "message": "Неизвестный конечный тип: external_template"
+      }
+    ],
+    "steps": [],
+    "expanded_document": null,
+    "provenance": {},
+    "input_sha256": "2270712f48b2c9cbf8af197180e7f0326196bd05608b592a27caaa063ded2485"
+  }
+}

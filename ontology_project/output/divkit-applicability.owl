@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:applicability="https://example.org/divkit-applicability#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+>
+  <rdf:Description rdf:about="https://example.org/divkit-capability#single-selection">
+    <rdf:type rdf:resource="https://example.org/divkit-applicability#NativeCapability"/>
+    <rdfs:label>single-selection</rdfs:label>
+    <applicability:evidenceSource rdf:resource="https://example.org/divkit-schema/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/translations.json#%2Fdiv_select"/>
+    <applicability:profile>native-component-requirements-v1</applicability:profile>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-capability#multiple-selection">
+    <rdf:type rdf:resource="https://example.org/divkit-applicability#NativeCapability"/>
+    <rdfs:label>multiple-selection</rdfs:label>
+    <applicability:evidenceSource rdf:resource="https://example.org/divkit-schema/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/translations.json#%2Fdiv_select"/>
+    <applicability:profile>native-component-requirements-v1</applicability:profile>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-schema/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/div-select.json#">
+    <applicability:supportsNativeCapability rdf:resource="https://example.org/divkit-capability#single-selection"/>
+    <applicability:excludesNativeCapability rdf:resource="https://example.org/divkit-capability#multiple-selection"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-capability#text-input">
+    <rdf:type rdf:resource="https://example.org/divkit-applicability#NativeCapability"/>
+    <rdfs:label>text-input</rdfs:label>
+    <applicability:evidenceSource rdf:resource="https://example.org/divkit-schema/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/translations.json#%2Fdiv_input"/>
+    <applicability:profile>native-component-requirements-v1</applicability:profile>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/divkit-schema/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/div-input.json#">
+    <applicability:supportsNativeCapability rdf:resource="https://example.org/divkit-capability#text-input"/>
+  </rdf:Description>
+</rdf:RDF>

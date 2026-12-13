@@ -1,0 +1,38 @@
+{
+  "version": "0.9.0",
+  "source_revision": "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7",
+  "release_id": "local-divkit-3d33b8cf27e5-08df528d8129",
+  "rules_digest": "08df528d81293aaa0382ee1a4898b05cf75f7cfd9edafea361c57eb1ec20ba41",
+  "runtime": {
+    "python": "3.12.14",
+    "rdflib": "7.6.0",
+    "canonicalization": "python-json-sorted-utf8-v1"
+  },
+  "test_suites": {
+    "ontology": {
+      "passed": 178,
+      "failed": 0,
+      "log": "ontology-tests.txt"
+    },
+    "verification_service": {
+      "passed": 31,
+      "failed": 0,
+      "log": "service-tests.txt"
+    }
+  },
+  "total_tests_passed": 209,
+  "http_demo_cases_passed": 3,
+  "http_demo": "http-verification.json",
+  "reports_equal_after_full_process_restart": true,
+  "github_ci_executed": false,
+  "implemented_operations": [
+    "POST /verification/v1/validations",
+    "GET /verification/v1/reports/{report_id}"
+  ],
+  "not_implemented": [
+    "knowledge_service",
+    "search_service",
+    "applicability_checks",
+    "full_declarative_semantics"
+  ]
+}

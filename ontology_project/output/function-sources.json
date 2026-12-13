@@ -1,0 +1,92 @@
+[
+  {
+    "path": "components/Root.svelte",
+    "revision": "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7",
+    "sha256": "4c3358a9b69febbb5ceab2406b7984c5cf505a14a2f72282824b7ed7292e9335",
+    "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/client/web/divkit/src/components/Root.svelte"
+  },
+  {
+    "path": "expressions/eval.ts",
+    "revision": "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7",
+    "sha256": "a5774152707a53bb5f4eb5175102df09f811eb4f8b9dad242f19081fda290fed",
+    "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/client/web/divkit/src/expressions/eval.ts"
+  },
+  {
+    "path": "expressions/funcs/array.ts",
+    "revision": "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7",
+    "sha256": "bf5126aa7cf9fc81ce3de4958045b1bf8a194aced329219191217d7804bf9f4f",
+    "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/client/web/divkit/src/expressions/funcs/array.ts"
+  },
+  {
+    "path": "expressions/funcs/colors.ts",
+    "revision": "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7",
+    "sha256": "76ba9e43fef5e20e28a6175bf8928e04105ddb0377e572f464d27f54b9c4813e",
+    "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/client/web/divkit/src/expressions/funcs/colors.ts"
+  },
+  {
+    "path": "expressions/funcs/customFuncs.ts",
+    "revision": "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7",
+    "sha256": "2d7d24dd798b22a88f77915f51b7b2c88bfd825205d90de543013b0d1638ba61",
+    "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/client/web/divkit/src/expressions/funcs/customFuncs.ts"
+  },
+  {
+    "path": "expressions/funcs/datetime.ts",
+    "revision": "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7",
+    "sha256": "0e0d38ca43c75ff3d8e35a485be848152df4eb4fcb1b8a62edcbf393c00a41fc",
+    "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/client/web/divkit/src/expressions/funcs/datetime.ts"
+  },
+  {
+    "path": "expressions/funcs/dict.ts",
+    "revision": "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7",
+    "sha256": "f81a58eff0a14adfe2ef703ca44fdc81d1fc790ecce50a5babec7ae59e9e1f8b",
+    "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/client/web/divkit/src/expressions/funcs/dict.ts"
+  },
+  {
+    "path": "expressions/funcs/funcs.ts",
+    "revision": "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7",
+    "sha256": "ce53ca695e32765f40859dd1d181269241f9e0af17d04e797434d51c2993a9c3",
+    "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/client/web/divkit/src/expressions/funcs/funcs.ts"
+  },
+  {
+    "path": "expressions/funcs/index.ts",
+    "revision": "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7",
+    "sha256": "bf37fee6aca70115490d1ec12f4969116ac96949081f06536b067d66c175e0d9",
+    "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/client/web/divkit/src/expressions/funcs/index.ts"
+  },
+  {
+    "path": "expressions/funcs/interval.ts",
+    "revision": "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7",
+    "sha256": "402c1fe6f11596f43bec9ba8457d4c4a5067c7663ee1644b1e3b19317c5bb8b0",
+    "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/client/web/divkit/src/expressions/funcs/interval.ts"
+  },
+  {
+    "path": "expressions/funcs/math.ts",
+    "revision": "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7",
+    "sha256": "779012bcaf45987a91476cb42e045b1cfd11e253c78ec3363b8dc301b88bbbbf",
+    "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/client/web/divkit/src/expressions/funcs/math.ts"
+  },
+  {
+    "path": "expressions/funcs/std.ts",
+    "revision": "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7",
+    "sha256": "9a5c343fdcadb0a76efe6774f36055d60e10a5ad6113ee265639ee41ff5a0e11",
+    "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/client/web/divkit/src/expressions/funcs/std.ts"
+  },
+  {
+    "path": "expressions/funcs/stored.ts",
+    "revision": "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7",
+    "sha256": "1df9bb850bc126d30a0603bc20c2c66f09269072fc63a66fd45d2ab5ad8cc09d",
+    "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/client/web/divkit/src/expressions/funcs/stored.ts"
+  },
+  {
+    "path": "expressions/funcs/strings.ts",
+    "revision": "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7",
+    "sha256": "c6437960e97e220869fc9b64009fca74fe989ff2551614492cd8fb862852253d",
+    "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/client/web/divkit/src/expressions/funcs/strings.ts"
+  },
+  {
+    "path": "expressions/funcs/trigonometry.ts",
+    "revision": "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7",
+    "sha256": "998fe36e7f698c4129be208285a494a1ec20daf45e454fdfc702c3a2985927f1",
+    "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/client/web/divkit/src/expressions/funcs/trigonometry.ts"
+  }
+]

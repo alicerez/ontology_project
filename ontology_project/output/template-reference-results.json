@@ -1,0 +1,224 @@
+[
+  {
+    "name": "simple",
+    "origin": "official_test",
+    "result": {
+      "json": {
+        "type": "text",
+        "text": "hello"
+      },
+      "values": {}
+    }
+  },
+  {
+    "name": "param",
+    "origin": "official_test",
+    "result": {
+      "json": {
+        "type": "text",
+        "text": "abc"
+      },
+      "values": {
+        "text": "abc"
+      }
+    }
+  },
+  {
+    "name": "not found",
+    "origin": "official_test",
+    "result": {
+      "json": {
+        "type": "text",
+        "text2": "abc"
+      },
+      "values": {
+        "text2": "abc"
+      }
+    }
+  },
+  {
+    "name": "templateContext",
+    "origin": "official_test",
+    "result": {
+      "json": {
+        "type": "text",
+        "text": "abc"
+      },
+      "values": {
+        "text": "abc"
+      }
+    }
+  },
+  {
+    "name": "override",
+    "origin": "official_test",
+    "result": {
+      "json": {
+        "type": "text",
+        "text": "def"
+      },
+      "values": {
+        "text": "def"
+      }
+    }
+  },
+  {
+    "name": "override 2",
+    "origin": "official_test",
+    "result": {
+      "json": {
+        "type": "text",
+        "text": "def"
+      },
+      "values": {
+        "text": "def"
+      }
+    }
+  },
+  {
+    "name": "inner object",
+    "origin": "official_test",
+    "result": {
+      "json": {
+        "type": "text",
+        "text": "text",
+        "smth": {
+          "val": "abc"
+        },
+        "val": "abc"
+      },
+      "values": {
+        "val": "abc"
+      }
+    }
+  },
+  {
+    "name": "inner object 2",
+    "origin": "official_test",
+    "result": {
+      "json": {
+        "type": "text",
+        "text": "text",
+        "smth": {
+          "val": "def"
+        }
+      },
+      "values": {
+        "val": "def"
+      }
+    }
+  },
+  {
+    "name": "inner object 3",
+    "origin": "official_test",
+    "result": {
+      "json": {
+        "type": "text",
+        "text": "text",
+        "smth": {
+          "val": "abc"
+        },
+        "val": "abc"
+      },
+      "values": {
+        "val": "abc"
+      }
+    }
+  },
+  {
+    "name": "body_cascade",
+    "origin": "synthetic",
+    "result": {
+      "json": {
+        "type": "container",
+        "items": [
+          {
+            "type": "text",
+            "text": "outer",
+            "caption": "inner"
+          }
+        ],
+        "caption": "outer"
+      }
+    }
+  },
+  {
+    "name": "instance_isolation",
+    "origin": "synthetic",
+    "result": {
+      "json": {
+        "type": "container",
+        "items": [
+          {
+            "type": "text",
+            "text": "inner",
+            "caption": "inner"
+          }
+        ],
+        "caption": "outer",
+        "children": [
+          {
+            "type": "label",
+            "caption": "inner"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "name": "inheritance",
+    "origin": "synthetic",
+    "result": {
+      "json": {
+        "type": "text",
+        "text": "actual",
+        "caption": "actual"
+      }
+    }
+  },
+  {
+    "name": "siblings",
+    "origin": "synthetic",
+    "result": {
+      "json": {
+        "type": "container",
+        "items": [
+          {
+            "type": "text",
+            "text": "one",
+            "caption": "one"
+          },
+          {
+            "type": "text",
+            "text": "two",
+            "caption": "two"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "name": "null_and_array",
+    "origin": "synthetic",
+    "result": {
+      "json": {
+        "type": "custom",
+        "custom_type": "demo",
+        "custom_props": {
+          "v": null,
+          "xs": [
+            true,
+            1,
+            "x"
+          ]
+        },
+        "v": null,
+        "xs": [
+          true,
+          1,
+          "x"
+        ]
+      }
+    }
+  }
+]

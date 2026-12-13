@@ -1,0 +1,34 @@
+@prefix sem: <https://example.org/divkit-semantics#> .
+
+<https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/demo/expression/count> a sem:Expression ;
+    sem:hasExpressionNode <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/demo/expression/count/reference> ;
+    sem:sourceText "@{count + 1}" .
+
+<https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/demo/scope/input> a sem:ElementScope ;
+    sem:declaresVariable <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/demo/variable/input/comment> ;
+    sem:parentScope <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/demo/scope/card> .
+
+<https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/demo/template/heading> a sem:TemplateDefinition ;
+    sem:inheritsTemplate <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/demo/template/base_label> .
+
+<https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/demo/binding/base_label/text> a sem:ParameterBinding ;
+    sem:parameterName "caption" ;
+    sem:targetField "text" .
+
+<https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/demo/expression/count/reference> a sem:VariableReference ;
+    sem:resolvesTo <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/demo/variable/card/count> .
+
+<https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/demo/scope/card> a sem:ElementScope ;
+    sem:declaresVariable <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/demo/variable/card/count> .
+
+<https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/demo/template/base_label> a sem:TemplateDefinition ;
+    sem:hasBinding <https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/demo/binding/base_label/text> .
+
+<https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/demo/variable/input/comment> a sem:VariableDeclaration ;
+    sem:declaredType "string" ;
+    sem:name "comment" .
+
+<https://example.org/divkit-semantics/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/demo/variable/card/count> a sem:VariableDeclaration ;
+    sem:declaredType "integer" ;
+    sem:name "count" .
+

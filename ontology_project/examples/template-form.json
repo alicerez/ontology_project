@@ -1,0 +1,47 @@
+{
+  "templates": {
+    "base_heading": {
+      "type": "text",
+      "$text": "caption"
+    },
+    "heading": {
+      "type": "base_heading",
+      "font_size": 18
+    },
+    "field": {
+      "type": "input",
+      "text_variable": "comment"
+    },
+    "form": {
+      "type": "container",
+      "items": [
+        {
+          "type": "heading",
+          "caption": "Внутренний текст"
+        },
+        {
+          "type": "field"
+        }
+      ],
+      "variables": [
+        {
+          "name": "comment",
+          "type": "string",
+          "value": ""
+        }
+      ]
+    }
+  },
+  "card": {
+    "log_id": "template_demo",
+    "states": [
+      {
+        "state_id": 0,
+        "div": {
+          "type": "form",
+          "caption": "Комментарий"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,12 @@
+test_draft_checksum_and_profile_rejected (verification_service.tests.test_knowledge_client.KnowledgeClientTests.test_draft_checksum_and_profile_rejected) ... ok
+test_historical_report_available_without_knowledge (verification_service.tests.test_knowledge_client.KnowledgeClientTests.test_historical_report_available_without_knowledge) ... ok
+test_manifest_change_prevents_report_commit (verification_service.tests.test_knowledge_client.KnowledgeClientTests.test_manifest_change_prevents_report_commit) ... ok
+test_published_release_bound_to_report (verification_service.tests.test_knowledge_client.KnowledgeClientTests.test_published_release_bound_to_report) ... ok
+test_transport_error_mapping (verification_service.tests.test_knowledge_client.KnowledgeClientTests.test_transport_error_mapping) ... ok
+test_structural_pass (verification_service.tests.test_service.ApplicationTests.test_structural_pass) ... ok
+test_semantics_stays_incomplete (verification_service.tests.test_service.ApplicationTests.test_semantics_stays_incomplete) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.812s
+
+OK

@@ -1,0 +1,25 @@
+name: Ontology verification
+on: [push, pull_request]
+jobs:
+  ontology:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: python -m pip install -r ontology_project/requirements.txt
+      - run: python -m unittest discover -s ontology_project/tests -v
+      - run: python -m unittest discover -s verification_service/tests -v
+      - run: python -m verification_service.integration_demo
+      - run: python -m unittest discover -s knowledge_service/tests -v
+      - run: python -m knowledge_service.demo
+      - run: python -m unittest experiments.tests.test_methods experiments.tests.test_evaluation search_service.tests.test_search -v
+      - run: python -m unittest discover -s frontend/tests -v
+      - run: node --check frontend/app.js
+      - run: node frontend/tests/ui-model.test.cjs
+      - run: python ontology_project/import_divkit.py
+      - run: python ontology_project/build_semantics.py

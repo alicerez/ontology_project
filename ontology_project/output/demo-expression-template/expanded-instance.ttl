@@ -1,0 +1,494 @@
+@prefix inst: <https://example.org/divkit-instance#> .
+@prefix ns1: <https://example.org/divkit-templates#> .
+@prefix ns2: <https://example.org/divkit-expression-analysis#> .
+@prefix ns3: <https://example.org/divkit-ui#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix sem: <https://example.org/divkit-semantics#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://example.org/divkit-expansion/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/a9af5c63cd77f5dc616d9111b130ba86d444978ff388366290bcfb97dd0f0004/> a ns1:Expansion ;
+    ns1:hasDerivation <https://example.org/divkit-expansion/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/a9af5c63cd77f5dc616d9111b130ba86d444978ff388366290bcfb97dd0f0004/field/>,
+        <https://example.org/divkit-expansion/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/a9af5c63cd77f5dc616d9111b130ba86d444978ff388366290bcfb97dd0f0004/field/%2Fcard>,
+        <https://example.org/divkit-expansion/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/a9af5c63cd77f5dc616d9111b130ba86d444978ff388366290bcfb97dd0f0004/field/%2Fcard%2Flog_id>,
+        <https://example.org/divkit-expansion/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/a9af5c63cd77f5dc616d9111b130ba86d444978ff388366290bcfb97dd0f0004/field/%2Fcard%2Fstates>,
+        <https://example.org/divkit-expansion/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/a9af5c63cd77f5dc616d9111b130ba86d444978ff388366290bcfb97dd0f0004/field/%2Fcard%2Fstates%2F0>,
+        <https://example.org/divkit-expansion/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/a9af5c63cd77f5dc616d9111b130ba86d444978ff388366290bcfb97dd0f0004/field/%2Fcard%2Fstates%2F0%2Fdiv>,
+        <https://example.org/divkit-expansion/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/a9af5c63cd77f5dc616d9111b130ba86d444978ff388366290bcfb97dd0f0004/field/%2Fcard%2Fstates%2F0%2Fdiv%2Falpha>,
+        <https://example.org/divkit-expansion/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/a9af5c63cd77f5dc616d9111b130ba86d444978ff388366290bcfb97dd0f0004/field/%2Fcard%2Fstates%2F0%2Fdiv%2Ftext>,
+        <https://example.org/divkit-expansion/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/a9af5c63cd77f5dc616d9111b130ba86d444978ff388366290bcfb97dd0f0004/field/%2Fcard%2Fstates%2F0%2Fdiv%2Ftype>,
+        <https://example.org/divkit-expansion/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/a9af5c63cd77f5dc616d9111b130ba86d444978ff388366290bcfb97dd0f0004/field/%2Fcard%2Fstates%2F0%2Fstate_id>,
+        <https://example.org/divkit-expansion/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/a9af5c63cd77f5dc616d9111b130ba86d444978ff388366290bcfb97dd0f0004/field/%2Fcard%2Fvariables>,
+        <https://example.org/divkit-expansion/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/a9af5c63cd77f5dc616d9111b130ba86d444978ff388366290bcfb97dd0f0004/field/%2Fcard%2Fvariables%2F0>,
+        <https://example.org/divkit-expansion/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/a9af5c63cd77f5dc616d9111b130ba86d444978ff388366290bcfb97dd0f0004/field/%2Fcard%2Fvariables%2F0%2Fname>,
+        <https://example.org/divkit-expansion/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/a9af5c63cd77f5dc616d9111b130ba86d444978ff388366290bcfb97dd0f0004/field/%2Fcard%2Fvariables%2F0%2Ftype>,
+        <https://example.org/divkit-expansion/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/a9af5c63cd77f5dc616d9111b130ba86d444978ff388366290bcfb97dd0f0004/field/%2Fcard%2Fvariables%2F0%2Fvalue>,
+        <https://example.org/divkit-expansion/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/a9af5c63cd77f5dc616d9111b130ba86d444978ff388366290bcfb97dd0f0004/field/%2Fcard%2Fvariables%2F1>,
+        <https://example.org/divkit-expansion/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/a9af5c63cd77f5dc616d9111b130ba86d444978ff388366290bcfb97dd0f0004/field/%2Fcard%2Fvariables%2F1%2Fname>,
+        <https://example.org/divkit-expansion/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/a9af5c63cd77f5dc616d9111b130ba86d444978ff388366290bcfb97dd0f0004/field/%2Fcard%2Fvariables%2F1%2Ftype>,
+        <https://example.org/divkit-expansion/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/a9af5c63cd77f5dc616d9111b130ba86d444978ff388366290bcfb97dd0f0004/field/%2Fcard%2Fvariables%2F1%2Fvalue> ;
+    ns1:hasStep <https://example.org/divkit-expansion/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/a9af5c63cd77f5dc616d9111b130ba86d444978ff388366290bcfb97dd0f0004/step/0> ;
+    ns1:profile "web-static-component-templates-v1" ;
+    ns1:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" .
+
+<https://example.org/divkit-expression-analysis> a owl:Ontology ;
+    owl:versionInfo "0.7.0" .
+
+ns2:astJson a owl:DatatypeProperty .
+
+ns2:atField a owl:ObjectProperty .
+
+ns2:hasDependency a owl:ObjectProperty .
+
+ns2:inferredType a owl:DatatypeProperty .
+
+ns2:profile a owl:DatatypeProperty .
+
+ns2:schemaTypeRelation a owl:DatatypeProperty .
+
+ns2:typeStatus a owl:DatatypeProperty .
+
+inst:Null a owl:Class .
+
+inst:describedBy a owl:ObjectProperty .
+
+inst:documentKind a owl:DatatypeProperty .
+
+inst:hasRoot a owl:ObjectProperty .
+
+inst:jsonLexical a owl:DatatypeProperty .
+
+inst:key a owl:DatatypeProperty .
+
+inst:member a owl:ObjectProperty .
+
+inst:owner a owl:ObjectProperty .
+
+inst:pointer a owl:DatatypeProperty .
+
+inst:position a owl:DatatypeProperty .
+
+inst:value a owl:ObjectProperty .
+
+inst:variableReference a owl:ObjectProperty .
+
+<https://example.org/divkit-instance/4e5634751108a1cda0d4b011f3d3ebcf68567d8bd00f6ad327839689406422d9#document> a inst:Document ;
+    inst:documentKind "envelope" ;
+    inst:hasRoot <https://example.org/divkit-instance/4e5634751108a1cda0d4b011f3d3ebcf68567d8bd00f6ad327839689406422d9#> .
+
+<https://example.org/divkit-instance/4e5634751108a1cda0d4b011f3d3ebcf68567d8bd00f6ad327839689406422d9#semantic/44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a/expression/%2Fcard%2Fstates%2F0%2Fdiv%2Falpha> a ns2:StaticExpressionAnalysis ;
+    ns2:astJson "{\"kind\":\"binary\",\"left\":{\"kind\":\"variable\",\"name\":\"opacity\"},\"operator\":\"/\",\"right\":{\"kind\":\"literal\",\"lexical\":\"2\"}}" ;
+    ns2:atField <https://example.org/divkit-instance/4e5634751108a1cda0d4b011f3d3ebcf68567d8bd00f6ad327839689406422d9#%2Fcard%2Fstates%2F0%2Fdiv%2Falpha> ;
+    ns2:hasDependency <https://example.org/divkit-instance/4e5634751108a1cda0d4b011f3d3ebcf68567d8bd00f6ad327839689406422d9#semantic/44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a/expression/%2Fcard%2Fstates%2F0%2Fdiv%2Falpha/dependency/0> ;
+    ns2:inferredType "number" ;
+    ns2:profile "web-static-expression-types-v1" ;
+    ns2:schemaTypeRelation "compatible" ;
+    ns2:typeStatus "inferred" ;
+    sem:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" ;
+    sem:sourceText "@{opacity / 2}" .
+
+<https://example.org/divkit-instance/4e5634751108a1cda0d4b011f3d3ebcf68567d8bd00f6ad327839689406422d9#semantic/44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a/expression/%2Fcard%2Fstates%2F0%2Fdiv%2Ftext> a ns2:StaticExpressionAnalysis ;
+    ns2:astJson "{\"kind\":\"binary\",\"left\":{\"kind\":\"variable\",\"name\":\"caption\"},\"operator\":\"+\",\"right\":{\"kind\":\"literal\",\"lexical\":\"'!'\"}}" ;
+    ns2:atField <https://example.org/divkit-instance/4e5634751108a1cda0d4b011f3d3ebcf68567d8bd00f6ad327839689406422d9#%2Fcard%2Fstates%2F0%2Fdiv%2Ftext> ;
+    ns2:hasDependency <https://example.org/divkit-instance/4e5634751108a1cda0d4b011f3d3ebcf68567d8bd00f6ad327839689406422d9#semantic/44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a/expression/%2Fcard%2Fstates%2F0%2Fdiv%2Ftext/dependency/0> ;
+    ns2:inferredType "string" ;
+    ns2:profile "web-static-expression-types-v1" ;
+    ns2:schemaTypeRelation "compatible" ;
+    ns2:typeStatus "inferred" ;
+    sem:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" ;
+    sem:sourceText "@{caption + '!'}" .
+
+<https://example.org/divkit-instance/4e5634751108a1cda0d4b011f3d3ebcf68567d8bd00f6ad327839689406422d9#semantic/44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a/scope/local%3A%2Fcard%2Fstates%2F0%2Fdiv> a sem:ElementScope ;
+    inst:owner <https://example.org/divkit-instance/4e5634751108a1cda0d4b011f3d3ebcf68567d8bd00f6ad327839689406422d9#%2Fcard%2Fstates%2F0%2Fdiv> ;
+    sem:parentScope <https://example.org/divkit-instance/4e5634751108a1cda0d4b011f3d3ebcf68567d8bd00f6ad327839689406422d9#semantic/44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a/scope/local%3A%2Fcard> .
+
+<https://example.org/divkit-templates> a owl:Ontology ;
+    owl:versionInfo "0.6.0" .
+
+ns1:componentPointer a owl:DatatypeProperty .
+
+ns1:derivesField a owl:ObjectProperty .
+
+ns1:hasDerivation a owl:ObjectProperty .
+
+ns1:hasStep a owl:ObjectProperty .
+
+ns1:order a owl:DatatypeProperty .
+
+ns1:outputPointer a owl:DatatypeProperty .
+
+ns1:parameterSource a owl:ObjectProperty .
+
+ns1:profile a owl:DatatypeProperty .
+
+ns1:sourceRevision a owl:DatatypeProperty .
+
+ns1:sourceValue a owl:ObjectProperty .
+
+ns1:templateSource a owl:ObjectProperty ;
+    rdfs:subPropertyOf sem:usesTemplate .
+
+ns1:usageSource a owl:ObjectProperty .
+
+<https://example.org/divkit-expansion/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/a9af5c63cd77f5dc616d9111b130ba86d444978ff388366290bcfb97dd0f0004/field/> a ns1:FieldDerivation ;
+    ns1:derivesField <https://example.org/divkit-instance/4e5634751108a1cda0d4b011f3d3ebcf68567d8bd00f6ad327839689406422d9#> ;
+    ns1:outputPointer "" ;
+    ns1:sourceValue <https://example.org/divkit-instance/a9af5c63cd77f5dc616d9111b130ba86d444978ff388366290bcfb97dd0f0004#> .
+
+<https://example.org/divkit-expansion/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/a9af5c63cd77f5dc616d9111b130ba86d444978ff388366290bcfb97dd0f0004/field/%2Fcard> a ns1:FieldDerivation ;
+    ns1:derivesField <https://example.org/divkit-instance/4e5634751108a1cda0d4b011f3d3ebcf68567d8bd00f6ad327839689406422d9#%2Fcard> ;
+    ns1:outputPointer "/card" ;
+    ns1:sourceValue <https://example.org/divkit-instance/a9af5c63cd77f5dc616d9111b130ba86d444978ff388366290bcfb97dd0f0004#%2Fcard> .
+
+<https://example.org/divkit-expansion/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/a9af5c63cd77f5dc616d9111b130ba86d444978ff388366290bcfb97dd0f0004/field/%2Fcard%2Flog_id> a ns1:FieldDerivation ;
+    ns1:derivesField <https://example.org/divkit-instance/4e5634751108a1cda0d4b011f3d3ebcf68567d8bd00f6ad327839689406422d9#%2Fcard%2Flog_id> ;
+    ns1:outputPointer "/card/log_id" ;
+    ns1:sourceValue <https://example.org/divkit-instance/a9af5c63cd77f5dc616d9111b130ba86d444978ff388366290bcfb97dd0f0004#%2Fcard%2Flog_id> .
+
+<https://example.org/divkit-expansion/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/a9af5c63cd77f5dc616d9111b130ba86d444978ff388366290bcfb97dd0f0004/field/%2Fcard%2Fstates> a ns1:FieldDerivation ;
+    ns1:derivesField <https://example.org/divkit-instance/4e5634751108a1cda0d4b011f3d3ebcf68567d8bd00f6ad327839689406422d9#%2Fcard%2Fstates> ;
+    ns1:outputPointer "/card/states" ;
+    ns1:sourceValue <https://example.org/divkit-instance/a9af5c63cd77f5dc616d9111b130ba86d444978ff388366290bcfb97dd0f0004#%2Fcard%2Fstates> .
+
+<https://example.org/divkit-expansion/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/a9af5c63cd77f5dc616d9111b130ba86d444978ff388366290bcfb97dd0f0004/field/%2Fcard%2Fstates%2F0> a ns1:FieldDerivation ;
+    ns1:derivesField <https://example.org/divkit-instance/4e5634751108a1cda0d4b011f3d3ebcf68567d8bd00f6ad327839689406422d9#%2Fcard%2Fstates%2F0> ;
+    ns1:outputPointer "/card/states/0" ;
+    ns1:sourceValue <https://example.org/divkit-instance/a9af5c63cd77f5dc616d9111b130ba86d444978ff388366290bcfb97dd0f0004#%2Fcard%2Fstates%2F0> .
+
+<https://example.org/divkit-expansion/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/a9af5c63cd77f5dc616d9111b130ba86d444978ff388366290bcfb97dd0f0004/field/%2Fcard%2Fstates%2F0%2Fdiv> a ns1:FieldDerivation ;
+    ns1:derivesField <https://example.org/divkit-instance/4e5634751108a1cda0d4b011f3d3ebcf68567d8bd00f6ad327839689406422d9#%2Fcard%2Fstates%2F0%2Fdiv> ;
+    ns1:outputPointer "/card/states/0/div" ;
+    ns1:sourceValue <https://example.org/divkit-instance/a9af5c63cd77f5dc616d9111b130ba86d444978ff388366290bcfb97dd0f0004#%2Ftemplates%2Flabel> .
+
+<https://example.org/divkit-expansion/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/a9af5c63cd77f5dc616d9111b130ba86d444978ff388366290bcfb97dd0f0004/field/%2Fcard%2Fstates%2F0%2Fdiv%2Falpha> a ns1:FieldDerivation ;
+    ns1:derivesField <https://example.org/divkit-instance/4e5634751108a1cda0d4b011f3d3ebcf68567d8bd00f6ad327839689406422d9#%2Fcard%2Fstates%2F0%2Fdiv%2Falpha> ;
+    ns1:outputPointer "/card/states/0/div/alpha" ;
+    ns1:sourceValue <https://example.org/divkit-instance/a9af5c63cd77f5dc616d9111b130ba86d444978ff388366290bcfb97dd0f0004#%2Ftemplates%2Flabel%2Falpha> .
+
+<https://example.org/divkit-expansion/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/a9af5c63cd77f5dc616d9111b130ba86d444978ff388366290bcfb97dd0f0004/field/%2Fcard%2Fstates%2F0%2Fdiv%2Ftext> a ns1:FieldDerivation ;
+    ns1:derivesField <https://example.org/divkit-instance/4e5634751108a1cda0d4b011f3d3ebcf68567d8bd00f6ad327839689406422d9#%2Fcard%2Fstates%2F0%2Fdiv%2Ftext> ;
+    ns1:outputPointer "/card/states/0/div/text" ;
+    ns1:sourceValue <https://example.org/divkit-instance/a9af5c63cd77f5dc616d9111b130ba86d444978ff388366290bcfb97dd0f0004#%2Ftemplates%2Flabel%2Ftext> .
+
+<https://example.org/divkit-expansion/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/a9af5c63cd77f5dc616d9111b130ba86d444978ff388366290bcfb97dd0f0004/field/%2Fcard%2Fstates%2F0%2Fdiv%2Ftype> a ns1:FieldDerivation ;
+    ns1:derivesField <https://example.org/divkit-instance/4e5634751108a1cda0d4b011f3d3ebcf68567d8bd00f6ad327839689406422d9#%2Fcard%2Fstates%2F0%2Fdiv%2Ftype> ;
+    ns1:outputPointer "/card/states/0/div/type" ;
+    ns1:sourceValue <https://example.org/divkit-instance/a9af5c63cd77f5dc616d9111b130ba86d444978ff388366290bcfb97dd0f0004#%2Ftemplates%2Flabel%2Ftype> .
+
+<https://example.org/divkit-expansion/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/a9af5c63cd77f5dc616d9111b130ba86d444978ff388366290bcfb97dd0f0004/field/%2Fcard%2Fstates%2F0%2Fstate_id> a ns1:FieldDerivation ;
+    ns1:derivesField <https://example.org/divkit-instance/4e5634751108a1cda0d4b011f3d3ebcf68567d8bd00f6ad327839689406422d9#%2Fcard%2Fstates%2F0%2Fstate_id> ;
+    ns1:outputPointer "/card/states/0/state_id" ;
+    ns1:sourceValue <https://example.org/divkit-instance/a9af5c63cd77f5dc616d9111b130ba86d444978ff388366290bcfb97dd0f0004#%2Fcard%2Fstates%2F0%2Fstate_id> .
+
+<https://example.org/divkit-expansion/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/a9af5c63cd77f5dc616d9111b130ba86d444978ff388366290bcfb97dd0f0004/field/%2Fcard%2Fvariables> a ns1:FieldDerivation ;
+    ns1:derivesField <https://example.org/divkit-instance/4e5634751108a1cda0d4b011f3d3ebcf68567d8bd00f6ad327839689406422d9#%2Fcard%2Fvariables> ;
+    ns1:outputPointer "/card/variables" ;
+    ns1:sourceValue <https://example.org/divkit-instance/a9af5c63cd77f5dc616d9111b130ba86d444978ff388366290bcfb97dd0f0004#%2Fcard%2Fvariables> .
+
+<https://example.org/divkit-expansion/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/a9af5c63cd77f5dc616d9111b130ba86d444978ff388366290bcfb97dd0f0004/field/%2Fcard%2Fvariables%2F0> a ns1:FieldDerivation ;
+    ns1:derivesField <https://example.org/divkit-instance/4e5634751108a1cda0d4b011f3d3ebcf68567d8bd00f6ad327839689406422d9#%2Fcard%2Fvariables%2F0> ;
+    ns1:outputPointer "/card/variables/0" ;
+    ns1:sourceValue <https://example.org/divkit-instance/a9af5c63cd77f5dc616d9111b130ba86d444978ff388366290bcfb97dd0f0004#%2Fcard%2Fvariables%2F0> .
+
+<https://example.org/divkit-expansion/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/a9af5c63cd77f5dc616d9111b130ba86d444978ff388366290bcfb97dd0f0004/field/%2Fcard%2Fvariables%2F0%2Fname> a ns1:FieldDerivation ;
+    ns1:derivesField <https://example.org/divkit-instance/4e5634751108a1cda0d4b011f3d3ebcf68567d8bd00f6ad327839689406422d9#%2Fcard%2Fvariables%2F0%2Fname> ;
+    ns1:outputPointer "/card/variables/0/name" ;
+    ns1:sourceValue <https://example.org/divkit-instance/a9af5c63cd77f5dc616d9111b130ba86d444978ff388366290bcfb97dd0f0004#%2Fcard%2Fvariables%2F0%2Fname> .
+
+<https://example.org/divkit-expansion/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/a9af5c63cd77f5dc616d9111b130ba86d444978ff388366290bcfb97dd0f0004/field/%2Fcard%2Fvariables%2F0%2Ftype> a ns1:FieldDerivation ;
+    ns1:derivesField <https://example.org/divkit-instance/4e5634751108a1cda0d4b011f3d3ebcf68567d8bd00f6ad327839689406422d9#%2Fcard%2Fvariables%2F0%2Ftype> ;
+    ns1:outputPointer "/card/variables/0/type" ;
+    ns1:sourceValue <https://example.org/divkit-instance/a9af5c63cd77f5dc616d9111b130ba86d444978ff388366290bcfb97dd0f0004#%2Fcard%2Fvariables%2F0%2Ftype> .
+
+<https://example.org/divkit-expansion/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/a9af5c63cd77f5dc616d9111b130ba86d444978ff388366290bcfb97dd0f0004/field/%2Fcard%2Fvariables%2F0%2Fvalue> a ns1:FieldDerivation ;
+    ns1:derivesField <https://example.org/divkit-instance/4e5634751108a1cda0d4b011f3d3ebcf68567d8bd00f6ad327839689406422d9#%2Fcard%2Fvariables%2F0%2Fvalue> ;
+    ns1:outputPointer "/card/variables/0/value" ;
+    ns1:sourceValue <https://example.org/divkit-instance/a9af5c63cd77f5dc616d9111b130ba86d444978ff388366290bcfb97dd0f0004#%2Fcard%2Fvariables%2F0%2Fvalue> .
+
+<https://example.org/divkit-expansion/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/a9af5c63cd77f5dc616d9111b130ba86d444978ff388366290bcfb97dd0f0004/field/%2Fcard%2Fvariables%2F1> a ns1:FieldDerivation ;
+    ns1:derivesField <https://example.org/divkit-instance/4e5634751108a1cda0d4b011f3d3ebcf68567d8bd00f6ad327839689406422d9#%2Fcard%2Fvariables%2F1> ;
+    ns1:outputPointer "/card/variables/1" ;
+    ns1:sourceValue <https://example.org/divkit-instance/a9af5c63cd77f5dc616d9111b130ba86d444978ff388366290bcfb97dd0f0004#%2Fcard%2Fvariables%2F1> .
+
+<https://example.org/divkit-expansion/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/a9af5c63cd77f5dc616d9111b130ba86d444978ff388366290bcfb97dd0f0004/field/%2Fcard%2Fvariables%2F1%2Fname> a ns1:FieldDerivation ;
+    ns1:derivesField <https://example.org/divkit-instance/4e5634751108a1cda0d4b011f3d3ebcf68567d8bd00f6ad327839689406422d9#%2Fcard%2Fvariables%2F1%2Fname> ;
+    ns1:outputPointer "/card/variables/1/name" ;
+    ns1:sourceValue <https://example.org/divkit-instance/a9af5c63cd77f5dc616d9111b130ba86d444978ff388366290bcfb97dd0f0004#%2Fcard%2Fvariables%2F1%2Fname> .
+
+<https://example.org/divkit-expansion/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/a9af5c63cd77f5dc616d9111b130ba86d444978ff388366290bcfb97dd0f0004/field/%2Fcard%2Fvariables%2F1%2Ftype> a ns1:FieldDerivation ;
+    ns1:derivesField <https://example.org/divkit-instance/4e5634751108a1cda0d4b011f3d3ebcf68567d8bd00f6ad327839689406422d9#%2Fcard%2Fvariables%2F1%2Ftype> ;
+    ns1:outputPointer "/card/variables/1/type" ;
+    ns1:sourceValue <https://example.org/divkit-instance/a9af5c63cd77f5dc616d9111b130ba86d444978ff388366290bcfb97dd0f0004#%2Fcard%2Fvariables%2F1%2Ftype> .
+
+<https://example.org/divkit-expansion/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/a9af5c63cd77f5dc616d9111b130ba86d444978ff388366290bcfb97dd0f0004/field/%2Fcard%2Fvariables%2F1%2Fvalue> a ns1:FieldDerivation ;
+    ns1:derivesField <https://example.org/divkit-instance/4e5634751108a1cda0d4b011f3d3ebcf68567d8bd00f6ad327839689406422d9#%2Fcard%2Fvariables%2F1%2Fvalue> ;
+    ns1:outputPointer "/card/variables/1/value" ;
+    ns1:sourceValue <https://example.org/divkit-instance/a9af5c63cd77f5dc616d9111b130ba86d444978ff388366290bcfb97dd0f0004#%2Fcard%2Fvariables%2F1%2Fvalue> .
+
+<https://example.org/divkit-expansion/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/a9af5c63cd77f5dc616d9111b130ba86d444978ff388366290bcfb97dd0f0004/step/0> a ns1:ExpansionStep ;
+    ns1:componentPointer "/card/states/0/div" ;
+    ns1:order 0 ;
+    ns1:templateSource <https://example.org/divkit-instance/a9af5c63cd77f5dc616d9111b130ba86d444978ff388366290bcfb97dd0f0004#%2Ftemplates%2Flabel> ;
+    ns1:usageSource <https://example.org/divkit-instance/a9af5c63cd77f5dc616d9111b130ba86d444978ff388366290bcfb97dd0f0004#%2Fcard%2Fstates%2F0%2Fdiv> .
+
+inst:Document a owl:Class .
+
+<https://example.org/divkit-instance/4e5634751108a1cda0d4b011f3d3ebcf68567d8bd00f6ad327839689406422d9#member/%2Fcard> a inst:Member ;
+    inst:key "card" ;
+    inst:position 0 ;
+    inst:value <https://example.org/divkit-instance/4e5634751108a1cda0d4b011f3d3ebcf68567d8bd00f6ad327839689406422d9#%2Fcard> .
+
+<https://example.org/divkit-instance/4e5634751108a1cda0d4b011f3d3ebcf68567d8bd00f6ad327839689406422d9#member/%2Fcard%2Flog_id> a inst:Member ;
+    inst:key "log_id" ;
+    inst:position 0 ;
+    inst:value <https://example.org/divkit-instance/4e5634751108a1cda0d4b011f3d3ebcf68567d8bd00f6ad327839689406422d9#%2Fcard%2Flog_id> .
+
+<https://example.org/divkit-instance/4e5634751108a1cda0d4b011f3d3ebcf68567d8bd00f6ad327839689406422d9#member/%2Fcard%2Fstates> a inst:Member ;
+    inst:key "states" ;
+    inst:position 2 ;
+    inst:value <https://example.org/divkit-instance/4e5634751108a1cda0d4b011f3d3ebcf68567d8bd00f6ad327839689406422d9#%2Fcard%2Fstates> .
+
+<https://example.org/divkit-instance/4e5634751108a1cda0d4b011f3d3ebcf68567d8bd00f6ad327839689406422d9#member/%2Fcard%2Fstates%2F0> a inst:Member ;
+    inst:position 0 ;
+    inst:value <https://example.org/divkit-instance/4e5634751108a1cda0d4b011f3d3ebcf68567d8bd00f6ad327839689406422d9#%2Fcard%2Fstates%2F0> .
+
+<https://example.org/divkit-instance/4e5634751108a1cda0d4b011f3d3ebcf68567d8bd00f6ad327839689406422d9#member/%2Fcard%2Fstates%2F0%2Fdiv> a inst:Member ;
+    inst:key "div" ;
+    inst:position 1 ;
+    inst:value <https://example.org/divkit-instance/4e5634751108a1cda0d4b011f3d3ebcf68567d8bd00f6ad327839689406422d9#%2Fcard%2Fstates%2F0%2Fdiv> .
+
+<https://example.org/divkit-instance/4e5634751108a1cda0d4b011f3d3ebcf68567d8bd00f6ad327839689406422d9#member/%2Fcard%2Fstates%2F0%2Fdiv%2Falpha> a inst:Member ;
+    inst:key "alpha" ;
+    inst:position 2 ;
+    inst:value <https://example.org/divkit-instance/4e5634751108a1cda0d4b011f3d3ebcf68567d8bd00f6ad327839689406422d9#%2Fcard%2Fstates%2F0%2Fdiv%2Falpha> .
+
+<https://example.org/divkit-instance/4e5634751108a1cda0d4b011f3d3ebcf68567d8bd00f6ad327839689406422d9#member/%2Fcard%2Fstates%2F0%2Fdiv%2Ftext> a inst:Member ;
+    inst:key "text" ;
+    inst:position 1 ;
+    inst:value <https://example.org/divkit-instance/4e5634751108a1cda0d4b011f3d3ebcf68567d8bd00f6ad327839689406422d9#%2Fcard%2Fstates%2F0%2Fdiv%2Ftext> .
+
+<https://example.org/divkit-instance/4e5634751108a1cda0d4b011f3d3ebcf68567d8bd00f6ad327839689406422d9#member/%2Fcard%2Fstates%2F0%2Fdiv%2Ftype> a inst:Member ;
+    inst:key "type" ;
+    inst:position 0 ;
+    inst:value <https://example.org/divkit-instance/4e5634751108a1cda0d4b011f3d3ebcf68567d8bd00f6ad327839689406422d9#%2Fcard%2Fstates%2F0%2Fdiv%2Ftype> .
+
+<https://example.org/divkit-instance/4e5634751108a1cda0d4b011f3d3ebcf68567d8bd00f6ad327839689406422d9#member/%2Fcard%2Fstates%2F0%2Fstate_id> a inst:Member ;
+    inst:key "state_id" ;
+    inst:position 0 ;
+    inst:value <https://example.org/divkit-instance/4e5634751108a1cda0d4b011f3d3ebcf68567d8bd00f6ad327839689406422d9#%2Fcard%2Fstates%2F0%2Fstate_id> .
+
+<https://example.org/divkit-instance/4e5634751108a1cda0d4b011f3d3ebcf68567d8bd00f6ad327839689406422d9#member/%2Fcard%2Fvariables> a inst:Member ;
+    inst:key "variables" ;
+    inst:position 1 ;
+    inst:value <https://example.org/divkit-instance/4e5634751108a1cda0d4b011f3d3ebcf68567d8bd00f6ad327839689406422d9#%2Fcard%2Fvariables> .
+
+<https://example.org/divkit-instance/4e5634751108a1cda0d4b011f3d3ebcf68567d8bd00f6ad327839689406422d9#member/%2Fcard%2Fvariables%2F0> a inst:Member ;
+    inst:position 0 ;
+    inst:value <https://example.org/divkit-instance/4e5634751108a1cda0d4b011f3d3ebcf68567d8bd00f6ad327839689406422d9#%2Fcard%2Fvariables%2F0> .
+
+<https://example.org/divkit-instance/4e5634751108a1cda0d4b011f3d3ebcf68567d8bd00f6ad327839689406422d9#member/%2Fcard%2Fvariables%2F0%2Fname> a inst:Member ;
+    inst:key "name" ;
+    inst:position 0 ;
+    inst:value <https://example.org/divkit-instance/4e5634751108a1cda0d4b011f3d3ebcf68567d8bd00f6ad327839689406422d9#%2Fcard%2Fvariables%2F0%2Fname> .
+
+<https://example.org/divkit-instance/4e5634751108a1cda0d4b011f3d3ebcf68567d8bd00f6ad327839689406422d9#member/%2Fcard%2Fvariables%2F0%2Ftype> a inst:Member ;
+    inst:key "type" ;
+    inst:position 1 ;
+    inst:value <https://example.org/divkit-instance/4e5634751108a1cda0d4b011f3d3ebcf68567d8bd00f6ad327839689406422d9#%2Fcard%2Fvariables%2F0%2Ftype> .
+
+<https://example.org/divkit-instance/4e5634751108a1cda0d4b011f3d3ebcf68567d8bd00f6ad327839689406422d9#member/%2Fcard%2Fvariables%2F0%2Fvalue> a inst:Member ;
+    inst:key "value" ;
+    inst:position 2 ;
+    inst:value <https://example.org/divkit-instance/4e5634751108a1cda0d4b011f3d3ebcf68567d8bd00f6ad327839689406422d9#%2Fcard%2Fvariables%2F0%2Fvalue> .
+
+<https://example.org/divkit-instance/4e5634751108a1cda0d4b011f3d3ebcf68567d8bd00f6ad327839689406422d9#member/%2Fcard%2Fvariables%2F1> a inst:Member ;
+    inst:position 1 ;
+    inst:value <https://example.org/divkit-instance/4e5634751108a1cda0d4b011f3d3ebcf68567d8bd00f6ad327839689406422d9#%2Fcard%2Fvariables%2F1> .
+
+<https://example.org/divkit-instance/4e5634751108a1cda0d4b011f3d3ebcf68567d8bd00f6ad327839689406422d9#member/%2Fcard%2Fvariables%2F1%2Fname> a inst:Member ;
+    inst:key "name" ;
+    inst:position 0 ;
+    inst:value <https://example.org/divkit-instance/4e5634751108a1cda0d4b011f3d3ebcf68567d8bd00f6ad327839689406422d9#%2Fcard%2Fvariables%2F1%2Fname> .
+
+<https://example.org/divkit-instance/4e5634751108a1cda0d4b011f3d3ebcf68567d8bd00f6ad327839689406422d9#member/%2Fcard%2Fvariables%2F1%2Ftype> a inst:Member ;
+    inst:key "type" ;
+    inst:position 1 ;
+    inst:value <https://example.org/divkit-instance/4e5634751108a1cda0d4b011f3d3ebcf68567d8bd00f6ad327839689406422d9#%2Fcard%2Fvariables%2F1%2Ftype> .
+
+<https://example.org/divkit-instance/4e5634751108a1cda0d4b011f3d3ebcf68567d8bd00f6ad327839689406422d9#member/%2Fcard%2Fvariables%2F1%2Fvalue> a inst:Member ;
+    inst:key "value" ;
+    inst:position 2 ;
+    inst:value <https://example.org/divkit-instance/4e5634751108a1cda0d4b011f3d3ebcf68567d8bd00f6ad327839689406422d9#%2Fcard%2Fvariables%2F1%2Fvalue> .
+
+<https://example.org/divkit-instance/4e5634751108a1cda0d4b011f3d3ebcf68567d8bd00f6ad327839689406422d9#semantic/44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a/expression/%2Fcard%2Fstates%2F0%2Fdiv%2Falpha/dependency/0> a sem:VariableReference ;
+    sem:name "opacity" ;
+    sem:resolvesTo <https://example.org/divkit-instance/4e5634751108a1cda0d4b011f3d3ebcf68567d8bd00f6ad327839689406422d9#semantic/44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a/declaration/%2Fcard%2Fvariables%2F1> ;
+    sem:supportStatus "resolved" .
+
+<https://example.org/divkit-instance/4e5634751108a1cda0d4b011f3d3ebcf68567d8bd00f6ad327839689406422d9#semantic/44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a/expression/%2Fcard%2Fstates%2F0%2Fdiv%2Ftext/dependency/0> a sem:VariableReference ;
+    sem:name "caption" ;
+    sem:resolvesTo <https://example.org/divkit-instance/4e5634751108a1cda0d4b011f3d3ebcf68567d8bd00f6ad327839689406422d9#semantic/44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a/declaration/%2Fcard%2Fvariables%2F0> ;
+    sem:supportStatus "resolved" .
+
+<https://example.org/divkit-instance/4e5634751108a1cda0d4b011f3d3ebcf68567d8bd00f6ad327839689406422d9#semantic/44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a/scope/global> a sem:GlobalScope .
+
+<https://example.org/divkit-instance/4e5634751108a1cda0d4b011f3d3ebcf68567d8bd00f6ad327839689406422d9#semantic/44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a/scope/local%3A%2Fcard> a sem:ElementScope ;
+    inst:owner <https://example.org/divkit-instance/4e5634751108a1cda0d4b011f3d3ebcf68567d8bd00f6ad327839689406422d9#%2Fcard> ;
+    sem:declaresVariable <https://example.org/divkit-instance/4e5634751108a1cda0d4b011f3d3ebcf68567d8bd00f6ad327839689406422d9#semantic/44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a/declaration/%2Fcard%2Fvariables%2F0>,
+        <https://example.org/divkit-instance/4e5634751108a1cda0d4b011f3d3ebcf68567d8bd00f6ad327839689406422d9#semantic/44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a/declaration/%2Fcard%2Fvariables%2F1> ;
+    sem:parentScope <https://example.org/divkit-instance/4e5634751108a1cda0d4b011f3d3ebcf68567d8bd00f6ad327839689406422d9#semantic/44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a/scope/global> .
+
+ns1:Expansion a owl:Class .
+
+ns1:ExpansionStep a owl:Class ;
+    rdfs:subClassOf sem:TemplateUse .
+
+ns2:StaticExpressionAnalysis a owl:Class ;
+    rdfs:subClassOf sem:Expression .
+
+inst:Array a owl:Class .
+
+<https://example.org/divkit-instance/4e5634751108a1cda0d4b011f3d3ebcf68567d8bd00f6ad327839689406422d9#> a inst:Object ;
+    inst:member <https://example.org/divkit-instance/4e5634751108a1cda0d4b011f3d3ebcf68567d8bd00f6ad327839689406422d9#member/%2Fcard> ;
+    inst:pointer "" .
+
+<https://example.org/divkit-instance/4e5634751108a1cda0d4b011f3d3ebcf68567d8bd00f6ad327839689406422d9#%2Fcard%2Flog_id> a inst:Scalar ;
+    inst:describedBy <https://example.org/divkit-schema/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/common.json#%2Fid>,
+        <https://example.org/divkit-schema/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/div-data.json#%2Fproperties%2Flog_id> ;
+    inst:jsonLexical "\"expression_template\"" ;
+    inst:pointer "/card/log_id" .
+
+<https://example.org/divkit-instance/4e5634751108a1cda0d4b011f3d3ebcf68567d8bd00f6ad327839689406422d9#%2Fcard%2Fstates> a inst:Array ;
+    inst:describedBy <https://example.org/divkit-schema/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/div-data.json#%2Fproperties%2Fstates> ;
+    inst:member <https://example.org/divkit-instance/4e5634751108a1cda0d4b011f3d3ebcf68567d8bd00f6ad327839689406422d9#member/%2Fcard%2Fstates%2F0> ;
+    inst:pointer "/card/states" .
+
+<https://example.org/divkit-instance/4e5634751108a1cda0d4b011f3d3ebcf68567d8bd00f6ad327839689406422d9#%2Fcard%2Fstates%2F0> a inst:Object ;
+    inst:describedBy <https://example.org/divkit-schema/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/div-data.json#%2Fdefinitions%2Fstate>,
+        <https://example.org/divkit-schema/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/div-data.json#%2Fproperties%2Fstates%2Fitems> ;
+    inst:member <https://example.org/divkit-instance/4e5634751108a1cda0d4b011f3d3ebcf68567d8bd00f6ad327839689406422d9#member/%2Fcard%2Fstates%2F0%2Fdiv>,
+        <https://example.org/divkit-instance/4e5634751108a1cda0d4b011f3d3ebcf68567d8bd00f6ad327839689406422d9#member/%2Fcard%2Fstates%2F0%2Fstate_id> ;
+    inst:pointer "/card/states/0" .
+
+<https://example.org/divkit-instance/4e5634751108a1cda0d4b011f3d3ebcf68567d8bd00f6ad327839689406422d9#%2Fcard%2Fstates%2F0%2Fdiv%2Ftype> a inst:Scalar ;
+    inst:describedBy <https://example.org/divkit-schema/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/div-text.json#%2FallOf%2F3%2Fproperties%2Ftype> ;
+    inst:jsonLexical "\"text\"" ;
+    inst:pointer "/card/states/0/div/type" .
+
+<https://example.org/divkit-instance/4e5634751108a1cda0d4b011f3d3ebcf68567d8bd00f6ad327839689406422d9#%2Fcard%2Fstates%2F0%2Fstate_id> a inst:Scalar ;
+    inst:describedBy <https://example.org/divkit-schema/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/div-data.json#%2Fdefinitions%2Fstate%2Fproperties%2Fstate_id> ;
+    inst:jsonLexical "0" ;
+    inst:pointer "/card/states/0/state_id" .
+
+<https://example.org/divkit-instance/4e5634751108a1cda0d4b011f3d3ebcf68567d8bd00f6ad327839689406422d9#%2Fcard%2Fvariables> a inst:Array ;
+    inst:describedBy <https://example.org/divkit-schema/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/div-data.json#%2Fproperties%2Fvariables> ;
+    inst:member <https://example.org/divkit-instance/4e5634751108a1cda0d4b011f3d3ebcf68567d8bd00f6ad327839689406422d9#member/%2Fcard%2Fvariables%2F0>,
+        <https://example.org/divkit-instance/4e5634751108a1cda0d4b011f3d3ebcf68567d8bd00f6ad327839689406422d9#member/%2Fcard%2Fvariables%2F1> ;
+    inst:pointer "/card/variables" .
+
+<https://example.org/divkit-instance/4e5634751108a1cda0d4b011f3d3ebcf68567d8bd00f6ad327839689406422d9#%2Fcard%2Fvariables%2F0> a inst:Object ;
+    inst:describedBy <https://example.org/divkit-schema/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/div-data.json#%2Fproperties%2Fvariables%2Fitems>,
+        <https://example.org/divkit-schema/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/div-variable.json#>,
+        <https://example.org/divkit-schema/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/div-variable.json#%2FanyOf%2F0>,
+        <https://example.org/divkit-schema/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/div-variable.json#%2Fdefinitions%2Fstring_variable> ;
+    inst:member <https://example.org/divkit-instance/4e5634751108a1cda0d4b011f3d3ebcf68567d8bd00f6ad327839689406422d9#member/%2Fcard%2Fvariables%2F0%2Fname>,
+        <https://example.org/divkit-instance/4e5634751108a1cda0d4b011f3d3ebcf68567d8bd00f6ad327839689406422d9#member/%2Fcard%2Fvariables%2F0%2Ftype>,
+        <https://example.org/divkit-instance/4e5634751108a1cda0d4b011f3d3ebcf68567d8bd00f6ad327839689406422d9#member/%2Fcard%2Fvariables%2F0%2Fvalue> ;
+    inst:pointer "/card/variables/0" .
+
+<https://example.org/divkit-instance/4e5634751108a1cda0d4b011f3d3ebcf68567d8bd00f6ad327839689406422d9#%2Fcard%2Fvariables%2F0%2Fname> a inst:Scalar ;
+    inst:describedBy <https://example.org/divkit-schema/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/div-variable-name.json#>,
+        <https://example.org/divkit-schema/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/div-variable.json#%2Fdefinitions%2Fstring_variable%2Fproperties%2Fname> ;
+    inst:jsonLexical "\"caption\"" ;
+    inst:pointer "/card/variables/0/name" .
+
+<https://example.org/divkit-instance/4e5634751108a1cda0d4b011f3d3ebcf68567d8bd00f6ad327839689406422d9#%2Fcard%2Fvariables%2F0%2Ftype> a inst:Scalar ;
+    inst:describedBy <https://example.org/divkit-schema/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/div-variable.json#%2Fdefinitions%2Fstring_variable%2Fproperties%2Ftype> ;
+    inst:jsonLexical "\"string\"" ;
+    inst:pointer "/card/variables/0/type" .
+
+<https://example.org/divkit-instance/4e5634751108a1cda0d4b011f3d3ebcf68567d8bd00f6ad327839689406422d9#%2Fcard%2Fvariables%2F0%2Fvalue> a inst:Scalar ;
+    inst:describedBy <https://example.org/divkit-schema/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/div-variable.json#%2Fdefinitions%2Fstring_variable%2Fproperties%2Fvalue> ;
+    inst:jsonLexical "\"Комментарий\"" ;
+    inst:pointer "/card/variables/0/value" .
+
+<https://example.org/divkit-instance/4e5634751108a1cda0d4b011f3d3ebcf68567d8bd00f6ad327839689406422d9#%2Fcard%2Fvariables%2F1> a inst:Object ;
+    inst:describedBy <https://example.org/divkit-schema/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/div-data.json#%2Fproperties%2Fvariables%2Fitems>,
+        <https://example.org/divkit-schema/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/div-variable.json#>,
+        <https://example.org/divkit-schema/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/div-variable.json#%2FanyOf%2F1>,
+        <https://example.org/divkit-schema/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/div-variable.json#%2Fdefinitions%2Fnumber_variable> ;
+    inst:member <https://example.org/divkit-instance/4e5634751108a1cda0d4b011f3d3ebcf68567d8bd00f6ad327839689406422d9#member/%2Fcard%2Fvariables%2F1%2Fname>,
+        <https://example.org/divkit-instance/4e5634751108a1cda0d4b011f3d3ebcf68567d8bd00f6ad327839689406422d9#member/%2Fcard%2Fvariables%2F1%2Ftype>,
+        <https://example.org/divkit-instance/4e5634751108a1cda0d4b011f3d3ebcf68567d8bd00f6ad327839689406422d9#member/%2Fcard%2Fvariables%2F1%2Fvalue> ;
+    inst:pointer "/card/variables/1" .
+
+<https://example.org/divkit-instance/4e5634751108a1cda0d4b011f3d3ebcf68567d8bd00f6ad327839689406422d9#%2Fcard%2Fvariables%2F1%2Fname> a inst:Scalar ;
+    inst:describedBy <https://example.org/divkit-schema/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/div-variable-name.json#>,
+        <https://example.org/divkit-schema/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/div-variable.json#%2Fdefinitions%2Fnumber_variable%2Fproperties%2Fname> ;
+    inst:jsonLexical "\"opacity\"" ;
+    inst:pointer "/card/variables/1/name" .
+
+<https://example.org/divkit-instance/4e5634751108a1cda0d4b011f3d3ebcf68567d8bd00f6ad327839689406422d9#%2Fcard%2Fvariables%2F1%2Ftype> a inst:Scalar ;
+    inst:describedBy <https://example.org/divkit-schema/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/div-variable.json#%2Fdefinitions%2Fnumber_variable%2Fproperties%2Ftype> ;
+    inst:jsonLexical "\"number\"" ;
+    inst:pointer "/card/variables/1/type" .
+
+<https://example.org/divkit-instance/4e5634751108a1cda0d4b011f3d3ebcf68567d8bd00f6ad327839689406422d9#%2Fcard%2Fvariables%2F1%2Fvalue> a inst:Scalar ;
+    inst:describedBy <https://example.org/divkit-schema/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/div-variable.json#%2Fdefinitions%2Fnumber_variable%2Fproperties%2Fvalue> ;
+    inst:jsonLexical "1" ;
+    inst:pointer "/card/variables/1/value" .
+
+<https://example.org/divkit-instance/4e5634751108a1cda0d4b011f3d3ebcf68567d8bd00f6ad327839689406422d9#semantic/44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a/declaration/%2Fcard%2Fvariables%2F0> a sem:VariableDeclaration ;
+    sem:declaredType "string" ;
+    sem:name "caption" .
+
+<https://example.org/divkit-instance/4e5634751108a1cda0d4b011f3d3ebcf68567d8bd00f6ad327839689406422d9#semantic/44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a/declaration/%2Fcard%2Fvariables%2F1> a sem:VariableDeclaration ;
+    sem:declaredType "number" ;
+    sem:name "opacity" .
+
+<https://example.org/divkit-instance/a9af5c63cd77f5dc616d9111b130ba86d444978ff388366290bcfb97dd0f0004#%2Ftemplates%2Flabel> a sem:TemplateDefinition .
+
+<https://example.org/divkit-instance/4e5634751108a1cda0d4b011f3d3ebcf68567d8bd00f6ad327839689406422d9#%2Fcard> a inst:Object ;
+    inst:describedBy <https://example.org/divkit-schema/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/div-data.json#> ;
+    inst:member <https://example.org/divkit-instance/4e5634751108a1cda0d4b011f3d3ebcf68567d8bd00f6ad327839689406422d9#member/%2Fcard%2Flog_id>,
+        <https://example.org/divkit-instance/4e5634751108a1cda0d4b011f3d3ebcf68567d8bd00f6ad327839689406422d9#member/%2Fcard%2Fstates>,
+        <https://example.org/divkit-instance/4e5634751108a1cda0d4b011f3d3ebcf68567d8bd00f6ad327839689406422d9#member/%2Fcard%2Fvariables> ;
+    inst:pointer "/card" .
+
+<https://example.org/divkit-instance/4e5634751108a1cda0d4b011f3d3ebcf68567d8bd00f6ad327839689406422d9#%2Fcard%2Fstates%2F0%2Fdiv> a inst:Object,
+        ns3:UIComponent ;
+    inst:describedBy <https://example.org/divkit-schema/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/div-actionable.json#>,
+        <https://example.org/divkit-schema/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/div-base.json#>,
+        <https://example.org/divkit-schema/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/div-data.json#%2Fdefinitions%2Fstate%2Fproperties%2Fdiv>,
+        <https://example.org/divkit-schema/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/div-font-base.json#>,
+        <https://example.org/divkit-schema/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/div-text.json#>,
+        <https://example.org/divkit-schema/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/div-text.json#%2FallOf%2F0>,
+        <https://example.org/divkit-schema/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/div-text.json#%2FallOf%2F1>,
+        <https://example.org/divkit-schema/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/div-text.json#%2FallOf%2F2>,
+        <https://example.org/divkit-schema/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/div-text.json#%2FallOf%2F3>,
+        <https://example.org/divkit-schema/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/div.json#>,
+        <https://example.org/divkit-schema/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/div.json#%2FanyOf%2F2> ;
+    inst:member <https://example.org/divkit-instance/4e5634751108a1cda0d4b011f3d3ebcf68567d8bd00f6ad327839689406422d9#member/%2Fcard%2Fstates%2F0%2Fdiv%2Falpha>,
+        <https://example.org/divkit-instance/4e5634751108a1cda0d4b011f3d3ebcf68567d8bd00f6ad327839689406422d9#member/%2Fcard%2Fstates%2F0%2Fdiv%2Ftext>,
+        <https://example.org/divkit-instance/4e5634751108a1cda0d4b011f3d3ebcf68567d8bd00f6ad327839689406422d9#member/%2Fcard%2Fstates%2F0%2Fdiv%2Ftype> ;
+    inst:pointer "/card/states/0/div" ;
+    ns3:hasDefinition <https://example.org/divkit-schema/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/div-text.json#> .
+
+<https://example.org/divkit-instance/4e5634751108a1cda0d4b011f3d3ebcf68567d8bd00f6ad327839689406422d9#%2Fcard%2Fstates%2F0%2Fdiv%2Falpha> a inst:Scalar ;
+    inst:describedBy <https://example.org/divkit-schema/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/div-base.json#%2Fproperties%2Falpha> ;
+    inst:jsonLexical "\"@{opacity / 2}\"" ;
+    inst:pointer "/card/states/0/div/alpha" .
+
+<https://example.org/divkit-instance/4e5634751108a1cda0d4b011f3d3ebcf68567d8bd00f6ad327839689406422d9#%2Fcard%2Fstates%2F0%2Fdiv%2Ftext> a inst:Scalar ;
+    inst:describedBy <https://example.org/divkit-schema/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/div-text.json#%2FallOf%2F3%2Fproperties%2Ftext> ;
+    inst:jsonLexical "\"@{caption + '!'}\"" ;
+    inst:pointer "/card/states/0/div/text" .
+
+inst:Object a owl:Class .
+
+inst:Scalar a owl:Class .
+
+inst:Member a owl:Class .
+
+ns1:FieldDerivation a owl:Class .
+

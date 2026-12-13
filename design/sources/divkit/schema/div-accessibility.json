@@ -1,0 +1,75 @@
+{
+  "type": "object",
+  "$description": "translations.json#/div_accessibility",
+  "properties": {
+    "description": {
+      "type": "string",
+      "$description": "translations.json#/div_accessibility_description"
+    },
+    "type": {
+      "type": "string",
+      "enum": [
+        "none",
+        "button",
+        "image",
+        "text",
+        "edit_text",
+        "header",
+        "tab_bar",
+        "list",
+        "select",
+        "checkbox",
+        "radio",
+        "auto"
+      ],
+      "default_value": "auto",
+      "supports_expressions": false,
+      "$description": "translations.json#/div_accessibility_type"
+    },
+    "state_description": {
+      "type": "string",
+      "$description": "translations.json#/div_accessibility_state_description"
+    },
+    "hint": {
+      "type": "string",
+      "$description": "translations.json#/div_accessibility_hint"
+    },
+    "is_checked": {
+      "$ref": "common.json#/boolean_int",
+      "$description": "translations.json#/div_accessibility_is_checked"
+    },
+    "mode": {
+      "type": "string",
+      "enum": [
+        "default",
+        "merge",
+        "exclude"
+      ],
+      "default_value": "default",
+      "$description": "translations.json#/div_accessibility_mode"
+    },
+    "menu": {
+      "type": "array",
+      "items": {
+        "$ref": "div-accessibility-menu-item.json"
+      },
+      "$description": "translations.json#/div_accessibility_menu",
+      "platforms": [
+        "android",
+        "ios"
+      ]
+    },
+    "mute_after_action": {
+      "$ref": "common.json#/boolean_int",
+      "default_value": "false",
+      "$description": "translations.json#/div_accessibility_mute_after_action",
+      "platforms": [
+        "ios"
+      ],
+      "unsupported_platforms": {
+        "android": "iOS-specific functionality, no such feature",
+        "web": "iOS-specific functionality, no such feature"
+      }
+    }
+  }
+}

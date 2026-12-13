@@ -1,0 +1,129 @@
+{
+  "profile": "web-static-expression-types-v1",
+  "revision": "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7",
+  "context_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+  "expressions": [
+    {
+      "instance_pointer": "/alpha",
+      "source": "@{sdkOpacity / 2}",
+      "schema_locations": [
+        {
+          "file": "div-base.json",
+          "pointer": "/properties/alpha"
+        }
+      ],
+      "expected_schema_types": [
+        "number"
+      ],
+      "scope_id": "local:",
+      "dependencies": [
+        {
+          "name": "sdkOpacity",
+          "status": "undetermined",
+          "declaration": null,
+          "reason": "external_context_required"
+        }
+      ],
+      "calls": [],
+      "inferred_type": null,
+      "type_status": "undetermined",
+      "schema_type_relation": "undetermined",
+      "not_checked": [
+        "runtime_values",
+        "value_constraints",
+        "sdk_equivalence"
+      ],
+      "ast": {
+        "kind": "binary",
+        "operator": "/",
+        "left": {
+          "kind": "variable",
+          "name": "sdkOpacity"
+        },
+        "right": {
+          "kind": "literal",
+          "lexical": "2"
+        }
+      },
+      "function_names": [],
+      "conflicts": [],
+      "unknown": [
+        {
+          "code": "VARIABLE_TYPE_UNKNOWN",
+          "ast_pointer": "/left",
+          "name": "sdkOpacity",
+          "conditional": false
+        }
+      ]
+    },
+    {
+      "instance_pointer": "/text",
+      "source": "@{caption + '!'}",
+      "schema_locations": [
+        {
+          "file": "div-text.json",
+          "pointer": "/allOf/3/properties/text"
+        }
+      ],
+      "expected_schema_types": [
+        "string"
+      ],
+      "scope_id": "local:",
+      "dependencies": [
+        {
+          "name": "caption",
+          "status": "resolved",
+          "declaration": {
+            "name": "caption",
+            "type": "string",
+            "value_type": null,
+            "pointer": "/variables/0",
+            "scope_id": "local:"
+          }
+        }
+      ],
+      "calls": [],
+      "inferred_type": "string",
+      "type_status": "inferred",
+      "schema_type_relation": "compatible",
+      "not_checked": [
+        "runtime_values",
+        "value_constraints",
+        "sdk_equivalence"
+      ],
+      "ast": {
+        "kind": "binary",
+        "operator": "+",
+        "left": {
+          "kind": "variable",
+          "name": "caption"
+        },
+        "right": {
+          "kind": "literal",
+          "lexical": "'!'"
+        }
+      },
+      "function_names": [],
+      "conflicts": [],
+      "unknown": []
+    }
+  ],
+  "excluded_fields": [],
+  "errors": [],
+  "skipped": [
+    {
+      "code": "EXPRESSION_RUNTIME_NOT_CHECKED",
+      "instance_pointer": "/alpha",
+      "schema_file": "",
+      "schema_pointer": "",
+      "message": "Тип или область выражения не определены полностью"
+    },
+    {
+      "code": "EXPRESSION_RUNTIME_NOT_CHECKED",
+      "instance_pointer": "/text",
+      "schema_file": "",
+      "schema_pointer": "",
+      "message": "Тип выведен условно; значения и ограничения не вычислены"
+    }
+  ]
+}

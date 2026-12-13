@@ -1,0 +1,23 @@
+{
+  "revision": "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7",
+  "document_kind": "component",
+  "requested_levels": [
+    "structure"
+  ],
+  "executed_levels": [
+    "structure"
+  ],
+  "input_sha256": "fcb538c3994590e2febacbba515cb0d86f40f7220566a4aa9f777a079a39c33a",
+  "status": "incomplete",
+  "complete": false,
+  "errors": [],
+  "skipped": [
+    {
+      "code": "EXPRESSION_NOT_EVALUATED",
+      "instance_pointer": "/alpha",
+      "schema_file": "div-base.json",
+      "schema_pointer": "/properties/alpha",
+      "message": "Значение выражения и его тип не вычислены"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+[
+  {
+    "path": "expressions/eval.ts",
+    "revision": "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7",
+    "sha256": "a5774152707a53bb5f4eb5175102df09f811eb4f8b9dad242f19081fda290fed",
+    "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/client/web/divkit/src/expressions/eval.ts"
+  },
+  {
+    "path": "expressions/utils.ts",
+    "revision": "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7",
+    "sha256": "d68ae168d275aa757254a9be6aa1404cd098017c996524411627c3cbb1d0e5c5",
+    "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/client/web/divkit/src/expressions/utils.ts"
+  },
+  {
+    "path": "expressions/expressions.peggy",
+    "revision": "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7",
+    "sha256": "eeadd5b53cd02b21a76e097718550eddf20bae4ae7f9e40f380c52956fe996f9",
+    "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/client/web/divkit/src/expressions/expressions.peggy"
+  },
+  {
+    "path": "expressions/funcs/customFuncs.ts",
+    "revision": "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7",
+    "sha256": "2d7d24dd798b22a88f77915f51b7b2c88bfd825205d90de543013b0d1638ba61",
+    "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/client/web/divkit/src/expressions/funcs/customFuncs.ts"
+  },
+  {
+    "path": "components/Root.svelte",
+    "revision": "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7",
+    "sha256": "4c3358a9b69febbb5ceab2406b7984c5cf505a14a2f72282824b7ed7292e9335",
+    "url": "https://github.com/divkit/divkit/blob/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/client/web/divkit/src/components/Root.svelte"
+  }
+]

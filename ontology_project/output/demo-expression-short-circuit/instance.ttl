@@ -1,0 +1,118 @@
+@prefix inst: <https://example.org/divkit-instance#> .
+@prefix ns1: <https://example.org/divkit-expression-analysis#> .
+@prefix ns2: <https://example.org/divkit-ui#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix sem: <https://example.org/divkit-semantics#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://example.org/divkit-expression-analysis> a owl:Ontology ;
+    owl:versionInfo "0.7.0" .
+
+ns1:astJson a owl:DatatypeProperty .
+
+ns1:atField a owl:ObjectProperty .
+
+ns1:hasDependency a owl:ObjectProperty .
+
+ns1:inferredType a owl:DatatypeProperty .
+
+ns1:profile a owl:DatatypeProperty .
+
+ns1:schemaTypeRelation a owl:DatatypeProperty .
+
+ns1:typeStatus a owl:DatatypeProperty .
+
+inst:Array a owl:Class .
+
+inst:Null a owl:Class .
+
+inst:describedBy a owl:ObjectProperty .
+
+inst:documentKind a owl:DatatypeProperty .
+
+inst:hasRoot a owl:ObjectProperty .
+
+inst:jsonLexical a owl:DatatypeProperty .
+
+inst:key a owl:DatatypeProperty .
+
+inst:member a owl:ObjectProperty .
+
+inst:owner a owl:ObjectProperty .
+
+inst:pointer a owl:DatatypeProperty .
+
+inst:position a owl:DatatypeProperty .
+
+inst:value a owl:ObjectProperty .
+
+inst:variableReference a owl:ObjectProperty .
+
+<https://example.org/divkit-instance/04c2546f43e2718c3b49c1709cd34f9c41c3efb7438942d049ccbd8a160eebb3#document> a inst:Document ;
+    inst:documentKind "component" ;
+    inst:hasRoot <https://example.org/divkit-instance/04c2546f43e2718c3b49c1709cd34f9c41c3efb7438942d049ccbd8a160eebb3#> .
+
+<https://example.org/divkit-instance/04c2546f43e2718c3b49c1709cd34f9c41c3efb7438942d049ccbd8a160eebb3#semantic/44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a/expression/%2Ftext> a ns1:StaticExpressionAnalysis ;
+    ns1:astJson "{\"kind\":\"binary\",\"left\":{\"kind\":\"literal\",\"lexical\":\"false\"},\"operator\":\"&&\",\"right\":{\"kind\":\"binary\",\"left\":{\"kind\":\"literal\",\"lexical\":\"1\"},\"operator\":\"+\",\"right\":{\"kind\":\"literal\",\"lexical\":\"true\"}}}" ;
+    ns1:atField <https://example.org/divkit-instance/04c2546f43e2718c3b49c1709cd34f9c41c3efb7438942d049ccbd8a160eebb3#%2Ftext> ;
+    ns1:inferredType "boolean" ;
+    ns1:profile "web-static-expression-types-v1" ;
+    ns1:schemaTypeRelation "requires_value_or_conversion_check" ;
+    ns1:typeStatus "inferred" ;
+    sem:sourceRevision "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7" ;
+    sem:sourceText "@{false && (1 + true)}" .
+
+<https://example.org/divkit-instance/04c2546f43e2718c3b49c1709cd34f9c41c3efb7438942d049ccbd8a160eebb3#semantic/44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a/scope/local%3A> a sem:ElementScope ;
+    inst:owner <https://example.org/divkit-instance/04c2546f43e2718c3b49c1709cd34f9c41c3efb7438942d049ccbd8a160eebb3#> ;
+    sem:parentScope <https://example.org/divkit-instance/04c2546f43e2718c3b49c1709cd34f9c41c3efb7438942d049ccbd8a160eebb3#semantic/44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a/scope/global> .
+
+ns1:StaticExpressionAnalysis a owl:Class ;
+    rdfs:subClassOf sem:Expression .
+
+inst:Document a owl:Class .
+
+inst:Object a owl:Class .
+
+<https://example.org/divkit-instance/04c2546f43e2718c3b49c1709cd34f9c41c3efb7438942d049ccbd8a160eebb3#%2Ftype> a inst:Scalar ;
+    inst:describedBy <https://example.org/divkit-schema/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/div-text.json#%2FallOf%2F3%2Fproperties%2Ftype> ;
+    inst:jsonLexical "\"text\"" ;
+    inst:pointer "/type" .
+
+<https://example.org/divkit-instance/04c2546f43e2718c3b49c1709cd34f9c41c3efb7438942d049ccbd8a160eebb3#member/%2Ftext> a inst:Member ;
+    inst:key "text" ;
+    inst:position 1 ;
+    inst:value <https://example.org/divkit-instance/04c2546f43e2718c3b49c1709cd34f9c41c3efb7438942d049ccbd8a160eebb3#%2Ftext> .
+
+<https://example.org/divkit-instance/04c2546f43e2718c3b49c1709cd34f9c41c3efb7438942d049ccbd8a160eebb3#member/%2Ftype> a inst:Member ;
+    inst:key "type" ;
+    inst:position 0 ;
+    inst:value <https://example.org/divkit-instance/04c2546f43e2718c3b49c1709cd34f9c41c3efb7438942d049ccbd8a160eebb3#%2Ftype> .
+
+<https://example.org/divkit-instance/04c2546f43e2718c3b49c1709cd34f9c41c3efb7438942d049ccbd8a160eebb3#semantic/44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a/scope/global> a sem:GlobalScope .
+
+inst:Member a owl:Class .
+
+inst:Scalar a owl:Class .
+
+<https://example.org/divkit-instance/04c2546f43e2718c3b49c1709cd34f9c41c3efb7438942d049ccbd8a160eebb3#> a inst:Object,
+        ns2:UIComponent ;
+    inst:describedBy <https://example.org/divkit-schema/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/div-actionable.json#>,
+        <https://example.org/divkit-schema/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/div-base.json#>,
+        <https://example.org/divkit-schema/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/div-font-base.json#>,
+        <https://example.org/divkit-schema/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/div-text.json#>,
+        <https://example.org/divkit-schema/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/div-text.json#%2FallOf%2F0>,
+        <https://example.org/divkit-schema/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/div-text.json#%2FallOf%2F1>,
+        <https://example.org/divkit-schema/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/div-text.json#%2FallOf%2F2>,
+        <https://example.org/divkit-schema/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/div-text.json#%2FallOf%2F3>,
+        <https://example.org/divkit-schema/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/div.json#> ;
+    inst:member <https://example.org/divkit-instance/04c2546f43e2718c3b49c1709cd34f9c41c3efb7438942d049ccbd8a160eebb3#member/%2Ftext>,
+        <https://example.org/divkit-instance/04c2546f43e2718c3b49c1709cd34f9c41c3efb7438942d049ccbd8a160eebb3#member/%2Ftype> ;
+    inst:pointer "" ;
+    ns2:hasDefinition <https://example.org/divkit-schema/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/div-text.json#> .
+
+<https://example.org/divkit-instance/04c2546f43e2718c3b49c1709cd34f9c41c3efb7438942d049ccbd8a160eebb3#%2Ftext> a inst:Scalar ;
+    inst:describedBy <https://example.org/divkit-schema/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/div-text.json#%2FallOf%2F3%2Fproperties%2Ftext> ;
+    inst:jsonLexical "\"@{false && (1 + true)}\"" ;
+    inst:pointer "/text" .
+

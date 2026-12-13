@@ -1,0 +1,16 @@
+{
+  "client_date": "2026-11-30",
+  "targeted_tests": {
+    "command": "python -m unittest experiments.tests.test_methods experiments.tests.test_evaluation search_service.tests.test_search -v",
+    "passed": 10,
+    "full_suite_rerun": false
+  },
+  "artifact_validation": {
+    "scenario_variant_rows": 189,
+    "all_manifest_hashes_match": true,
+    "independent_dcg_recall_recalculation": "passed",
+    "filter_membership_and_annotation_coverage": "passed",
+    "local_report_links": "passed"
+  },
+  "github_ci_executed": false
+}

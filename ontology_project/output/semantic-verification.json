@@ -1,0 +1,9 @@
+{
+  "tests_passed": 32,
+  "semantic_tests": 14,
+  "combined_graph_triples": 83645,
+  "combined_graph_union_verified": true,
+  "pinned_source_checksums_verified": 16,
+  "sdk_execution": false,
+  "full_validation": false
+}

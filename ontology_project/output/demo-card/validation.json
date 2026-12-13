@@ -1,0 +1,15 @@
+{
+  "revision": "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7",
+  "document_kind": "card",
+  "requested_levels": [
+    "structure"
+  ],
+  "executed_levels": [
+    "structure"
+  ],
+  "input_sha256": "c0cf4d459818c9676e64ec9b4c17345562aface0d931167d48f9a5fb90475124",
+  "status": "pass",
+  "complete": true,
+  "errors": [],
+  "skipped": []
+}

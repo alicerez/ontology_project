@@ -1,0 +1,126 @@
+{
+  "revision": "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7",
+  "document_kind": "component",
+  "requested_levels": [
+    "structure",
+    "semantics"
+  ],
+  "executed_levels": [
+    "structure",
+    "variable_bindings",
+    "expression_types"
+  ],
+  "variable_analysis": {
+    "context_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+    "profile": "web-static-bindings-v1",
+    "errors": [],
+    "skipped": [],
+    "scopes": [
+      {
+        "scope_id": "global",
+        "owner_pointer": null,
+        "parent_id": null,
+        "declarations": []
+      },
+      {
+        "scope_id": "local:",
+        "owner_pointer": "",
+        "parent_id": "global",
+        "declarations": []
+      }
+    ],
+    "bindings": []
+  },
+  "expression_analysis": {
+    "profile": "web-static-expression-types-v1",
+    "revision": "3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7",
+    "context_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+    "expressions": [
+      {
+        "instance_pointer": "/text",
+        "source": "@{false && (1 + true)}",
+        "schema_locations": [
+          {
+            "file": "div-text.json",
+            "pointer": "/allOf/3/properties/text"
+          }
+        ],
+        "expected_schema_types": [
+          "string"
+        ],
+        "scope_id": "local:",
+        "dependencies": [],
+        "calls": [],
+        "inferred_type": "boolean",
+        "type_status": "inferred",
+        "schema_type_relation": "requires_value_or_conversion_check",
+        "not_checked": [
+          "runtime_values",
+          "value_constraints",
+          "sdk_equivalence"
+        ],
+        "ast": {
+          "kind": "binary",
+          "operator": "&&",
+          "left": {
+            "kind": "literal",
+            "lexical": "false"
+          },
+          "right": {
+            "kind": "binary",
+            "operator": "+",
+            "left": {
+              "kind": "literal",
+              "lexical": "1"
+            },
+            "right": {
+              "kind": "literal",
+              "lexical": "true"
+            }
+          }
+        },
+        "function_names": [],
+        "conflicts": [],
+        "unknown": []
+      }
+    ],
+    "excluded_fields": [],
+    "errors": [],
+    "skipped": [
+      {
+        "code": "EXPRESSION_RUNTIME_NOT_CHECKED",
+        "instance_pointer": "/text",
+        "schema_file": "",
+        "schema_pointer": "",
+        "message": "Тип выведен условно; значения и ограничения не вычислены"
+      }
+    ]
+  },
+  "input_sha256": "04c2546f43e2718c3b49c1709cd34f9c41c3efb7438942d049ccbd8a160eebb3",
+  "status": "incomplete",
+  "complete": false,
+  "errors": [],
+  "skipped": [
+    {
+      "code": "EXPRESSION_NOT_EVALUATED",
+      "instance_pointer": "/text",
+      "schema_file": "div-text.json",
+      "schema_pointer": "/allOf/3/properties/text",
+      "message": "Значение выражения и его тип не вычислены"
+    },
+    {
+      "code": "EXPRESSION_RUNTIME_NOT_CHECKED",
+      "instance_pointer": "/text",
+      "schema_file": "",
+      "schema_pointer": "",
+      "message": "Тип выведен условно; значения и ограничения не вычислены"
+    },
+    {
+      "code": "SEMANTIC_CHECKS_PENDING",
+      "instance_pointer": "",
+      "schema_file": "",
+      "schema_pointer": "",
+      "message": "Проверены привязки input/select и поднабор типов выражений; значения, функции, прочие привязки, платформы и SDK не проверены"
+    }
+  ]
+}

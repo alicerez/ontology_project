@@ -1,0 +1,13 @@
+test_ncd_order_unicode_and_short_text_diagnostics (experiments.tests.test_methods.MethodTests.test_ncd_order_unicode_and_short_text_diagnostics) ... ok
+test_ncd_ranking_keeps_all_candidates_and_deterministic_ties (experiments.tests.test_methods.MethodTests.test_ncd_ranking_keeps_all_candidates_and_deterministic_ties) ... ok
+test_three_valued_capability_and_variable_requirements (experiments.tests.test_methods.MethodTests.test_three_valued_capability_and_variable_requirements) ... ok
+test_durable_idempotent_index_and_invalid_parameters (search_service.tests.test_search.SearchTests.test_durable_idempotent_index_and_invalid_parameters) ... ok
+test_filter_precedes_topk_and_version_mismatch_is_rejected (search_service.tests.test_search.SearchTests.test_filter_precedes_topk_and_version_mismatch_is_rejected) ... ok
+test_incomplete_catalog_never_becomes_ready (search_service.tests.test_search.SearchTests.test_incomplete_catalog_never_becomes_ready) ... ok
+test_full_package_roundtrip_and_coverage (knowledge_service.tests.test_knowledge.KnowledgeTests.test_full_package_roundtrip_and_coverage) ... ok
+test_coverage_requirements_and_artifact (knowledge_service.tests.test_knowledge.KnowledgeTests.test_coverage_requirements_and_artifact) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 6.243s
+
+OK

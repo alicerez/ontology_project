@@ -1,0 +1,75 @@
+@prefix inst: <https://example.org/divkit-instance#> .
+@prefix ns1: <https://example.org/divkit-ui#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+inst:Array a owl:Class .
+
+inst:Null a owl:Class .
+
+inst:describedBy a owl:ObjectProperty .
+
+inst:documentKind a owl:DatatypeProperty .
+
+inst:hasRoot a owl:ObjectProperty .
+
+inst:jsonLexical a owl:DatatypeProperty .
+
+inst:key a owl:DatatypeProperty .
+
+inst:member a owl:ObjectProperty .
+
+inst:pointer a owl:DatatypeProperty .
+
+inst:position a owl:DatatypeProperty .
+
+inst:value a owl:ObjectProperty .
+
+<https://example.org/divkit-instance/1733e6886255a03cca0393e3e758396176f007c181d0e14a0b3e9cbbaad33e81#document> a inst:Document ;
+    inst:documentKind "component" ;
+    inst:hasRoot <https://example.org/divkit-instance/1733e6886255a03cca0393e3e758396176f007c181d0e14a0b3e9cbbaad33e81#> .
+
+inst:Document a owl:Class .
+
+inst:Object a owl:Class .
+
+<https://example.org/divkit-instance/1733e6886255a03cca0393e3e758396176f007c181d0e14a0b3e9cbbaad33e81#> a inst:Object,
+        ns1:UIComponent ;
+    inst:describedBy <https://example.org/divkit-schema/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/div-actionable.json#>,
+        <https://example.org/divkit-schema/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/div-base.json#>,
+        <https://example.org/divkit-schema/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/div-font-base.json#>,
+        <https://example.org/divkit-schema/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/div-text.json#>,
+        <https://example.org/divkit-schema/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/div-text.json#%2FallOf%2F0>,
+        <https://example.org/divkit-schema/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/div-text.json#%2FallOf%2F1>,
+        <https://example.org/divkit-schema/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/div-text.json#%2FallOf%2F2>,
+        <https://example.org/divkit-schema/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/div-text.json#%2FallOf%2F3>,
+        <https://example.org/divkit-schema/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/div.json#> ;
+    inst:member <https://example.org/divkit-instance/1733e6886255a03cca0393e3e758396176f007c181d0e14a0b3e9cbbaad33e81#member/%2Falpha>,
+        <https://example.org/divkit-instance/1733e6886255a03cca0393e3e758396176f007c181d0e14a0b3e9cbbaad33e81#member/%2Ftype> ;
+    inst:pointer "" ;
+    ns1:hasDefinition <https://example.org/divkit-schema/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/div-text.json#> .
+
+<https://example.org/divkit-instance/1733e6886255a03cca0393e3e758396176f007c181d0e14a0b3e9cbbaad33e81#%2Falpha> a inst:Scalar ;
+    inst:describedBy <https://example.org/divkit-schema/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/div-base.json#%2Fproperties%2Falpha> ;
+    inst:jsonLexical "1.5" ;
+    inst:pointer "/alpha" .
+
+<https://example.org/divkit-instance/1733e6886255a03cca0393e3e758396176f007c181d0e14a0b3e9cbbaad33e81#%2Ftype> a inst:Scalar ;
+    inst:describedBy <https://example.org/divkit-schema/3d33b8cf27e5b725a6bb16e016ff2d83e9ec25b7/div-text.json#%2FallOf%2F3%2Fproperties%2Ftype> ;
+    inst:jsonLexical "\"text\"" ;
+    inst:pointer "/type" .
+
+<https://example.org/divkit-instance/1733e6886255a03cca0393e3e758396176f007c181d0e14a0b3e9cbbaad33e81#member/%2Falpha> a inst:Member ;
+    inst:key "alpha" ;
+    inst:position 1 ;
+    inst:value <https://example.org/divkit-instance/1733e6886255a03cca0393e3e758396176f007c181d0e14a0b3e9cbbaad33e81#%2Falpha> .
+
+<https://example.org/divkit-instance/1733e6886255a03cca0393e3e758396176f007c181d0e14a0b3e9cbbaad33e81#member/%2Ftype> a inst:Member ;
+    inst:key "type" ;
+    inst:position 0 ;
+    inst:value <https://example.org/divkit-instance/1733e6886255a03cca0393e3e758396176f007c181d0e14a0b3e9cbbaad33e81#%2Ftype> .
+
+inst:Member a owl:Class .
+
+inst:Scalar a owl:Class .
+

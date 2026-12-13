@@ -1,0 +1,14 @@
+{
+  "templates": {},
+  "card": {
+    "log_id": "template_unknown",
+    "states": [
+      {
+        "state_id": 0,
+        "div": {
+          "type": "external_template"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+@prefix expr: <https://example.org/divkit-expression-analysis#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<https://example.org/divkit-expression-analysis> a owl:Ontology ;
+    owl:versionInfo "0.7.0" .
+
+expr:StaticExpressionAnalysis a owl:Class ;
+    rdfs:subClassOf <https://example.org/divkit-semantics#Expression> .
+
+expr:astJson a owl:DatatypeProperty .
+
+expr:atField a owl:ObjectProperty .
+
+expr:hasDependency a owl:ObjectProperty .
+
+expr:inferredType a owl:DatatypeProperty .
+
+expr:profile a owl:DatatypeProperty .
+
+expr:schemaTypeRelation a owl:DatatypeProperty .
+
+expr:typeStatus a owl:DatatypeProperty .
+
