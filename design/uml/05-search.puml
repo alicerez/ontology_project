@@ -1,0 +1,26 @@
+@startuml
+skinparam monochrome true
+skinparam shadowing false
+skinparam defaultFontName Arial
+skinparam defaultFontSize 16
+skinparam ArrowFontSize 14
+skinparam dpi 195
+skinparam ArrowThickness 1.4
+skinparam classAttributeIconSize 0
+skinparam backgroundColor white
+hide footbox
+participant "Веб-шлюз" as UI
+participant Search as S
+participant Knowledge as K
+participant Verification as V
+UI -> S : Запрос, выпуск, индекс
+S -> K : Получить выпуск
+K --> S : Метаданные выпуска
+S -> S : Проверить индекс\nРанжировать 17 типов
+S -> V : Кандидаты, требования, контекст
+V -> K : Запросить выпуск правил
+K --> V : Опубликованный выпуск
+V --> S : Решения и версия правил
+S -> S : Сверить ответ\nПрименить фильтр и Top-K
+S --> UI : Выдача и объяснения
+@enduml

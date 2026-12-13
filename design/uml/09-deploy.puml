@@ -1,0 +1,31 @@
+@startuml
+!pragma layout smetana
+skinparam monochrome true
+skinparam shadowing false
+skinparam defaultFontName Arial
+skinparam defaultFontSize 16
+skinparam ArrowFontSize 14
+skinparam dpi 195
+skinparam ArrowThickness 1.4
+skinparam classAttributeIconSize 0
+skinparam backgroundColor white
+rectangle "Браузер" as B
+rectangle "Обратный прокси" as P
+rectangle " " {
+rectangle "Контейнер приложения\nВеб-шлюз" as W
+rectangle "Knowledge" as K
+rectangle "Search" as S
+rectangle "Verification" as V
+W --> K
+W --> S
+W --> V
+}
+rectangle "Том данных\nТри базы SQLite" as T
+rectangle "Модель SBERT\nТолько чтение" as M
+B -> P : HTTPS
+P --> W : 127.0.0.1:8080
+K --> T
+S --> T
+V --> T
+S --> M
+@enduml

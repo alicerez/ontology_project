@@ -1,0 +1,34 @@
+@startuml
+skinparam monochrome true
+skinparam shadowing false
+skinparam defaultFontName Arial
+skinparam defaultFontSize 16
+skinparam ArrowFontSize 14
+skinparam dpi 195
+skinparam ArrowThickness 1.4
+skinparam classAttributeIconSize 0
+skinparam backgroundColor white
+start
+:Получить запрос и проверить версии;
+if (Выпуск соответствует индексу?) then (нет)
+ :Вернуть конфликт версий;
+ stop
+else (да)
+endif
+:Вычислить оценки для всех типов;
+:Запросить пакетную проверку;
+if (Состав и версия ответа верны?) then (нет)
+ :Отклонить ответ;
+ stop
+else (да)
+endif
+:Исключить несовместимые типы;
+if (Строгий режим?) then (да)
+ :Убрать неопределённые;
+else (нет)
+ :Подтверждённые типы — первыми;
+endif
+:Упорядочить внутри групп по близости и идентификатору;
+:Вернуть первые K кандидатов;
+stop
+@enduml

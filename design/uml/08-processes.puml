@@ -1,0 +1,28 @@
+@startuml
+!pragma layout smetana
+skinparam monochrome true
+skinparam shadowing false
+skinparam defaultFontName Arial
+skinparam defaultFontSize 16
+skinparam ArrowFontSize 14
+skinparam dpi 195
+skinparam ArrowThickness 1.4
+skinparam classAttributeIconSize 0
+skinparam backgroundColor white
+rectangle "Браузер" as B
+rectangle "Веб-шлюз" as G
+rectangle "Knowledge" as K
+rectangle "Search" as S
+rectangle "Verification" as V
+rectangle "Очередь импорта\nи публикации" as Q
+rectangle "Очередь сборки\nиндекса" as J
+B --> G : HTTP / JSON
+G --> K : каталог
+G --> S : поиск
+G --> V : документ
+S --> V : применимость
+S --> K : выпуск
+V --> K : правила
+K ..> Q : 202
+S ..> J : 202
+@enduml

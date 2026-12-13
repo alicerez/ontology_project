@@ -1,0 +1,20 @@
+@startuml
+!pragma layout smetana
+skinparam monochrome true
+skinparam shadowing false
+skinparam defaultFontName Arial
+skinparam defaultFontSize 16
+skinparam ArrowFontSize 14
+skinparam dpi 195
+skinparam ArrowThickness 1.4
+skinparam classAttributeIconSize 0
+skinparam backgroundColor white
+rectangle "Схемы DivKit" as D
+rectangle "Модель знаний\nKnowledge" as K
+rectangle "Верификация\nVerification" as V
+rectangle "Поиск\nSearch" as S
+D --> K : адаптер импорта
+K --> V : выпуск и правила\nOHS / PL
+K --> S : каталог\nOHS / PL
+V --> S : решения по требованиям\nPL
+@enduml

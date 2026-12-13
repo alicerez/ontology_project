@@ -1,0 +1,24 @@
+@startuml
+!pragma layout smetana
+skinparam monochrome true
+skinparam shadowing false
+skinparam defaultFontName Arial
+skinparam defaultFontSize 16
+skinparam ArrowFontSize 14
+skinparam dpi 195
+skinparam ArrowThickness 1.4
+skinparam classAttributeIconSize 0
+skinparam backgroundColor white
+state "Выпуск знаний" as R {
+draft --> checking : запрос
+checking --> published : успешно
+checking --> rejected : отказ
+}
+state "Фоновая операция" as P {
+queued --> running : выбор
+running --> queued : перезапуск
+running --> succeeded : фиксация
+running --> failed : сбой
+}
+R -[hidden]right-> P
+@enduml

@@ -1,0 +1,25 @@
+@startuml
+!pragma layout smetana
+skinparam monochrome true
+skinparam shadowing false
+skinparam defaultFontName Arial
+skinparam defaultFontSize 16
+skinparam ArrowFontSize 14
+skinparam dpi 195
+skinparam ArrowThickness 1.4
+skinparam classAttributeIconSize 0
+skinparam backgroundColor white
+hide empty members
+class "Снимок схем" as S
+class "Выпуск знаний" as R
+class "Определение типа" as D
+class "Свойство" as P
+class "Экземпляр" as I
+class "Отчёт" as V
+R --> S : основан на
+R --> D : содержит
+D *-- P
+I --> D : имеет тип
+V --> I : проверенный документ
+V --> R : версия правил
+@enduml

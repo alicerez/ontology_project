@@ -1,0 +1,27 @@
+@startuml
+skinparam monochrome true
+skinparam shadowing false
+skinparam defaultFontName Arial
+skinparam defaultFontSize 16
+skinparam ArrowFontSize 14
+skinparam dpi 195
+skinparam ArrowThickness 1.4
+skinparam classAttributeIconSize 0
+skinparam backgroundColor white
+start
+:Получить документ и состав проверок;
+:Проверить структуру и доступные правила;
+:Собрать ошибки и пропуски;
+if (Есть ошибки?) then (да)
+ :Статус fail;
+else (нет)
+ if (Есть пропуски?) then (да)
+  :Статус incomplete;
+ else (нет)
+  :Статус pass;
+ endif
+endif
+:Указать полноту и версию правил;
+:Сохранить отчёт;
+stop
+@enduml

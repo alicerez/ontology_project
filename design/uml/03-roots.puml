@@ -1,0 +1,34 @@
+@startuml
+!pragma layout smetana
+skinparam monochrome true
+skinparam shadowing false
+skinparam defaultFontName Arial
+skinparam defaultFontSize 16
+skinparam ArrowFontSize 14
+skinparam dpi 195
+skinparam ArrowThickness 1.4
+skinparam classAttributeIconSize 0
+skinparam backgroundColor white
+hide empty members
+rectangle " " {
+class KnowledgeRelease <<корень>>
+class Definition <<корень>>
+class Manifest
+class Property
+KnowledgeRelease *-- Manifest
+KnowledgeRelease --> Definition : definition_id
+Definition *-- Property
+}
+package "Поиск" {
+class SearchIndexRelease <<корень>>
+class Vector
+SearchIndexRelease *-- Vector
+}
+package "Проверка" {
+class ValidationReport <<корень>>
+class Finding
+ValidationReport *-- Finding
+}
+SearchIndexRelease ..> KnowledgeRelease : release_id
+ValidationReport ..> KnowledgeRelease : release_id
+@enduml
